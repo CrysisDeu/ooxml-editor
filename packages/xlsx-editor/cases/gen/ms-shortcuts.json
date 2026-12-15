@@ -1,0 +1,3908 @@
+[
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Close a workbook.",
+"keys": "Ctrl+W"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Open a workbook.",
+"keys": "Ctrl+O"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Go to the Home tab.",
+"keys": "Alt+H"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Save a workbook.",
+"keys": "Ctrl+S"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Copy selection.",
+"keys": "Ctrl+C"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Paste selection.",
+"keys": "Ctrl+V"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Undo recent action.",
+"keys": "Ctrl+Z"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Remove cell contents.",
+"keys": "Delete"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Choose a fill color.",
+"keys": "Alt+H, H"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Cut selection.",
+"keys": "Ctrl+X"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Go to the Insert tab.",
+"keys": "Alt+N"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Apply bold formatting.",
+"keys": "Ctrl+B"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Center align cell contents.",
+"keys": "Alt+H, A, C"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Go to the Page Layout tab.",
+"keys": "Alt+P"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Go to the Data tab.",
+"keys": "Alt+A"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Go to the View tab.",
+"keys": "Alt+W"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Open the context menu.",
+"keys": "Shift+F10 or Windows Menu key"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Add borders.",
+"keys": "Alt+H, B"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Delete column.",
+"keys": "Alt+H, D, C"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Go to the Formula tab.",
+"keys": "Alt+M"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Hide the selected rows.",
+"keys": "Ctrl+9"
+},
+{
+"platform": "Windows",
+"section": "Frequently used shortcuts",
+"todo": "Hide the selected columns.",
+"keys": "Ctrl+0"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Move to the Search field on the ribbon and type a search term for assistance or Help content.",
+"keys": "Alt+Q, then enter the search term."
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the File menu.",
+"keys": "Alt+F"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the Home tab and format text and numbers and use the Find tool.",
+"keys": "Alt+H"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the Insert tab and insert PivotTables, charts, add-ins, Sparklines, pictures, shapes, headers, or text boxes.",
+"keys": "Alt+N"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the Page Layout tab and work with themes, page setup, scale, and alignment.",
+"keys": "Alt+P"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the Formulas tab and insert, trace, and customize functions and calculations.",
+"keys": "Alt+M"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the Data tab and connect to, sort, filter, analyze, and work with data.",
+"keys": "Alt+A"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the Review tab and check spelling, add notes and comments, and protect sheets and workbooks.",
+"keys": "Alt+R"
+},
+{
+"platform": "Windows",
+"section": "Use the Access keys for ribbon tabs",
+"todo": "Open the View tab and preview page breaks and layouts, show and hide gridlines and headings, set zoom magnification, manage windows and panes, and view macros.",
+"keys": "Alt+W"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Select the active tab on the ribbon and activate the access keys.",
+"keys": "Alt or F10. To move to a different tab, use access keys or the arrow keys."
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Move the focus to commands on the ribbon or add-in pane.",
+"keys": "Tab key or Shift+Tab"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Move down, up, left, or right, respectively, among the items on the ribbon.",
+"keys": "Arrow keys"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Show the tooltip for the ribbon element currently in focus.",
+"keys": "Ctrl+Shift+F10"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Activate a selected button.",
+"keys": "Spacebar or Enter"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Open the list for a selected command.",
+"keys": "Down arrow key"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Open the menu for a selected button.",
+"keys": "Alt+Down arrow key"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "When a menu or submenu is open, move to the next command.",
+"keys": "Down arrow key"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Expand or collapse the ribbon.",
+"keys": "Ctrl+F1"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Open a context menu.",
+"keys": "Shift+F10 Or, on a Windows keyboard, the Windows Menu key (usually between the Alt Gr and right Ctrl keys)"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Move to the submenu when a main menu is open or selected.",
+"keys": "Left arrow key"
+},
+{
+"platform": "Windows",
+"section": "Work in the ribbon with the keyboard",
+"todo": "Move from one group of controls to another.",
+"keys": "Ctrl+Left or Right arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move to the previous cell in a worksheet or the previous option in a dialog box.",
+"keys": "Shift+Tab"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one cell up in a worksheet.",
+"keys": "Up arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one cell down in a worksheet.",
+"keys": "Down arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one cell left in a worksheet.",
+"keys": "Left arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one cell right in a worksheet.",
+"keys": "Right arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move to the edge of the current data region in a worksheet.",
+"keys": "Ctrl+Arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Enter the End mode, move to the next nonblank cell in the same column or row as the active cell, and turn off End mode. If the cells are blank, move to the last cell in the row or column.",
+"keys": "End, Arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move to the last cell on a worksheet, to the lowest used row of the rightmost used column.",
+"keys": "Ctrl+End"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Extend the selection of cells to the last used cell on the worksheet (lower-right corner).",
+"keys": "Ctrl+Shift+End"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move to the cell in the upper-left corner of the window when Scroll lock is turned on.",
+"keys": "Home+Scroll lock"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move to the beginning of a worksheet.",
+"keys": "Ctrl+Home"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one screen down in a worksheet.",
+"keys": "Page down"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move to the next sheet in a workbook.",
+"keys": "Ctrl+Page down"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one screen to the right in a worksheet.",
+"keys": "Alt+Page down"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one screen up in a worksheet.",
+"keys": "Page up"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one screen to the left in a worksheet.",
+"keys": "Alt+Page up"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move to the previous sheet in a workbook.",
+"keys": "Ctrl+Page up"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Move one cell to the right in a worksheet. Or, in a protected worksheet, move between unlocked cells.",
+"keys": "Tab key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Open the list of validation choices on a cell that has data validation option applied to it.",
+"keys": "Alt+Down arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Cycle through floating shapes, such as text boxes or images.",
+"keys": "Ctrl+Alt+5, then the Tab key repeatedly"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Exit the floating shape navigation and return to the normal navigation.",
+"keys": "Esc"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Scroll horizontally.",
+"keys": "Ctrl+Shift, then scroll your mouse wheel up to go left, down to go right"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Zoom in.",
+"keys": "Ctrl+Alt+Equal sign (=)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for navigating in cells",
+"todo": "Zoom out.",
+"keys": "Ctrl+Alt+Minus sign (-)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Open the Format Cells dialog box.",
+"keys": "Ctrl+1"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Format fonts in the Format Cells dialog box.",
+"keys": "Ctrl+Shift+F"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Edit the active cell and put the insertion point at the end of its contents. Or, if editing is turned off for the cell, move the insertion point into the formula bar. If editing a formula, toggle Point mode off or on so you can use the arrow keys to create a reference.",
+"keys": "F2"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Insert a note. Open and edit a cell note.",
+"keys": "Shift+F2 Shift+F2"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Insert a threaded comment. Open and reply to a threaded comment.",
+"keys": "Ctrl+Shift+F2 Ctrl+Shift+F2"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Open the Insert dialog box to insert blank cells.",
+"keys": "Ctrl+Shift+Plus sign (+)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Open the Delete dialog box to delete selected cells.",
+"keys": "Ctrl+Minus sign (-)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Enter the current time.",
+"keys": "Ctrl+Shift+Colon (:)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Enter the current date.",
+"keys": "Ctrl+Semicolon (;)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Switch between displaying cell values or formulas in the worksheet.",
+"keys": "Ctrl+Grave accent (`)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Copy a formula from the cell above the active cell into the cell or the formula bar.",
+"keys": "Ctrl+Apostrophe (')"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Move the selected cells.",
+"keys": "Ctrl+X"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Copy the selected cells.",
+"keys": "Ctrl+C"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Paste content at the insertion point, replacing any selection.",
+"keys": "Ctrl+V"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Open the Paste Special dialog box.",
+"keys": "Ctrl+Alt+V"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Italicize text or remove italic formatting.",
+"keys": "Ctrl+I or Ctrl+3"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Bold text or remove bold formatting.",
+"keys": "Ctrl+B or Ctrl+2"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Underline text or remove underline.",
+"keys": "Ctrl+U or Ctrl+4"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply or remove strikethrough formatting.",
+"keys": "Ctrl+5"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Switch between hiding objects, displaying objects, and displaying placeholders for objects.",
+"keys": "Ctrl+6"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply an outline border to the selected cells.",
+"keys": "Ctrl+Shift+Ampersand sign (&)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Remove the outline border from the selected cells.",
+"keys": "Ctrl+Shift+Underscore (_)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Display or hide the outline symbols.",
+"keys": "Ctrl+8"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Use the Fill Down command to copy the contents and format of the topmost cell of a selected range into the cells below.",
+"keys": "Ctrl+D"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the General number format.",
+"keys": "Ctrl+Shift+Tilde sign (~)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the Currency format with two decimal places (negative numbers in parentheses).",
+"keys": "Ctrl+Shift+Dollar sign ($)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the Percentage format with no decimal places.",
+"keys": "Ctrl+Shift+Percent sign (%)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the Scientific number format with two decimal places.",
+"keys": "Ctrl+Shift+Caret sign (^)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the Date format with the day, month, and year.",
+"keys": "Ctrl+Shift+Number sign (#)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the Time format with the hour and minute, and AM or PM.",
+"keys": "Ctrl+Shift+At sign (@)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the Number format with two decimal places, thousands separator, and minus sign (-) for negative values.",
+"keys": "Ctrl+Shift+Exclamation point (!)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Open the Insert hyperlink dialog box.",
+"keys": "Ctrl+K"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Check spelling in the active worksheet or selected range.",
+"keys": "F7"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Display the Quick Analysis options for selected cells that contain data.",
+"keys": "Ctrl+Q"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Display the Create Table dialog box.",
+"keys": "Ctrl+L or Ctrl+T"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Open the Workbook Statistics dialog box.",
+"keys": "Ctrl+Shift+G"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste all cell contents and formatting.",
+"keys": "A"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only the formulas as entered in the formula bar.",
+"keys": "F"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only the values (not the formulas).",
+"keys": "V"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only the copied formatting.",
+"keys": "T"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only comments and notes attached to the cell.",
+"keys": "C"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only the data validation settings from copied cells.",
+"keys": "N"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste all cell contents and formatting from copied cells.",
+"keys": "H"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste all cell contents without borders.",
+"keys": "X"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only column widths from copied cells.",
+"keys": "W"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only formulas and number formats from copied cells.",
+"keys": "R"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts in the Paste Special dialog box in Excel",
+"todo": "Paste only the values (not formulas) and number formats from copied cells.",
+"keys": "U"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select the entire worksheet.",
+"keys": "Ctrl+A or Ctrl+Shift+Spacebar"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select the current and next sheet in a workbook.",
+"keys": "Ctrl+Shift+Page down"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select the current and previous sheet in a workbook.",
+"keys": "Ctrl+Shift+Page up"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Extend the selection of cells by one cell.",
+"keys": "Shift+Arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Extend the selection of cells to the last nonblank cell in the same column or row as the active cell, or if the next cell is blank, to the next nonblank cell.",
+"keys": "Ctrl+Shift+Arrow key"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Turn extend mode on and use the arrow keys to extend a selection. Press again to turn off.",
+"keys": "F8"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Add a non-adjacent cell or range to a selection of cells by using the arrow keys.",
+"keys": "Shift+F8"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Start a new line in the same cell.",
+"keys": "Alt+Enter"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Fill the selected cell range with the current entry.",
+"keys": "Ctrl+Enter"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Complete a cell entry and select the cell above.",
+"keys": "Shift+Enter"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select an entire column in a worksheet.",
+"keys": "Ctrl+Spacebar"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select an entire row in a worksheet.",
+"keys": "Shift+Spacebar"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select all objects on a worksheet when an object is selected.",
+"keys": "Ctrl+Shift+Spacebar"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Extend the selection of cells to the beginning of the worksheet.",
+"keys": "Ctrl+Shift+Home"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select the current region if the worksheet contains data. Press a second time to select the current region and its summary rows. Press a third time to select the entire worksheet.",
+"keys": "Ctrl+A or Ctrl+Shift+Spacebar"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select the current region around the active cell.",
+"keys": "Ctrl+Shift+Asterisk sign (*)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Select the first command on the menu when a menu or submenu is visible.",
+"keys": "Home"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Repeat the last command or action, if possible.",
+"keys": "Ctrl+Y"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Undo the last action.",
+"keys": "Ctrl+Z"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Expand grouped rows or columns.",
+"keys": "While hovering over the collapsed items, press and hold the Shift key and scroll down."
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for making selections and performing actions",
+"todo": "Collapse grouped rows or columns.",
+"keys": "While hovering over the expanded items, press and hold the Shift key and scroll up."
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Turn on or off tooltips for checking formulas directly in the formula bar or in the cell you're editing.",
+"keys": "Ctrl+Alt+P"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Expand or collapse the formula bar.",
+"keys": "Ctrl+Shift+U"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Cancel an entry in the cell or formula bar.",
+"keys": "Esc"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Complete an entry in the formula bar and select the cell below.",
+"keys": "Enter"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Move the cursor to the end of the text when in the formula bar.",
+"keys": "Ctrl+End"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Select all text in the formula bar from the cursor position to the end.",
+"keys": "Ctrl+Shift+End"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Calculate all worksheets in all open workbooks.",
+"keys": "F9"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Calculate the active worksheet.",
+"keys": "Shift+F9"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Calculate all worksheets in all open workbooks, regardless of whether they have changed since the last calculation.",
+"keys": "Ctrl+Alt+F9"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Check dependent formulas, and then calculate all cells in all open workbooks, including cells not marked as needing to be calculated.",
+"keys": "Ctrl+Alt+Shift+F9"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Display the menu or message for an Error Checking button.",
+"keys": "Alt+Shift+F10"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Display the Function Arguments dialog box when the insertion point is to the right of a function name in a formula.",
+"keys": "Ctrl+A"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Insert argument names and parentheses when the insertion point is to the right of a function name in a formula.",
+"keys": "Ctrl+Shift+A"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Insert the Sum formula",
+"keys": "Alt+Equal sign (=)"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Invoke Flash Fill to automatically recognize patterns in adjacent columns and fill the current column",
+"keys": "Ctrl+E"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Cycle through all combinations of absolute and relative references in a formula if a cell reference or range is selected.",
+"keys": "F4"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Insert a function.",
+"keys": "Shift+F3"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Copy the value from the cell above the active cell into the cell or the formula bar.",
+"keys": "Ctrl+Shift+Straight quotation mark (\")"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Create an embedded chart of the data in the current range.",
+"keys": "Alt+F1"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Create a chart of the data in the current range in a separate Chart sheet.",
+"keys": "F11"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Define a name to use in references.",
+"keys": "Alt+M, M, D"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Paste a name from the Paste Name dialog box (if names have been defined in the workbook).",
+"keys": "F3"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Move to the first field in the next record of a data form.",
+"keys": "Enter"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Create, run, edit, or delete a macro.",
+"keys": "Alt+F8"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Open the Microsoft Visual Basic For Applications Editor.",
+"keys": "Alt+F11"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for working with data, functions, and the formula bar",
+"todo": "Open the Power Query Editor",
+"keys": "Alt+F12"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for refreshing external data",
+"todo": "Stop a refresh operation.",
+"keys": "Esc"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for refreshing external data",
+"todo": "Refresh data in the current worksheet.",
+"keys": "Ctrl+F5"
+},
+{
+"platform": "Windows",
+"section": "Keyboard shortcuts for refreshing external data",
+"todo": "Refresh all data in the workbook.",
+"keys": "Ctrl+Alt+F5"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Open the context menu for the selected cell, column, or row.",
+"keys": "Shift+F10"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Select the entire table.",
+"keys": "Ctrl+A"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Copy selected data.",
+"keys": "Ctrl+C"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Delete the table.",
+"keys": "Ctrl+D"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move the table.",
+"keys": "Ctrl+M"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Rename the table.",
+"keys": "Ctrl+R"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Save the file.",
+"keys": "Ctrl+S"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Redo the last action.",
+"keys": "Ctrl+Y"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Select the current column.",
+"keys": "Ctrl+Spacebar"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Select the current row.",
+"keys": "Shift+Spacebar"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Select all cells from the current location to the last cell of the column.",
+"keys": "Shift+Page down"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Select all cells from the current location to the first cell of the column.",
+"keys": "Shift+Page up"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Select all cells from the current location to the last cell of the row.",
+"keys": "Shift+End"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Select all cells from the current location to the first cell of the row.",
+"keys": "Shift+Home"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the previous table.",
+"keys": "Ctrl+Page up"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the next table.",
+"keys": "Ctrl+Page down"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the first cell in the upper-left corner of selected table.",
+"keys": "Ctrl+Home"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the last cell in the lower-right corner of selected table.",
+"keys": "Ctrl+End"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the first cell of the selected row.",
+"keys": "Ctrl+Left arrow key"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the last cell of the selected row.",
+"keys": "Ctrl+Right arrow key"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the first cell of the selected column.",
+"keys": "Ctrl+Up arrow key"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Move to the last cell of selected column.",
+"keys": "Ctrl+Down arrow key"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Close a dialog box or cancel a process, such as a paste operation.",
+"keys": "Ctrl+Esc"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Open the AutoFilter Menu dialog box.",
+"keys": "Alt+Down arrow key"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Open the Go To dialog box.",
+"keys": "F5"
+},
+{
+"platform": "Windows",
+"section": "Power Pivot keyboard shortcuts",
+"todo": "Recalculate all formulas in the Power Pivot window. For more information, see Recalculate Formulas in Power Pivot.",
+"keys": "F9"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Send your prompt, in the Copilot in Excel task pane.",
+"keys": "Enter"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Stop or cancel the Copilot in Excel request.",
+"keys": "Esc"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Accept changes made by Copilot in Excel.",
+"keys": "Ctrl+Enter"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Switch between edit, chat, and plan mode in the Copilot in Excel task pane.",
+"keys": "Ctrl+Shift+M"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Navigate between chat responses in the Copilot in Excel task pane.",
+"keys": "Alt+C"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Confirm use of selected files in the Copilot in Excel task pane.",
+"keys": "Ctrl+J"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Start dictation for Copilot in Excel.",
+"keys": "Alt+Shift+H"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Open the Copilot in Excel task pane.",
+"keys": "Alt+C"
+},
+{
+"platform": "Windows",
+"section": "Copilot in Excel",
+"todo": "Move focus between the Excel grid and the Copilot in Excel task pane.",
+"keys": "F6"
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "Key",
+"keys": "Description"
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F1",
+"keys": "F1 alone: displays the Excel Help task pane.Ctrl+F1: displays or hides the ribbon.Alt+F1: creates an embedded chart of the data in the current range.Alt+Shift+F1: inserts a new worksheet.Ctrl+Shift+F1: toggles full screen mode"
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F2",
+"keys": "F2 alone: edit the active cell and put the insertion point at the end of its contents. Or, if editing is turned off for the cell, move the insertion point into the formula bar. If editing a formula, toggle Point mode off or on so you can use the arrow keys to create a reference.Shift+F2: adds or edits a cell note.Ctrl+F2: edit the active cell in the formula bar. If already editing the active cell, shift focus between formula and in cell editor."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F3",
+"keys": "F3 alone: displays the Paste Name dialog box. Available only if names have been defined in the workbook.Shift+F3: displays the Insert Function dialog box."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F4",
+"keys": "F4 alone: repeats the last command or action, if possible. When a cell reference or range is selected in a formula, F4 cycles through all the various combinations of absolute and relative references.Ctrl+F4: closes the selected workbook window.Alt+F4: closes Excel."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F5",
+"keys": "F5 alone: displays the Go To dialog box.Ctrl+F5: restores the window size of the selected workbook window."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F6",
+"keys": "F6 alone: switches between the worksheet, ribbon, task pane, and Zoom controls. In a worksheet that has been split, F6 includes the split panes when switching between panes and the ribbon area.Shift+F6: switches between the worksheet, Zoom controls, task pane, and ribbon.Ctrl+F6: switches between two Excel windows.Ctrl+Shift+F6: switches between all Excel windows."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F7",
+"keys": "F7 alone: Opens the Spelling dialog box to check spelling in the active worksheet or selected range.Ctrl+F7: performs the Move command on the workbook window when it is not maximized. Use the arrow keys to move the window, and when finished press Enter, or Esc to cancel."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F8",
+"keys": "F8 alone: turns extend mode on or off. In extend mode, Extended Selection appears in the status line, and the arrow keys extend the selection.Shift+F8: enables you to add a non-adjacent cell or range to a selection of cells by using the arrow keys.Ctrl+F8: performs the Size command when a workbook is not maximized.Alt+F8: displays the Macro dialog box to create, run, edit, or delete a macro."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F9",
+"keys": "F9 alone: calculates all worksheets in all open workbooks.Shift+F9: calculates the active worksheet.Ctrl+Alt+F9: calculates all worksheets in all open workbooks, regardless of whether they have changed since the last calculation.Ctrl+Alt+Shift+F9: rechecks dependent formulas, and then calculates all cells in all open workbooks, including cells not marked as needing to be calculated.Ctrl+F9: minimizes a workbook window to an icon."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F10",
+"keys": "F10 alone: turns key tips on or off. (Pressing Alt does the same thing.)Shift+F10: displays the context menu for a selected item.Alt+Shift+F10: displays the menu or message for an Error Checking button.Ctrl+F10: maximizes or restores the selected workbook window."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F11",
+"keys": "F11 alone: creates a chart of the data in the current range in a separate Chart sheet.Shift+F11: inserts a new worksheet.Alt+F11: opens the Microsoft Visual Basic For Applications Editor, in which you can create a macro by using Visual Basic for Applications (VBA)."
+},
+{
+"platform": "Windows",
+"section": "Function keys",
+"todo": "F12",
+"keys": "F12 alone: displays the Save As dialog box."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Alt",
+"keys": "Displays the Key Tips (new shortcuts) on the ribbon.For example, Alt, W, P switches the worksheet to Page Layout view.Alt, W, L switches the worksheet to Normal view.Alt, W, I switches the worksheet to Page Break Preview view."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Arrow keys",
+"keys": "Move one cell up, down, left, or right in a worksheet.Ctrl+Arrow key moves to the edge of the current data region in a worksheet.Shift+Arrow key extends the selection of cells by one cell.Ctrl+Shift+Arrow key extends the selection of cells to the last nonblank cell in the same column or row as the active cell, or if the next cell is blank, extends the selection to the next nonblank cell.Left or Right arrow key selects the tab to the left or right when the ribbon is selected. When a submenu is open or selected, these arrow keys switch between the main menu and the submenu. When a ribbon tab is selected, these keys navigate the tab buttons.Down or Up arrow key selects the next or previous command when a menu or submenu is open. When a ribbon tab is selected, these keys navigate up or down the tab group.In a dialog box, arrow keys move between options in an open drop-down list, or between options in a group of options.Down or Alt+Down arrow key opens a selected drop-down list."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Backspace",
+"keys": "Deletes one character to the left in the formula bar.Clears the content of the active cell.In cell editing mode, it deletes the character to the left of the insertion point."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Delete",
+"keys": "Removes the cell contents (data and formulas) from selected cells without affecting cell formats, threaded comments, or notes.In cell editing mode, it deletes the character to the right of the insertion point."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "End",
+"keys": "End turns End mode on or off. In End mode, you can press an arrow key to move to the next nonblank cell in the same column or row as the active cell. End mode turns off automatically after pressing the arrow key. Make sure to press End again before pressing the next arrow key. End mode is shown in the status bar when it is on.If the cells are blank, pressing End followed by an arrow key moves to the last cell in the row or column.End also selects the last command on the menu when a menu or submenu is visible.Ctrl+End moves to the last cell on a worksheet, to the lowest used row of the rightmost used column. If the cursor is in the formula bar, Ctrl+End moves the cursor to the end of the text.Ctrl+Shift+End extends the selection of cells to the last used cell on the worksheet (lower-right corner). If the cursor is in the formula bar, Ctrl+Shift+End selects all text in the formula bar from the cursor position to the end—this does not affect the height of the formula bar."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Enter",
+"keys": "Completes a cell entry from the cell or the formula bar and selects the cell below (by default).In a data form, it moves to the first field in the next record.Opens a selected menu (press F10 to activate the menu bar) or performs the action for a selected command.In a dialog box, it performs the action for the default command button in the dialog box (the button with the bold outline, often the OK button).Alt+Enter starts a new line in the same cell.Ctrl+Enter fills the selected cell range with the current entry.Shift+Enter completes a cell entry and selects the cell above."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Esc",
+"keys": "Cancels an entry in the cell or formula bar.Closes an open menu or submenu, dialog box, or message window."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Home",
+"keys": "Moves to the beginning of a row in a worksheet.Moves to the cell in the upper-left corner of the window when Scroll lock is turned on.Selects the first command on the menu when a menu or submenu is visible.Ctrl+Home moves to the beginning of a worksheet.Ctrl+Shift+Home extends the selection of cells to the beginning of the worksheet."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Page down",
+"keys": "Moves one screen down in a worksheet.Alt+Page down moves one screen to the right in a worksheet.Ctrl+Page down moves to the next sheet in a workbook.Ctrl+Shift+Page down selects the current and next sheet in a workbook."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Page up",
+"keys": "Moves one screen up in a worksheet.Alt+Page up moves one screen to the left in a worksheet.Ctrl+Page up moves to the previous sheet in a workbook.Ctrl+Shift+Page up selects the current and previous sheet in a workbook."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Shift",
+"keys": "Hold the Shift key while you drag a selected row, column, or selected cells to move the selected cells and drop to insert them in a new location."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Spacebar",
+"keys": "In a dialog box, performs the action for the selected button, or selects or clears a checkbox.Ctrl+Spacebar selects an entire column in a worksheet.Shift+Spacebar selects an entire row in a worksheet.Ctrl+Shift+Spacebar selects the entire worksheet.If the worksheet contains data, Ctrl+Shift+Spacebar selects the current region. Pressing Ctrl+Shift+Spacebar a second time selects the current region and its summary rows. Pressing Ctrl+Shift+Spacebar a third time selects the entire worksheet.When an object is selected, Ctrl+Shift+Spacebar selects all objects on a worksheet.Alt+Spacebar displays the Control menu for the Excel window."
+},
+{
+"platform": "Windows",
+"section": "Other useful shortcut keys",
+"todo": "Tab key",
+"keys": "Moves one cell to the right in a worksheet.Moves between unlocked cells in a protected worksheet.Moves to the next option or option group in a dialog box.Shift+Tab moves to the previous cell in a worksheet or the previous option in a dialog box.Ctrl+Tab switches to the next tab in a dialog box, or (if no dialog box is open) switches between two Excel windows.Ctrl+Shift+Tab switches to the previous tab in a dialog box, or (if no dialog box is open) switches between all Excel windows."
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Paste selection.",
+"keys": "Cmd+V or Ctrl+V"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Copy selection.",
+"keys": "Cmd+C or Ctrl+C"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Clear selection.",
+"keys": "Delete"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Save workbook.",
+"keys": "Cmd+S or Ctrl+S"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Undo action.",
+"keys": "Cmd+Z or Ctrl+Z"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Redo action.",
+"keys": "Cmd+Y or Ctrl+Y or Cmd+Shift+Z"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Cut selection.",
+"keys": "Cmd+X or Ctrl+X or Shift+"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Apply bold formatting.",
+"keys": "Cmd+B or Ctrl+B"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Print workbook.",
+"keys": "Cmd+P or Ctrl+P"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Open Visual Basic.",
+"keys": "Option+F11"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Fill cells down.",
+"keys": "Cmd+D or Ctrl+D"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Fill cells right.",
+"keys": "Cmd+R or Ctrl+R"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Insert cells.",
+"keys": "Ctrl+Shift+Equal sign ( = )"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Delete cells.",
+"keys": "Cmd+Hyphen (-) or Ctrl+Hyphen (-)"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Calculate all open workbooks.",
+"keys": "Cmd+Equal sign ( = ) or F9"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Close window.",
+"keys": "Cmd+W or Ctrl+W"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Quit Excel.",
+"keys": "Cmd+Q"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Display the Go To dialog box.",
+"keys": "Ctrl+G or F5"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Display the Format Cells dialog box.",
+"keys": "Cmd+1 or Ctrl+1"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Display the Replace dialog box.",
+"keys": "Ctrl+H or Cmd+Shift+H"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Use Paste Special.",
+"keys": "Cmd+Ctrl+V or Ctrl+Option+V or Cmd+Option+V"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Apply underline formatting.",
+"keys": "Cmd+U"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Apply italic formatting.",
+"keys": "Cmd+I or Ctrl+I"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Open a new blank workbook.",
+"keys": "Cmd+N or Ctrl+N"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Create a new workbook from template.",
+"keys": "Cmd+Shift+P"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Display the Save As dialog box.",
+"keys": "Cmd+Shift+S or F12"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Display the Help window.",
+"keys": "F1 or Cmd+Forward slash (/)"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Select all.",
+"keys": "Cmd+A or Cmd+Shift+Spacebar"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Add or remove a filter.",
+"keys": "Cmd+Shift+F or Ctrl+Shift+L"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Minimize or maximize the ribbon tabs.",
+"keys": "Cmd+Option+R"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Display the Open dialog box.",
+"keys": "Cmd+O or Ctrl+O"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Check spelling.",
+"keys": "F7"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Open the thesaurus.",
+"keys": "Shift+F7"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Display the Formula Builder.",
+"keys": "Shift+F3"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Open the Define Name dialog box.",
+"keys": "Cmd+F3"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Insert or reply to a threaded comment.",
+"keys": "Cmd+Return"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Open the Create names dialog box.",
+"keys": "Cmd+Shift+F3"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Insert a new sheet. *",
+"keys": "Shift+F11"
+},
+{
+"platform": "macOS",
+"section": "Frequently used shortcuts",
+"todo": "Print preview.",
+"keys": "Cmd+P or Ctrl+P"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Expand or minimize the ribbon.",
+"keys": "Cmd+Option+R"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Switch to full screen view.",
+"keys": "Cmd+Ctrl+F"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Switch to the next application.",
+"keys": "Cmd+Tab"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Switch to the previous application.",
+"keys": "Shift+ +Tab"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Close the active workbook window.",
+"keys": "Cmd+W"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Take a screenshot and save it on your desktop.",
+"keys": "Shift+Cmd+3"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Minimize the active window.",
+"keys": "Ctrl+F9"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Maximize or restore the active window.",
+"keys": "Ctrl+F10 or Cmd+F10"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Hide Excel.",
+"keys": "Cmd+H"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Move to the next box, option, control, or command.",
+"keys": "Tab key"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Move to the previous box, option, control, or command.",
+"keys": "Shift+Tab"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Exit a dialog box or cancel an action.",
+"keys": "Esc"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Perform the action assigned to the default button (the button with the bold outline).",
+"keys": "Return"
+},
+{
+"platform": "macOS",
+"section": "Work in windows and dialog boxes",
+"todo": "Cancel the command and close the dialog box or menu.",
+"keys": "Esc"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move one cell up, down, left, or right.",
+"keys": "Arrow keys"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move to the edge of the current data region.",
+"keys": "Cmd+Arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move to the beginning of the row.",
+"keys": "Home On a MacBook, Fn+Left arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move to the beginning of the sheet.",
+"keys": "Ctrl+Home On a MacBook, Ctrl+Fn+Left arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move to the last cell in use on the sheet.",
+"keys": "Ctrl+End On a MacBook, Ctrl+Fn+Right arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move down one screen.",
+"keys": "Page down On a MacBook, Fn+Down arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move up one screen.",
+"keys": "Page up On a MacBook, Fn+Up arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move one screen to the right.",
+"keys": "Option+Page down On a MacBook, Fn+Option+Down arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move one screen to the left.",
+"keys": "Option+Page up On a MacBook, Fn+Option+Up arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move to the next sheet in the workbook.",
+"keys": "Ctrl+Page down or Option+Right arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move to the previous sheet in the workbook.",
+"keys": "Ctrl+Page down or Option+Left arrow key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Scroll to display the active cell.",
+"keys": "Ctrl+Delete"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Display the Go To dialog box.",
+"keys": "Ctrl+G"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Display the Find dialog box.",
+"keys": "Ctrl+F or Shift+F5"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Access search (when in a cell or when a cell is selected).",
+"keys": "Cmd+F"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Move between unlocked cells on a protected sheet.",
+"keys": "Tab key"
+},
+{
+"platform": "macOS",
+"section": "Move and scroll in a sheet or workbook",
+"todo": "Scroll horizontally.",
+"keys": "Shift, then scroll the mouse wheel up for left, down for right"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Edit the selected cell.",
+"keys": "F2"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Complete a cell entry and move forward in the selection.",
+"keys": "Return"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Start a new line in the same cell.",
+"keys": "Option+Return or Ctrl+Option+Return"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Fill the selected cell range with the text that you type.",
+"keys": "Cmd+Return or Ctrl+Return"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Complete a cell entry and move up in the selection.",
+"keys": "Shift+Return"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Complete a cell entry and move to the right in the selection.",
+"keys": "Tab key"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Complete a cell entry and move to the left in the selection.",
+"keys": "Shift+Tab"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Cancel a cell entry.",
+"keys": "Esc"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Delete the character to the left of the insertion point or delete the selection.",
+"keys": "Delete"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Delete the character to the right of the insertion point or delete the selection. Note: Some smaller keyboards do not have this key.",
+"keys": "On a MacBook, Fn+Delete"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Delete text to the end of the line. Note: Some smaller keyboards do not have this key.",
+"keys": "Ctrl+ On a MacBook, Ctrl+Fn+Delete"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Move one character up, down, left, or right.",
+"keys": "Arrow keys"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Move to the beginning of the line.",
+"keys": "Home On a MacBook, Fn+Left arrow key"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Insert a note.",
+"keys": "Shift+F2"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Open and edit a cell note.",
+"keys": "Shift+F2"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Insert a threaded comment.",
+"keys": "Cmd+Shift+F2"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Open and reply to a threaded comment.",
+"keys": "Cmd+Shift+F2"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Fill down.",
+"keys": "Ctrl+D or Cmd+D"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Fill to the right.",
+"keys": "Ctrl+R or Cmd+R"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "",
+"keys": "Ctrl+E"
+},
+{
+"platform": "macOS",
+"section": "Enter data on a sheet",
+"todo": "Define a name.",
+"keys": "Ctrl+L"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Turn on or off tooltips for checking formulas directly in the formula bar.",
+"keys": "Ctrl+Option+P"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Expand or collapse the formula bar.",
+"keys": "Ctrl+Shift+U"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Edit the active cell and then clear it or delete the preceding character in the active cell as you edit the cell contents.",
+"keys": "Delete"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Complete a cell entry.",
+"keys": "Return"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Enter a formula as an array formula.",
+"keys": "Shift+Cmd+Return or Ctrl+Shift+Return"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Cancel an entry in the cell or formula bar.",
+"keys": "Esc"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Display the Formula Builder after you type a valid function name in a formula",
+"keys": "Ctrl+A"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Insert a hyperlink.",
+"keys": "Cmd+K or Ctrl+K"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Edit the active cell and position the insertion point at the end of the line.",
+"keys": "Ctrl+U"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Open the Formula Builder.",
+"keys": "Shift+F3"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Calculate the active sheet.",
+"keys": "Shift+F9"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Display the context menu.",
+"keys": "Shift+F10"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Start a formula.",
+"keys": "Equal sign ( = )"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Toggle the formula reference style between absolute, relative, and mixed.",
+"keys": "Cmd+T or F4"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Insert the AutoSum formula.",
+"keys": "Shift+Cmd+T"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Enter the date.",
+"keys": "Ctrl+Semicolon (;)"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Enter the time.",
+"keys": "Cmd+Semicolon (;)"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Copy the value from the cell above the active cell into the cell or the formula bar.",
+"keys": "Ctrl+Shift+Inch mark/Straight double quote (\")"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Alternate between displaying cell values and displaying cell formulas.",
+"keys": "Ctrl+Grave accent (`)"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Copy a formula from the cell above the active cell into the cell or the formula bar.",
+"keys": "Ctrl+Apostrophe (')"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Display the AutoComplete list.",
+"keys": "Option+Down arrow key"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Open the Smart Lookup pane.",
+"keys": "Ctrl+Option+Cmd+L"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Calculate all worksheets in all open workbooks.",
+"keys": "Ctrl+Option+F9"
+},
+{
+"platform": "macOS",
+"section": "Work in cells or the Formula bar",
+"todo": "Check dependent formulas, and then calculate all cells in all open workbooks.",
+"keys": "Ctrl+Option+Shift+F9"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Create a table.",
+"keys": "Cmd+T or Ctrl+T"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Insert a line break in a cell.",
+"keys": "Cmd+Option+Return or Ctrl+Option+Return"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Insert special characters like symbols, including emoji.",
+"keys": "Ctrl+Cmd+Spacebar"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Increase font size.",
+"keys": "Shift+Cmd+Right angle bracket (>)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Decrease font size.",
+"keys": "Shift+Cmd+Left angle bracket (<)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Align center.",
+"keys": "Cmd+E"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Align left.",
+"keys": "Cmd+L"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Display the Modify Cell Style dialog box.",
+"keys": "Shift+Cmd+L"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Display the Format Cells dialog box.",
+"keys": "Cmd+1"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the general number format.",
+"keys": "Ctrl+Shift+Tilde (~)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the currency format with two decimal places (negative numbers appear in red with parentheses).",
+"keys": "Ctrl+Shift+Dollar sign ($)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the percentage format with no decimal places.",
+"keys": "Ctrl+Shift+Percent sign (%)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the exponential number format with two decimal places.",
+"keys": "Ctrl+Shift+Caret (^)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the date format with the day, month, and year.",
+"keys": "Ctrl+Shift+Number sign (#)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the time format with the hour and minute, and indicate AM or PM.",
+"keys": "Ctrl+Shift+At symbol (@)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the number format with two decimal places, thousands separator, and minus sign (-) for negative values.",
+"keys": "Ctrl+Shift+Exclamation point (!)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply the outline border around the selected cells.",
+"keys": "Cmd+Option+Zero (0)"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Add an outline border to the right of the selection.",
+"keys": "Cmd+Option+Right arrow key"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Add an outline border to the left of the selection.",
+"keys": "Cmd+Option+Left arrow key"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Add an outline border to the top of the selection.",
+"keys": "Cmd+Option+Up arrow key"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Add an outline border to the bottom of the selection.",
+"keys": "Cmd+Option+Down arrow key"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Remove outline borders.",
+"keys": "Cmd+Option+Hyphen"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply or remove bold formatting.",
+"keys": "Cmd+B"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply or remove italic formatting.",
+"keys": "Cmd+I"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply or remove underline formatting.",
+"keys": "Cmd+U"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Apply or remove strikethrough formatting.",
+"keys": "Shift+Cmd+X"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Hide a column.",
+"keys": "Cmd+Right parenthesis ()) or Ctrl+Right parenthesis ())"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Unhide a column.",
+"keys": "Shift+Cmd+Right parenthesis ()) or Ctrl+Shift+Right parenthesis ())"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Hide a row.",
+"keys": "Cmd+Left parenthesis (() or Ctrl+Left parenthesis (()"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Unhide a row.",
+"keys": "Shift+Cmd+Left parenthesis (() or Ctrl+Shift+Left parenthesis (()"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Edit the active cell.",
+"keys": "Ctrl+U"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Cancel an entry in the cell or the formula bar.",
+"keys": "Esc"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Paste text into the active cell.",
+"keys": "Cmd+V"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Complete a cell entry",
+"keys": "Return"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Give selected cells the current cell's entry.",
+"keys": "Cmd+Return or Ctrl+Return"
+},
+{
+"platform": "macOS",
+"section": "Format and edit data",
+"todo": "Display the Formula Builder after you type a valid function name in a formula.",
+"keys": "Ctrl+A"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Extend the selection by one cell.",
+"keys": "Shift+Arrow key"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Extend the selection to the last nonblank cell in the same column or row as the active cell.",
+"keys": "Shift+Cmd+Arrow key"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Extend the selection to the beginning of the row.",
+"keys": "Shift+Home On a MacBook, Shift+Fn+Left arrow key"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Extend the selection to the beginning of the sheet.",
+"keys": "Ctrl+Shift+Home On a MacBook, Ctrl+Shift+Fn+Left arrow key"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Extend the selection to the last cell used on the sheet (lower-right corner).",
+"keys": "Ctrl+Shift+End On a MacBook, Ctrl+Shift+Fn+Right arrow key"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select the entire column. *",
+"keys": "Ctrl+Spacebar"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select the entire row.",
+"keys": "Shift+Spacebar"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select the current region or entire sheet. Press more than once to expand the selection.",
+"keys": "Cmd+A"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select only visible cells.",
+"keys": "Shift+Cmd+Asterisk (*)"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select only the active cell when multiple cells are selected.",
+"keys": "Shift+Delete (not the forward delete key found on full keyboards)"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Extend the selection down one screen.",
+"keys": "Shift+Page down On a MacBook, Shift+Fn+Down arrow key"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Extend the selection up one screen",
+"keys": "Shift+Page up On a MacBook, Shift+Fn+Up arrow key"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Alternate between hiding objects, displaying objects, and displaying placeholders for objects.",
+"keys": "Ctrl+6"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Turn on the capability to extend a selection by using the arrow keys.",
+"keys": "F8"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Add another range of cells to the selection.",
+"keys": "Shift+F8"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select the current array, which is the array that the active cell belongs to.",
+"keys": "Ctrl+Forward slash (/)"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select cells in a row that don't match the value in the active cell in that row. You must select the row starting with the active cell.",
+"keys": "Ctrl+Backward slash (\\)"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select only cells that are directly referred to by formulas in the selection.",
+"keys": "Ctrl+Shift+Left bracket ([)"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select all cells that are directly or indirectly referred to by formulas in the selection.",
+"keys": "Ctrl+Shift+Left brace ({)"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select only cells with formulas that refer directly to the active cell.",
+"keys": "Ctrl+Right bracket (])"
+},
+{
+"platform": "macOS",
+"section": "Select cells, columns, or rows",
+"todo": "Select all cells with formulas that refer directly or indirectly to the active cell.",
+"keys": "Ctrl+Shift+Right brace (})"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Copy a selection.",
+"keys": "Cmd+C or Ctrl+V"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Paste a selection.",
+"keys": "Cmd+V or Ctrl+V"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Cut a selection.",
+"keys": "Cmd+X or Ctrl+X"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Clear a selection.",
+"keys": "Delete"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Delete the selection.",
+"keys": "Ctrl+Hyphen"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Undo the last action.",
+"keys": "Cmd+Z"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Unhide a column.",
+"keys": "Cmd+Shift+Right parenthesis ()) or Ctrl+Shift+Right parenthesis ())"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Unhide a row.",
+"keys": "Cmd+Shift+Left parenthesis (() or Ctrl+Shift+Left parenthesis (()"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Move selected rows, columns, or cells.",
+"keys": "Hold the Shift key while you drag a selected row, column, or selected cells to move the selected cells and drop to insert them in a new location. If you don't hold the Shift key while you drag and drop, the selected cells will be cut from the original location and pasted to the new location (not inserted)."
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Move from top to bottom within the selection (down). *",
+"keys": "Return"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Move from bottom to top within the selection (up). *",
+"keys": "Shift+Return"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Move from left to right within the selection, or move down one cell if only one column is selected.",
+"keys": "Tab key"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Move from right to left within the selection, or move up one cell if only one column is selected.",
+"keys": "Shift+Tab"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Move clockwise to the next corner of the selection.",
+"keys": "Ctrl+Period (.)"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Group selected cells.",
+"keys": "Cmd+Shift+K"
+},
+{
+"platform": "macOS",
+"section": "Work with a selection",
+"todo": "Ungroup selected cells.",
+"keys": "Cmd+Shift+J"
+},
+{
+"platform": "macOS",
+"section": "Use charts",
+"todo": "Insert a new chart sheet. *",
+"keys": "F11"
+},
+{
+"platform": "macOS",
+"section": "Use charts",
+"todo": "Cycle through chart object selection.",
+"keys": "Arrow keys"
+},
+{
+"platform": "macOS",
+"section": "Sort, filter, and use PivotTable reports",
+"todo": "Open the Sort dialog box.",
+"keys": "Cmd+Shift+R"
+},
+{
+"platform": "macOS",
+"section": "Sort, filter, and use PivotTable reports",
+"todo": "Display the Filter list or PivotTable page field pop-up menu for the selected cell.",
+"keys": "Option+Down arrow key"
+},
+{
+"platform": "macOS",
+"section": "Outline data",
+"todo": "Display or hide outline symbols.",
+"keys": "Ctrl+8"
+},
+{
+"platform": "macOS",
+"section": "Outline data",
+"todo": "Hide selected rows.",
+"keys": "Ctrl+9"
+},
+{
+"platform": "macOS",
+"section": "Outline data",
+"todo": "Unhide selected rows.",
+"keys": "Ctrl+Shift+Left parenthesis (()"
+},
+{
+"platform": "macOS",
+"section": "Outline data",
+"todo": "Hide selected columns.",
+"keys": "Ctrl+Zero (0)"
+},
+{
+"platform": "macOS",
+"section": "Outline data",
+"todo": "Unhide selected columns.",
+"keys": "Ctrl+Shift+Right parenthesis ())"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Send your prompt, in the Copilot in Excel task pane.",
+"keys": "Return"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Stop or cancel the Copilot in Excel request.",
+"keys": "Esc"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Accept changes made by Copilot in Excel.",
+"keys": "Cmd+Return"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Switch between edit, chat, and plan mode in the Copilot in Excel task pane.",
+"keys": "Cmd+Shift+M"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Navigate between chat responses in the Copilot in Excel task pane.",
+"keys": "Option+C"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Confirm use of selected files in the Copilot in Excel task pane.",
+"keys": "Cmd+J"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Start dictation for Copilot in Excel.",
+"keys": "Option+Shift+H"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Open the Copilot in Excel task pane.",
+"keys": "Cmd+Ctrl+I"
+},
+{
+"platform": "macOS",
+"section": "Copilot in Excel",
+"todo": "Move focus between the Excel grid and the Copilot in Excel task pane.",
+"keys": "Shift+F6"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display the Help window.",
+"keys": "F1"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Insert a note or open and edit a cell note.",
+"keys": "Shift+F2"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Insert a threaded comment or open and reply to a threaded comment.",
+"keys": "Cmd+Shift+F2"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Open the Save dialog box.",
+"keys": "Option+F2"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Close a window or a dialog box.",
+"keys": "Cmd+F4"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display the Go To dialog box.",
+"keys": "F5"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display the Find dialog box.",
+"keys": "Shift+F5"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Move to the Search Sheet dialog box.",
+"keys": "Ctrl+F5"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Switch focus between the worksheet, ribbon, task pane, and status bar.",
+"keys": "F6 or Shift+F6"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Open the thesaurus.",
+"keys": "Shift+F7 or Ctrl+Option+Cmd+R"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Extend the selection.",
+"keys": "F8"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Add to the selection.",
+"keys": "Shift+F8"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display the Macro dialog box.",
+"keys": "Option+F8"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Calculate all open workbooks.",
+"keys": "F9"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display the context menu, or \"right click\" menu.",
+"keys": "Shift+F10"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display a pop-up menu (on object button menu), such as by clicking the button after you paste into a sheet.",
+"keys": "Option+Shift+F10"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Insert a new chart sheet.*",
+"keys": "F11"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Insert a new sheet.*",
+"keys": "Shift+F11"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Insert an Excel 4.0 macro sheet.",
+"keys": "Cmd+F11"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display the Save As dialog box.",
+"keys": "F12"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Display the Open dialog box.",
+"keys": "Cmd+F12"
+},
+{
+"platform": "macOS",
+"section": "Use function key shortcuts",
+"todo": "Open the Power Query Editor",
+"keys": "Option+F12"
+},
+{
+"platform": "macOS",
+"section": "Drawing",
+"todo": "Toggle Drawing mode on and off.",
+"keys": "Cmd+Ctrl+Z"
+},
+{
+"platform": "iOS",
+"section": "Navigate the worksheet",
+"todo": "Move one cell to the right.",
+"keys": "Tab key"
+},
+{
+"platform": "iOS",
+"section": "Navigate the worksheet",
+"todo": "Move one cell up, down, left, or right.",
+"keys": "Arrow keys"
+},
+{
+"platform": "iOS",
+"section": "Navigate the worksheet",
+"todo": "Move to the next sheet in the workbook.",
+"keys": "Option+Right arrow key"
+},
+{
+"platform": "iOS",
+"section": "Navigate the worksheet",
+"todo": "Move to the previous sheet in the workbook.",
+"keys": "Option+Left arrow key"
+},
+{
+"platform": "iOS",
+"section": "Format and edit data",
+"todo": "Apply outline border.",
+"keys": "+Option+0"
+},
+{
+"platform": "iOS",
+"section": "Format and edit data",
+"todo": "Remove outline border.",
+"keys": "+Option+Hyphen (-)"
+},
+{
+"platform": "iOS",
+"section": "Format and edit data",
+"todo": "Hide column(s).",
+"keys": "+0"
+},
+{
+"platform": "iOS",
+"section": "Format and edit data",
+"todo": "Hide row(s).",
+"keys": "Ctrl+9"
+},
+{
+"platform": "iOS",
+"section": "Format and edit data",
+"todo": "Unhide column(s).",
+"keys": "Shift+ +0 or Shift+Ctrl+Right parenthesis ())"
+},
+{
+"platform": "iOS",
+"section": "Format and edit data",
+"todo": "Unhide row(s).",
+"keys": "Shift+Ctrl+9 or Shift+Ctrl+Left parenthesis (()"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move to the cell on the right.",
+"keys": "Tab key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move within cell text.",
+"keys": "Arrow keys"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Copy a selection.",
+"keys": "+C"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Paste a selection.",
+"keys": "+V"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Cut a selection.",
+"keys": "+X"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Undo an action.",
+"keys": "+Z"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Redo an action.",
+"keys": "+Y or +Shift+Z"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Apply bold formatting to the selected text.",
+"keys": "+B"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Apply italic formatting to the selected text.",
+"keys": "+I"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Underline the selected text.",
+"keys": "+U"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Select all.",
+"keys": "+A"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Select a range of cells.",
+"keys": "Shift+Left or Right arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Insert a line break within a cell.",
+"keys": "+Option+Return or Ctrl+Option+Return"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor to the beginning of the current line within a cell.",
+"keys": "+Left arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor to the end of the current line within a cell.",
+"keys": "+Right arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor to the beginning of the current cell.",
+"keys": "+Up arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor to the end of the current cell.",
+"keys": "+Down arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor up by one paragraph within a cell that contains a line break.",
+"keys": "Option+Up arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor down by one paragraph within a cell that contains a line break.",
+"keys": "Option+Down arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor right by one word.",
+"keys": "Option+Right arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Move the cursor left by one word.",
+"keys": "Option+Left arrow key"
+},
+{
+"platform": "iOS",
+"section": "Work in cells or the formula bar",
+"todo": "Insert an AutoSum formula.",
+"keys": "Shift+ +T"
+},
+{
+"platform": "Android",
+"section": "Navigate the worksheet",
+"todo": "Move one cell to the right.",
+"keys": "Tab key"
+},
+{
+"platform": "Android",
+"section": "Navigate the worksheet",
+"todo": "Move one cell up, down, left, or right.",
+"keys": "Up, Down, Left, or Right arrow key"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Save a worksheet.",
+"keys": "Ctrl+S"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Copy a selection.",
+"keys": "Ctrl+C"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Paste a selection.",
+"keys": "Ctrl+V"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Cut a selection.",
+"keys": "Ctrl+X"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Undo an action.",
+"keys": "Ctrl+Z"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Redo an action.",
+"keys": "Ctrl+Y"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Apply bold formatting.",
+"keys": "Ctrl+B"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Apply italic formatting.",
+"keys": "Ctrl+I"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Apply underline formatting.",
+"keys": "Ctrl+U"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Select all.",
+"keys": "Ctrl+A"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Find.",
+"keys": "Ctrl+F"
+},
+{
+"platform": "Android",
+"section": "Work with cells",
+"todo": "Insert a line break within a cell.",
+"keys": "Alt+Enter"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Go to a specific cell.",
+"keys": "Ctrl+G"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Move down.",
+"keys": "Page down or Down arrow key"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Move up.",
+"keys": "Page up or Up arrow key"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Print a workbook.",
+"keys": "Ctrl+P"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Copy selection.",
+"keys": "Ctrl+C"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Paste selection.",
+"keys": "Ctrl+V"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Cut selection.",
+"keys": "Ctrl+X"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Undo action.",
+"keys": "Ctrl+Z"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Open workbook.",
+"keys": "Ctrl+O"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Close workbook.",
+"keys": "Ctrl+W"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Open the Save As dialog box.",
+"keys": "Alt+F2"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Use Find.",
+"keys": "Ctrl+F or Shift+F3"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Apply bold formatting.",
+"keys": "Ctrl+B"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Open the context menu.",
+"keys": "Windows keyboards: Shift+F10 or Windows Menu keyOther keyboards: Shift+F10"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Jump to Search.",
+"keys": "Alt+Q"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Repeat Find downward.",
+"keys": "Shift+F4"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Repeat Find upward.",
+"keys": "Ctrl+Shift+F4"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Insert a chart.",
+"keys": "Alt+F1"
+},
+{
+"platform": "Web",
+"section": "Frequently used shortcuts",
+"todo": "Display the access keys (ribbon commands) on the classic ribbon when using Narrator.",
+"keys": "Alt+Period (.)"
+},
+{
+"platform": "Web",
+"section": "Go to the access keys for the ribbon",
+"todo": "Go to the Search field on the ribbon and type a search term.",
+"keys": "Alt+Windows logo key, Q"
+},
+{
+"platform": "Web",
+"section": "Go to the access keys for the ribbon",
+"todo": "Open the File menu.",
+"keys": "Alt+Windows logo key, F"
+},
+{
+"platform": "Web",
+"section": "Go to the access keys for the ribbon",
+"todo": "Open the Home tab and format text and numbers or use other tools such as Sort & Filter.",
+"keys": "Alt+Windows logo key, H"
+},
+{
+"platform": "Web",
+"section": "Go to the access keys for the ribbon",
+"todo": "Open the Insert tab and insert a function, table, chart, hyperlink, or threaded comment.",
+"keys": "Alt+Windows logo key, N"
+},
+{
+"platform": "Web",
+"section": "Go to the access keys for the ribbon",
+"todo": "Open the Data tab and refresh connections or use data tools.",
+"keys": "Alt+Windows logo key, A"
+},
+{
+"platform": "Web",
+"section": "Go to the access keys for the ribbon",
+"todo": "Open the Review tab and use the Accessibility Checker or work with threaded comments and notes.",
+"keys": "Alt+Windows logo key, R"
+},
+{
+"platform": "Web",
+"section": "Go to the access keys for the ribbon",
+"todo": "Open the View tab to choose a view, freeze rows or columns in your worksheet, or show gridlines and headers.",
+"keys": "Alt+Windows logo key, W"
+},
+{
+"platform": "Web",
+"section": "Work in the ribbon tabs and menus",
+"todo": "Select the active tab of the ribbon and activate the access keys.",
+"keys": "Alt+Windows logo key. To move to a different tab, use an access key or the Tab key."
+},
+{
+"platform": "Web",
+"section": "Work in the ribbon tabs and menus",
+"todo": "Move the focus to commands on the ribbon.",
+"keys": "Enter, then the Tab key or Shift+Tab"
+},
+{
+"platform": "Web",
+"section": "Work in the ribbon tabs and menus",
+"todo": "Activate a selected button.",
+"keys": "Spacebar or Enter"
+},
+{
+"platform": "Web",
+"section": "Work in the ribbon tabs and menus",
+"todo": "Open the list for a selected command.",
+"keys": "Spacebar or Enter"
+},
+{
+"platform": "Web",
+"section": "Work in the ribbon tabs and menus",
+"todo": "Open the menu for a selected button.",
+"keys": "Alt+Down arrow key"
+},
+{
+"platform": "Web",
+"section": "Work in the ribbon tabs and menus",
+"todo": "When a menu or submenu is open, move to the next command.",
+"keys": "Esc"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Insert a row above the current row.",
+"keys": "Alt+Windows logo key, H, I, R"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Insert a column to the left of the current column.",
+"keys": "Alt+Windows logo key, H, I, C"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Undo an action.",
+"keys": "Ctrl+Z"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Redo an action.",
+"keys": "Ctrl+Y"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Start a new line in the same cell.",
+"keys": "Alt+Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Insert a hyperlink.",
+"keys": "Ctrl+K"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Insert a table.",
+"keys": "Ctrl+L"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Insert a function.",
+"keys": "Shift+F3"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Increase font size.",
+"keys": "Ctrl+Shift+Right angle bracket (>)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Decrease font size.",
+"keys": "Ctrl+Shift+Left angle bracket (<)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Apply a filter.",
+"keys": "Alt+Windows logo key, A, T"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Re-apply a filter.",
+"keys": "Ctrl+Alt+L"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing cells",
+"todo": "Toggle AutoFilter on and off.",
+"keys": "Ctrl+Shift+L"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for entering data",
+"todo": "Complete cell entry and select the cell below.",
+"keys": "Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for entering data",
+"todo": "Complete cell entry and select the cell above.",
+"keys": "Shift+Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for entering data",
+"todo": "Complete cell entry and select the next cell in the row.",
+"keys": "Tab key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for entering data",
+"todo": "Complete cell entry and select the previous cell in the row.",
+"keys": "Shift+Tab"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for entering data",
+"todo": "Cancel cell entry.",
+"keys": "Esc"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Edit the selected cell.",
+"keys": "F2"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Cycle through all the various combinations of absolute and relative references when a cell reference or range is selected in a formula.",
+"keys": "F4"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Clear the selected cell.",
+"keys": "Delete"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Clear the selected cell and start editing.",
+"keys": "Backspace"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Go to beginning of cell line.",
+"keys": "Home"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Go to end of cell line.",
+"keys": "End"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Select right by one character.",
+"keys": "Shift+Right arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Select to the beginning of cell data.",
+"keys": "Shift+Home"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Select to the end of cell data.",
+"keys": "Shift+End"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Select left by one character.",
+"keys": "Shift+Left arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Extend selection to the last nonblank cell in the same column or row as the active cell, or if the next cell is blank, to the next nonblank cell.",
+"keys": "Ctrl+Shift+Right arrow key or Ctrl+Shift+Left arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Insert the current date.",
+"keys": "Ctrl+Semicolon (;)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Insert the current time.",
+"keys": "Ctrl+Shift+Semicolon (;)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Copy a formula from the cell above.",
+"keys": "Ctrl+Apostrophe (')"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Copy the value from the cell above.",
+"keys": "Ctrl+Shift+Apostrophe (')"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for editing data within a cell",
+"todo": "Insert a formula argument.",
+"keys": "Ctrl+Shift+A"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply italic formatting.",
+"keys": "Ctrl+I"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply underline formatting.",
+"keys": "Ctrl+U"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Paste formatting.",
+"keys": "Shift+Ctrl+V"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the outline border to the selected cells.",
+"keys": "Ctrl+Shift+Ampersand (&)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the number format.",
+"keys": "Ctrl+Shift+1"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the time format.",
+"keys": "Ctrl+Shift+2"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the date format.",
+"keys": "Ctrl+Shift+3"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the currency format.",
+"keys": "Ctrl+Shift+4"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the percentage format.",
+"keys": "Ctrl+Shift+5"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply the scientific format.",
+"keys": "Ctrl+Shift+6"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Apply outside border.",
+"keys": "Ctrl+Shift+7"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for formatting cells",
+"todo": "Open the Number Format dialog box.",
+"keys": "Ctrl+1"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move up one cell.",
+"keys": "Up arrow key or Shift+Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move down one cell.",
+"keys": "Down arrow key or Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move right one cell.",
+"keys": "Right arrow key or Tab key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Go to the beginning of the row.",
+"keys": "Home"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Go to cell A1.",
+"keys": "Ctrl+Home"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Go to the last cell of the used range.",
+"keys": "Ctrl+End"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move down one screen (28 rows).",
+"keys": "Page down"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move up one screen (28 rows).",
+"keys": "Page up"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move to the edge of the current data region.",
+"keys": "Ctrl+Right arrow key or Ctrl+Left arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move between ribbon and workbook content.",
+"keys": "Ctrl+F6"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Move to a different ribbon tab.",
+"keys": "Tab key Press Enter to go to the ribbon for the tab."
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Insert a new sheet.",
+"keys": "Shift+F11"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Switch to the next sheet.",
+"keys": "Alt+Ctrl+Page down"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Switch to the next sheet (when in Microsoft Teams or a browser other than Chrome).",
+"keys": "Ctrl+Page down"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Switch to the previous sheet.",
+"keys": "Alt+Ctrl+Page up"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving and scrolling within worksheets",
+"todo": "Switch to previous sheet (when in Microsoft Teams or a browser other than Chrome).",
+"keys": "Ctrl+Page up"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with objects",
+"todo": "Open menu or drill down.",
+"keys": "Alt+Down arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with objects",
+"todo": "Close menu or drill up.",
+"keys": "Alt+Up arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with objects",
+"todo": "Follow hyperlink.",
+"keys": "Ctrl+Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with objects",
+"todo": "Open a note for editing.",
+"keys": "Shift+F2"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with objects",
+"todo": "Open and reply to a threaded comment.",
+"keys": "Ctrl+Shift+F2"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with objects",
+"todo": "Rotate an object left.",
+"keys": "Alt+Left arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with objects",
+"todo": "Rotate an object right.",
+"keys": "Alt+Right arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Select a range of cells.",
+"keys": "Shift+Arrow keys"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Select an entire column.",
+"keys": "Ctrl+Spacebar"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Select an entire row.",
+"keys": "Shift+Spacebar"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Add a non-adjacent cell or range to a selection.",
+"keys": "Shift+F8"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Insert cells, rows, or columns.",
+"keys": "Ctrl+Plus sign (+)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Delete cells, rows, or columns.",
+"keys": "Ctrl+Minus sign (-)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Hide rows.",
+"keys": "Ctrl+9"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Unhide rows.",
+"keys": "Ctrl+Shift+9"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Hide columns",
+"keys": "Ctrl+0"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for working with cells, rows, columns, and objects",
+"todo": "Unhide columns",
+"keys": "Ctrl+Shift+0"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move from top to bottom (or forward through the selection).",
+"keys": "Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move from bottom to top (or back through the selection).",
+"keys": "Shift+Enter"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move forward through a row (or down through a single-column selection).",
+"keys": "Tab key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move back through a row (or up through a single-column selection).",
+"keys": "Shift+Tab"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move to an active cell.",
+"keys": "Shift+Backspace"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move to an active cell and keep the selection.",
+"keys": "Ctrl+Backspace"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Rotate the active cell through the corners of the selection.",
+"keys": "Ctrl+Period (.)"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move to the next selected range.",
+"keys": "Ctrl+Alt+Right arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Move to the previous selected range.",
+"keys": "Ctrl+Alt+Left arrow key"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Extend selection to the last used cell in the sheet.",
+"keys": "Ctrl+Shift+End"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for moving within a selected range",
+"todo": "Extend selection to the first cell in the sheet.",
+"keys": "Ctrl+Shift+Home"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for calculating data",
+"todo": "Calculate workbook (refresh).",
+"keys": "F9"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for calculating data",
+"todo": "Perform full calculation.",
+"keys": "Ctrl+Shift+Alt+F9"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for calculating data",
+"todo": "Refresh external data.",
+"keys": "Alt+F5"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for calculating data",
+"todo": "Refresh all external data.",
+"keys": "Ctrl+Alt+F5"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for calculating data",
+"todo": "Apply Auto Sum.",
+"keys": "Alt+Equal sign ( = )"
+},
+{
+"platform": "Web",
+"section": "Keyboard shortcuts for calculating data",
+"todo": "Apply Flash Fill.",
+"keys": "Ctrl+E"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Send your prompt, in the Copilot in Excel task pane.",
+"keys": "Enter or Return"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Stop or cancel the Copilot in Excel request.",
+"keys": "Esc"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Accept changes made by Copilot in Excel.",
+"keys": "Ctrl+Enter or Cmd+Return"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Switch between edit, chat, and plan mode in the Copilot in Excel task pane.",
+"keys": "Ctrl+Shift+M or Cmd+Shift+M"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Navigate between chat responses in the Copilot in Excel task pane.",
+"keys": "Alt+C or Option+C"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Confirm use of selected files in the Copilot in Excel task pane.",
+"keys": "Ctrl+J or Cmd+J"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Start dictation for Copilot in Excel.",
+"keys": "Alt+Shift+H or Option+Shift+H"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Open the Copilot in Excel task pane.",
+"keys": "Alt+C or Cmd+Ctrl+I"
+},
+{
+"platform": "Web",
+"section": "Copilot in Excel",
+"todo": "Move focus between the Excel grid and the Copilot in Excel task pane.",
+"keys": "F6 or Shift+F6"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Cycle between landmark regions.",
+"keys": "Ctrl+F6 or Ctrl+Shift+F6"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Move within a landmark region.",
+"keys": "Tab key or Shift+Tab"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Go to the Search field to run any command.",
+"keys": "Alt+Q"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Display or hide Key Tips or access the ribbon.",
+"keys": "Alt+Windows logo key"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Move to another worksheet in the workbook.",
+"keys": "Ctrl+Alt+Page up or Ctrl+Alt+Page down"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Open the context menu.",
+"keys": "Shift+F10 or Windows Menu key"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Read row header.",
+"keys": "Ctrl+Alt+Shift+T"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Read row until an active cell.",
+"keys": "Ctrl+Alt+Shift+Home"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Read row from an active cell.",
+"keys": "Ctrl+Alt+Shift+End"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Read column header.",
+"keys": "Ctrl+Alt+Shift+H"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Read column until an active cell.",
+"keys": "Ctrl+Alt+Shift+Page up"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Read column from an active cell.",
+"keys": "Ctrl+Alt+Shift+Page down"
+},
+{
+"platform": "Web",
+"section": "Accessibility Shortcuts Menu",
+"todo": "Open a list of moving options within a dialog box.",
+"keys": "Ctrl+Alt+Spacebar"
+},
+{
+"platform": "Web",
+"section": "Control keyboard shortcuts in Excel for the web by overriding browser keyboard shortcuts",
+"todo": "",
+"keys": "In Excel for the web, select Help > Keyboard Shortcuts.Search for any keyboard shortcut.Choose the category of shortcuts to display in the list.Select Override browser shortcuts.Select Show Overrides to show shortcut overrides in the dialog box.Select Close."
+}
+]

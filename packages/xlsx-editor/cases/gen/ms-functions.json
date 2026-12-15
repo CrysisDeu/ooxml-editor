@@ -1,0 +1,2632 @@
+[
+{
+"name": "ABS",
+"href": "functions/abs-function",
+"desc": "Math and trigonometry: Returns the absolute value of a number"
+},
+{
+"name": "ACCRINT",
+"href": "functions/accrint-function",
+"desc": "Financial: Returns the accrued interest for a security that pays periodic interest"
+},
+{
+"name": "ACCRINTM",
+"href": "functions/accrintm-function",
+"desc": "Financial: Returns the accrued interest for a security that pays interest at maturity"
+},
+{
+"name": "ACOS",
+"href": "functions/acos-function",
+"desc": "Math and trigonometry: Returns the arccosine of a number"
+},
+{
+"name": "ACOSH",
+"href": "functions/acosh-function",
+"desc": "Math and trigonometry: Returns the inverse hyperbolic cosine of a number"
+},
+{
+"name": "ACOT  (2013)",
+"href": "functions/acot-function",
+"desc": "Math and trigonometry: Returns the arccotangent of a number"
+},
+{
+"name": "ACOTH  (2013)",
+"href": "functions/acoth-function",
+"desc": "Math and trigonometry: Returns the hyperbolic arccotangent of a number"
+},
+{
+"name": "AGGREGATE",
+"href": "functions/aggregate-function",
+"desc": "Math and trigonometry: Returns an aggregate in a list or database"
+},
+{
+"name": "ADDRESS",
+"href": "functions/address-function",
+"desc": "Lookup and reference: Returns a reference as text to a single cell in a worksheet"
+},
+{
+"name": "AMORDEGRC",
+"href": "functions/amordegrc-function",
+"desc": "Financial: Returns the depreciation for each accounting period by using a depreciation coefficient"
+},
+{
+"name": "AMORLINC",
+"href": "functions/amorlinc-function",
+"desc": "Financial: Returns the depreciation for each accounting period"
+},
+{
+"name": "AND",
+"href": "functions/and-function",
+"desc": "Logical: Returns TRUE if all of its arguments are TRUE"
+},
+{
+"name": "ARABIC  (2013)",
+"href": "functions/arabic-function",
+"desc": "Math and trigonometry: Converts a Roman number to Arabic, as a number"
+},
+{
+"name": "AREAS",
+"href": "functions/areas-function",
+"desc": "Lookup and reference: Returns the number of areas in a reference"
+},
+{
+"name": "ARRAYTOTEXT  (2021)",
+"href": "functions/arraytotext-function",
+"desc": "Text: Returns an array of text values from any specified range"
+},
+{
+"name": "ASC",
+"href": "functions/asc-function",
+"desc": "Text: Changes full-width (double-byte) English letters or katakana within a character string to half-width (single-byte) characters"
+},
+{
+"name": "ASIN",
+"href": "functions/asin-function",
+"desc": "Math and trigonometry: Returns the arcsine of a number"
+},
+{
+"name": "ASINH",
+"href": "functions/asinh-function",
+"desc": "Math and trigonometry: Returns the inverse hyperbolic sine of a number"
+},
+{
+"name": "ATAN",
+"href": "functions/atan-function",
+"desc": "Math and trigonometry: Returns the arctangent of a number"
+},
+{
+"name": "ATAN2",
+"href": "functions/atan2-function",
+"desc": "Math and trigonometry: Returns the arctangent from x- and y-coordinates"
+},
+{
+"name": "ATANH",
+"href": "functions/atanh-function",
+"desc": "Math and trigonometry: Returns the inverse hyperbolic tangent of a number"
+},
+{
+"name": "AVEDEV",
+"href": "functions/avedev-function",
+"desc": "Statistical: Returns the average of the absolute deviations of data points from their mean"
+},
+{
+"name": "AVERAGE",
+"href": "functions/average-function",
+"desc": "Statistical: Returns the average of its arguments"
+},
+{
+"name": "AVERAGEA",
+"href": "functions/averagea-function",
+"desc": "Statistical: Returns the average of its arguments, including numbers, text, and logical values"
+},
+{
+"name": "AVERAGEIF",
+"href": "functions/averageif-function",
+"desc": "Statistical: Returns the average (arithmetic mean) of all the cells in a range that meet a given criteria"
+},
+{
+"name": "AVERAGEIFS",
+"href": "functions/averageifs-function",
+"desc": "Statistical: Returns the average (arithmetic mean) of all cells that meet multiple criteria."
+},
+{
+"name": "BAHTTEXT",
+"href": "functions/bahttext-function",
+"desc": "Text: Converts a number to text, using the \u00df (baht) currency format"
+},
+{
+"name": "BASE",
+"href": "functions/base-function",
+"desc": "Math and trigonometry: Converts a number into a text representation with the given radix (base)"
+},
+{
+"name": "BESSELI",
+"href": "functions/besseli-function",
+"desc": "Engineering: Returns the modified Bessel function In(x)"
+},
+{
+"name": "BESSELJ",
+"href": "functions/besselj-function",
+"desc": "Engineering: Returns the Bessel function Jn(x)"
+},
+{
+"name": "BESSELK",
+"href": "functions/besselk-function",
+"desc": "Engineering: Returns the modified Bessel function Kn(x)"
+},
+{
+"name": "BESSELY",
+"href": "functions/bessely-function",
+"desc": "Engineering: Returns the Bessel function Yn(x)"
+},
+{
+"name": "BETADIST",
+"href": "functions/betadist-function",
+"desc": "Compatibility: Returns the beta cumulative distribution function"
+},
+{
+"name": "BETA.DIST  (2010)",
+"href": "functions/beta-dist-function",
+"desc": "Statistical: Returns the beta cumulative distribution function"
+},
+{
+"name": "BETAINV",
+"href": "functions/betainv-function",
+"desc": "Compatibility: Returns the inverse of the cumulative distribution function for a specified beta distribution"
+},
+{
+"name": "BETA.INVn  (2010)",
+"href": "functions/beta-inv-function",
+"desc": "Statistical: Returns the inverse of the cumulative distribution function for a specified beta distribution"
+},
+{
+"name": "BIN2DEC",
+"href": "functions/bin2dec-function",
+"desc": "Engineering: Converts a binary number to decimal"
+},
+{
+"name": "BIN2HEX",
+"href": "functions/bin2hex-function",
+"desc": "Engineering: Converts a binary number to hexadecimal"
+},
+{
+"name": "BIN2OCT",
+"href": "functions/bin2oct-function",
+"desc": "Engineering: Converts a binary number to octal"
+},
+{
+"name": "BINOMDIST",
+"href": "functions/binomdist-function",
+"desc": "Compatibility: Returns the individual term binomial distribution probability"
+},
+{
+"name": "BINOM.DIST  (2010)",
+"href": "functions/binom-dist-function",
+"desc": "Statistical: Returns the individual term binomial distribution probability"
+},
+{
+"name": "BINOM.DIST.RANGE  (2013)",
+"href": "functions/binom-dist-range-function",
+"desc": "Statistical: Returns the probability of a trial result using a binomial distribution"
+},
+{
+"name": "BINOM.INV  (2010)",
+"href": "functions/binom-inv-function",
+"desc": "Statistical: Returns the smallest value for which the cumulative binomial distribution is less than or equal to a criterion value"
+},
+{
+"name": "BITAND  (2013)",
+"href": "functions/bitand-function",
+"desc": "Engineering: Returns a 'Bitwise And' of two numbers"
+},
+{
+"name": "BITLSHIFT  (2013)",
+"href": "functions/bitlshift-function",
+"desc": "Engineering: Returns a value number shifted left by shift_amount bits"
+},
+{
+"name": "BITOR  (2013)",
+"href": "functions/bitor-function",
+"desc": "Engineering: Returns a bitwise OR of 2 numbers"
+},
+{
+"name": "BITRSHIFT  (2013)",
+"href": "functions/bitrshift-function",
+"desc": "Engineering: Returns a value number shifted right by shift_amount bits"
+},
+{
+"name": "BITXOR  (2013)",
+"href": "functions/bitxor-function",
+"desc": "Engineering: Returns a bitwise 'Exclusive Or' of two numbers"
+},
+{
+"name": "BYCOL  (2024)",
+"href": "functions/bycol-function",
+"desc": "Logical: Applies a LAMBDA to each column and returns an array of the results"
+},
+{
+"name": "BYROW  (2024)",
+"href": "functions/byrow-function",
+"desc": "Logical: Applies a LAMBDA to each row and returns an array of the results"
+},
+{
+"name": "CALL",
+"href": "functions/call-function",
+"desc": "Add-in and Automation: Calls a procedure in a dynamic link library or code resource"
+},
+{
+"name": "CEILING",
+"href": "functions/ceiling-function",
+"desc": "Compatibility: Rounds a number to the nearest integer or to the nearest multiple of significance"
+},
+{
+"name": "CEILING.MATH  (2013)",
+"href": "functions/ceiling-math-function",
+"desc": "Math and trigonometry: Rounds a number up, to the nearest integer or to the nearest multiple of significance"
+},
+{
+"name": "CEILING.PRECISE",
+"href": "functions/ceiling-precise-function",
+"desc": "Math and trigonometry: Rounds a number the nearest integer or to the nearest multiple of significance. Regardless of the sign of the number, the number is rounded up."
+},
+{
+"name": "CELL",
+"href": "functions/cell-function",
+"desc": "Information: Returns information about the formatting, location, or contents of a cellThis function is not available in Excel for the web."
+},
+{
+"name": "CHAR",
+"href": "functions/char-function",
+"desc": "Text: Returns the character specified by the code number"
+},
+{
+"name": "CHIDIST",
+"href": "functions/chidist-function",
+"desc": "Compatibility: Returns the one-tailed probability of the chi-squared distribution"
+},
+{
+"name": "CHIINV",
+"href": "functions/chiinv-function",
+"desc": "Compatibility: Returns the inverse of the one-tailed probability of the chi-squared distribution"
+},
+{
+"name": "CHITEST",
+"href": "functions/chitest-function",
+"desc": "Compatibility: Returns the test for independence"
+},
+{
+"name": "CHISQ.DIST  (2010)",
+"href": "functions/chisq-dist-function",
+"desc": "Statistical: Returns the cumulative beta probability density function"
+},
+{
+"name": "CHISQ.DIST.RT  (2010)",
+"href": "functions/chisq-dist-rt-function",
+"desc": "Statistical: Returns the one-tailed probability of the chi-squared distribution"
+},
+{
+"name": "CHISQ.INV  (2010)",
+"href": "functions/chisq-inv-function",
+"desc": "Statistical: Returns the cumulative beta probability density function"
+},
+{
+"name": "CHISQ.INV.RT  (2010)",
+"href": "functions/chisq-inv-rt-function",
+"desc": "Statistical: Returns the inverse of the one-tailed probability of the chi-squared distribution"
+},
+{
+"name": "CHISQ.TEST  (2010)",
+"href": "functions/chisq-test-function",
+"desc": "Statistical: Returns the test for independence"
+},
+{
+"name": "CHOOSE",
+"href": "functions/choose-function",
+"desc": "Lookup and reference: Chooses a value from a list of values"
+},
+{
+"name": "CHOOSECOLS  (2024)",
+"href": "functions/choosecols-function",
+"desc": "Lookup and reference: Returns the specified columns from an array"
+},
+{
+"name": "CHOOSEROWS  (2024)",
+"href": "functions/chooserows-function",
+"desc": "Lookup and reference: Returns the specified rows from an array"
+},
+{
+"name": "CLEAN",
+"href": "functions/clean-function",
+"desc": "Text: Removes all nonprintable characters from text"
+},
+{
+"name": "CODE",
+"href": "functions/code-function",
+"desc": "Text: Returns a numeric code for the first character in a text string"
+},
+{
+"name": "COLUMN",
+"href": "functions/column-function",
+"desc": "Lookup and reference: Returns the column number of a reference"
+},
+{
+"name": "COLUMNS",
+"href": "functions/columns-function",
+"desc": "Lookup and reference: Returns the number of columns in a reference"
+},
+{
+"name": "COMBIN",
+"href": "functions/combin-function",
+"desc": "Math and trigonometry: Returns the number of combinations for a given number of objects"
+},
+{
+"name": "COMBINA  (2013)",
+"href": "functions/combina-function",
+"desc": "Math and trigonometry: Returns the number of combinations with repetitions for a given number of items"
+},
+{
+"name": "COMPLEX",
+"href": "functions/complex-function",
+"desc": "Engineering: Converts real and imaginary coefficients into a complex number"
+},
+{
+"name": "CONCAT  (2019)",
+"href": "functions/concat-function",
+"desc": "Text: Combines the text from multiple ranges and/or strings, but it doesn't provide the delimiter or IgnoreEmpty arguments."
+},
+{
+"name": "CONCATENATE",
+"href": "functions/concatenate-function",
+"desc": "Text: Joins several text items into one text item"
+},
+{
+"name": "CONFIDENCE",
+"href": "functions/confidence-function",
+"desc": "Compatibility: Returns the confidence interval for a population mean"
+},
+{
+"name": "CONFIDENCE.NORM  (2010)",
+"href": "functions/confidence-norm-function",
+"desc": "Statistical: Returns the confidence interval for a population mean"
+},
+{
+"name": "CONFIDENCE.T  (2010)",
+"href": "functions/confidence-t-function",
+"desc": "Statistical: Returns the confidence interval for a population mean, using a Student's t distribution"
+},
+{
+"name": "CONVERT",
+"href": "functions/convert-function",
+"desc": "Engineering: Converts a number from one measurement system to another"
+},
+{
+"name": "CORREL",
+"href": "functions/correl-function",
+"desc": "Statistical: Returns the correlation coefficient between two data sets"
+},
+{
+"name": "COS",
+"href": "functions/cos-function",
+"desc": "Math and trigonometry: Returns the cosine of a number"
+},
+{
+"name": "COSH",
+"href": "functions/cosh-function",
+"desc": "Math and trigonometry: Returns the hyperbolic cosine of a number"
+},
+{
+"name": "COT  (2013)",
+"href": "functions/cot-function",
+"desc": "Math and trigonometry: Returns the hyperbolic cosine of a number"
+},
+{
+"name": "COTH  (2013)",
+"href": "functions/coth-function",
+"desc": "Math and trigonometry: Returns the cotangent of an angle"
+},
+{
+"name": "COUNT",
+"href": "functions/count-function",
+"desc": "Statistical: Counts how many numbers are in the list of arguments"
+},
+{
+"name": "COUNTA",
+"href": "functions/counta-function",
+"desc": "Statistical: Counts how many values are in the list of arguments"
+},
+{
+"name": "COUNTBLANK",
+"href": "functions/countblank-function",
+"desc": "Statistical: Counts the number of blank cells within a range"
+},
+{
+"name": "COUNTIF",
+"href": "get-started/use-the-countif-function-in-microsoft-excel",
+"desc": "Statistical: Counts the number of cells within a range that meet the given criteria"
+},
+{
+"name": "COUNTIFS",
+"href": "functions/countifs-function",
+"desc": "Statistical: Counts the number of cells within a range that meet multiple criteria"
+},
+{
+"name": "COUPDAYBS",
+"href": "functions/coupdaybs-function",
+"desc": "Financial: Returns the number of days from the beginning of the coupon period to the settlement date"
+},
+{
+"name": "COUPDAYS",
+"href": "functions/coupdays-function",
+"desc": "Financial: Returns the number of days in the coupon period that contains the settlement date"
+},
+{
+"name": "COUPDAYSNC",
+"href": "functions/coupdaysnc-function",
+"desc": "Financial: Returns the number of days from the settlement date to the next coupon date"
+},
+{
+"name": "COUPNCD",
+"href": "functions/coupncd-function",
+"desc": "Financial: Returns the next coupon date after the settlement date"
+},
+{
+"name": "COUPNUM",
+"href": "functions/coupnum-function",
+"desc": "Financial: Returns the number of coupons payable between the settlement date and maturity date"
+},
+{
+"name": "COUPPCD",
+"href": "functions/couppcd-function",
+"desc": "Financial: Returns the previous coupon date before the settlement date"
+},
+{
+"name": "COVAR",
+"href": "functions/covar-function",
+"desc": "Compatibility: Returns covariance, the average of the products of paired deviations"
+},
+{
+"name": "COVARIANCE.P  (2010)",
+"href": "functions/covariance-p-function",
+"desc": "Statistical: Returns covariance, the average of the products of paired deviations"
+},
+{
+"name": "COVARIANCE.S  (2010)",
+"href": "functions/covariance-s-function",
+"desc": "Statistical: Returns the sample covariance, the average of the products deviations for each data point pair in two data sets"
+},
+{
+"name": "CRITBINOM",
+"href": "functions/critbinom-function",
+"desc": "Compatibility: Returns the smallest value for which the cumulative binomial distribution is less than or equal to a criterion value"
+},
+{
+"name": "CSC  (2013)",
+"href": "functions/csc-function",
+"desc": "Math and trigonometry: Returns the cosecant of an angle"
+},
+{
+"name": "CSCH  (2013)",
+"href": "functions/csch-function",
+"desc": "Math and trigonometry: Returns the hyperbolic cosecant of an angle"
+},
+{
+"name": "CUBEKPIMEMBER",
+"href": "functions/cubekpimember-function",
+"desc": "Cube: Returns a key performance indicator (KPI) name, property, and measure, and displays the name and property in the cell. A KPI is a quantifiable measurement, such as monthly gross profit or quarterly employee turnover, used to monitor an organization's performance."
+},
+{
+"name": "CUBEMEMBER",
+"href": "functions/cubemember-function",
+"desc": "Cube: Returns a member or tuple in a cube hierarchy. Use to validate that the member or tuple exists in the cube."
+},
+{
+"name": "CUBEMEMBERPROPERTY",
+"href": "functions/cubememberproperty-function",
+"desc": "Cube: Returns the value of a member property in the cube. Use to validate that a member name exists within the cube and to return the specified property for this member."
+},
+{
+"name": "CUBERANKEDMEMBER",
+"href": "functions/cuberankedmember-function",
+"desc": "Cube: Returns the nth, or ranked, member in a set. Use to return one or more elements in a set, such as the top sales performer or top 10 students."
+},
+{
+"name": "CUBESET",
+"href": "functions/cubeset-function",
+"desc": "Cube: Defines a calculated set of members or tuples by sending a set expression to the cube on the server, which creates the set, and then returns that set to Microsoft Office Excel."
+},
+{
+"name": "CUBESETCOUNT",
+"href": "functions/cubesetcount-function",
+"desc": "Cube: Returns the number of items in a set."
+},
+{
+"name": "CUBEVALUE",
+"href": "functions/cubevalue-function",
+"desc": "Cube: Returns an aggregated value from a cube."
+},
+{
+"name": "CUMIPMT",
+"href": "functions/cumipmt-function",
+"desc": "Financial: Returns the cumulative interest paid between two periods"
+},
+{
+"name": "CUMPRINC",
+"href": "functions/cumprinc-function",
+"desc": "Financial: Returns the cumulative principal paid on a loan between two periods"
+},
+{
+"name": "DATE",
+"href": "functions/date-function",
+"desc": "Date and time: Returns the serial number of a particular date"
+},
+{
+"name": "DATEDIF",
+"href": "functions/datedif-function",
+"desc": "Date and time: Calculates the number of days, months, or years between two dates. This function is useful in formulas where you need to calculate an age."
+},
+{
+"name": "DATEVALUE",
+"href": "functions/datevalue-function",
+"desc": "Date and time: Converts a date in the form of text to a serial number"
+},
+{
+"name": "DAVERAGE",
+"href": "functions/daverage-function",
+"desc": "Database: Returns the average of selected database entries"
+},
+{
+"name": "DAY",
+"href": "functions/day-function",
+"desc": "Date and time: Converts a serial number to a day of the month"
+},
+{
+"name": "DAYS  (2013)",
+"href": "functions/days-function",
+"desc": "Date and time: Returns the number of days between two dates"
+},
+{
+"name": "DAYS360",
+"href": "functions/days360-function",
+"desc": "Date and time: Calculates the number of days between two dates based on a 360-day year"
+},
+{
+"name": "DB",
+"href": "functions/db-function",
+"desc": "Financial: Returns the depreciation of an asset for a specified period by using the fixed-declining balance method"
+},
+{
+"name": "DBCS  (2013)",
+"href": "functions/dbcs-function",
+"desc": "Text: Changes half-width (single-byte) English letters or katakana within a character string to full-width (double-byte) characters"
+},
+{
+"name": "DCOUNT",
+"href": "functions/dcount-function",
+"desc": "Database: Counts the cells that contain numbers in a database"
+},
+{
+"name": "DCOUNTA",
+"href": "functions/dcounta-function",
+"desc": "Database: Counts nonblank cells in a database"
+},
+{
+"name": "DDB",
+"href": "functions/ddb-function",
+"desc": "Financial: Returns the depreciation of an asset for a specified period by using the double-declining balance method or some other method that you specify"
+},
+{
+"name": "DEC2BIN",
+"href": "functions/dec2bin-function",
+"desc": "Engineering: Converts a decimal number to binary"
+},
+{
+"name": "DEC2HEX",
+"href": "functions/dec2hex-function",
+"desc": "Engineering: Converts a decimal number to hexadecimal"
+},
+{
+"name": "DEC2OCT",
+"href": "functions/dec2oct-function",
+"desc": "Engineering: Converts a decimal number to octal"
+},
+{
+"name": "DECIMAL  (2013)",
+"href": "functions/decimal-function",
+"desc": "Math and trigonometry: Converts a text representation of a number in a given base into a decimal number"
+},
+{
+"name": "DEGREES",
+"href": "functions/degrees-function",
+"desc": "Math and trigonometry: Converts radians to degrees"
+},
+{
+"name": "DELTA",
+"href": "functions/delta-function",
+"desc": "Engineering: Tests whether two values are equal"
+},
+{
+"name": "DETECTLANGUAGE  (Microsoft 365)",
+"href": "functions/detectlanguage-function",
+"desc": "Text: Identifies the language of a specified text"
+},
+{
+"name": "DEVSQ",
+"href": "functions/devsq-function",
+"desc": "Statistical: Returns the sum of squares of deviations"
+},
+{
+"name": "DGET",
+"href": "functions/dget-function",
+"desc": "Database: Extracts from a database a single record that matches the specified criteria"
+},
+{
+"name": "DISC",
+"href": "functions/disc-function",
+"desc": "Financial: Returns the discount rate for a security"
+},
+{
+"name": "DMAX",
+"href": "functions/dmax-function",
+"desc": "Database: Returns the maximum value from selected database entries"
+},
+{
+"name": "DMIN",
+"href": "functions/dmin-function",
+"desc": "Database: Returns the minimum value from selected database entries"
+},
+{
+"name": "DOLLAR",
+"href": "functions/dollar-function",
+"desc": "Text: Converts a number to text, using the $ (dollar) currency format"
+},
+{
+"name": "DOLLARDE",
+"href": "functions/dollarde-function",
+"desc": "Financial: Converts a dollar price, expressed as a fraction, into a dollar price, expressed as a decimal number"
+},
+{
+"name": "DOLLARFR",
+"href": "functions/dollarfr-function",
+"desc": "Financial: Converts a dollar price, expressed as a decimal number, into a dollar price, expressed as a fraction"
+},
+{
+"name": "DPRODUCT",
+"href": "functions/dproduct-function",
+"desc": "Database: Multiplies the values in a particular field of records that match the criteria in a database"
+},
+{
+"name": "DROP  (2024)",
+"href": "functions/drop-function",
+"desc": "Lookup and reference: Excludes a specified number of rows or columns from the start or end of an array"
+},
+{
+"name": "DSTDEV",
+"href": "functions/dstdev-function",
+"desc": "Database: Estimates the standard deviation based on a sample of selected database entries"
+},
+{
+"name": "DSTDEVP",
+"href": "functions/dstdevp-function",
+"desc": "Database: Calculates the standard deviation based on the entire population of selected database entries"
+},
+{
+"name": "DSUM",
+"href": "functions/dsum-function",
+"desc": "Database: Adds the numbers in the field column of records in the database that match the criteria"
+},
+{
+"name": "DURATION",
+"href": "functions/duration-function",
+"desc": "Financial: Returns the annual duration of a security with periodic interest payments"
+},
+{
+"name": "DVAR",
+"href": "functions/dvar-function",
+"desc": "Database: Estimates variance based on a sample from selected database entries"
+},
+{
+"name": "DVARP",
+"href": "functions/dvarp-function",
+"desc": "Database: Calculates variance based on the entire population of selected database entries"
+},
+{
+"name": "EDATE",
+"href": "functions/edate-function",
+"desc": "Date and time: Returns the serial number of the date that is the indicated number of months before or after the start date"
+},
+{
+"name": "EFFECT",
+"href": "functions/effect-function",
+"desc": "Financial: Returns the effective annual interest rate"
+},
+{
+"name": "ENCODEURL  (2013)",
+"href": "functions/encodeurl-function",
+"desc": "Web: Returns a URL-encoded stringThis function is not available in Excel for the web."
+},
+{
+"name": "ENTITY  (Microsoft 365)",
+"href": "functions/entity-function",
+"desc": "Lookup and reference: Returns an entity with the display text and fields you specify"
+},
+{
+"name": "EOMONTH",
+"href": "functions/eomonth-function",
+"desc": "Date and time: Returns the serial number of the last day of the month before or after a specified number of months"
+},
+{
+"name": "ERF",
+"href": "functions/erf-function",
+"desc": "Engineering: Returns the error function"
+},
+{
+"name": "ERF.PRECISE  (2010)",
+"href": "functions/erf-precise-function",
+"desc": "Engineering: Returns the error function"
+},
+{
+"name": "ERFC",
+"href": "functions/erfc-function",
+"desc": "Engineering: Returns the complementary error function"
+},
+{
+"name": "ERFC.PRECISE  (2010)",
+"href": "functions/erfc-precise-function",
+"desc": "Engineering: Returns the complementary ERF function integrated between x and infinity"
+},
+{
+"name": "ERROR.TYPE",
+"href": "functions/error-type-function",
+"desc": "Information: Returns a number corresponding to an error type"
+},
+{
+"name": "EUROCONVERT",
+"href": "functions/euroconvert-function",
+"desc": "Add-in and Automation: Converts a number to euros, converts a number from euros to a euro member currency, or converts a number from one euro member currency to another by using the euro as an intermediary (triangulation)."
+},
+{
+"name": "EVEN",
+"href": "functions/even-function",
+"desc": "Math and trigonometry: Rounds a number up to the nearest even integer"
+},
+{
+"name": "EXACT",
+"href": "functions/exact-function",
+"desc": "Text: Checks to see if two text values are identical"
+},
+{
+"name": "EXP",
+"href": "functions/exp-function",
+"desc": "Math and trigonometry: Returns e raised to the power of a given number"
+},
+{
+"name": "EXPAND  (2024)",
+"href": "functions/expand-function",
+"desc": "Lookup and reference: Expands or pads an array to specified row and column dimensions"
+},
+{
+"name": "EXPON.DIST  (2010)",
+"href": "functions/expon-dist-function",
+"desc": "Statistical: Returns the exponential distribution"
+},
+{
+"name": "EXPONDIST",
+"href": "functions/expondist-function",
+"desc": "Compatibility: Returns the exponential distribution"
+},
+{
+"name": "FACT",
+"href": "functions/fact-function",
+"desc": "Math and trigonometry: Returns the factorial of a number"
+},
+{
+"name": "FACTDOUBLE",
+"href": "functions/factdouble-function",
+"desc": "Math and trigonometry: Returns the double factorial of a number"
+},
+{
+"name": "FALSE",
+"href": "functions/false-function",
+"desc": "Logical: Returns the logical value FALSE"
+},
+{
+"name": "F.DIST  (2010)",
+"href": "functions/f-dist-function",
+"desc": "Statistical: Returns the F probability distribution"
+},
+{
+"name": "FDIST",
+"href": "functions/fdist-function",
+"desc": "Compatibility: Returns the F probability distribution"
+},
+{
+"name": "F.DIST.RT  (2010)",
+"href": "functions/f-dist-rt-function",
+"desc": "Statistical: Returns the F probability distribution"
+},
+{
+"name": "FIELDVALUE  (Microsoft 365)",
+"href": "functions/fieldvalue-function",
+"desc": "Lookup and reference: Returns the value of a field from a linked data type or an entity"
+},
+{
+"name": "FILTER  (2021)",
+"href": "functions/filter-function",
+"desc": "Lookup and reference: Filters a range of data based on criteria you define"
+},
+{
+"name": "FILTERXML  (2013)",
+"href": "functions/filterxml-function",
+"desc": "Web: Returns specific data from the XML content by using the specified XPathThis function is not available in Excel for the web."
+},
+{
+"name": "FIND, FINDB",
+"href": "/en-us/topic/c7912941-af2a-4bdf-a553-d0d89b0a0628",
+"desc": "Text: Finds one text value within another (case-sensitive)"
+},
+{
+"name": "F.INV  (2010)",
+"href": "functions/f-inv-function",
+"desc": "Statistical: Returns the inverse of the F probability distribution"
+},
+{
+"name": "F.INV.RT  (2010)",
+"href": "functions/f-inv-rt-function",
+"desc": "Statistical: Returns the inverse of the F probability distribution"
+},
+{
+"name": "FINV",
+"href": "functions/finv-function",
+"desc": "Compatibility: Returns the inverse of the F probability distribution"
+},
+{
+"name": "FISHER",
+"href": "functions/fisher-function",
+"desc": "Statistical: Returns the Fisher transformation"
+},
+{
+"name": "FISHERINV",
+"href": "functions/fisherinv-function",
+"desc": "Statistical: Returns the inverse of the Fisher transformation"
+},
+{
+"name": "FIXED",
+"href": "functions/fixed-function",
+"desc": "Text: Formats a number as text with a fixed number of decimals"
+},
+{
+"name": "FLOOR",
+"href": "functions/floor-function",
+"desc": "Compatibility: Rounds a number down, toward zero"
+},
+{
+"name": "FLOOR.MATH  (2013)",
+"href": "functions/floor-math-function",
+"desc": "Math and trigonometry: Rounds a number down, to the nearest integer or to the nearest multiple of significance"
+},
+{
+"name": "FLOOR.PRECISE",
+"href": "functions/floor-precise-function",
+"desc": "Math and trigonometry: Rounds a number the nearest integer or to the nearest multiple of significance. Regardless of the sign of the number, the number is rounded up."
+},
+{
+"name": "FORECAST",
+"href": "forecast-and-forecast-linear-functions",
+"desc": "Statistical: Returns a value along a linear trendThis function has been replaced with FORECAST.LINEAR as part of the new Forecasting, but it's still available for compatibility with earlier versions."
+},
+{
+"name": "FORECAST.ETS  (2016)",
+"href": "forecasting-functions-reference#_forecast.ets",
+"desc": "Statistical: Returns a future value based on existing (historical) values by using the AAA version of the Exponential Smoothing (ETS) algorithm"
+},
+{
+"name": "FORECAST.ETS.CONFINT  (2016)",
+"href": "forecasting-functions-reference#_forecast.ets.confint",
+"desc": "Statistical: Returns a confidence interval for the forecast value at the specified target date"
+},
+{
+"name": "FORECAST.ETS.SEASONALITY  (2016)",
+"href": "forecasting-functions-reference#_forecast.ets.seasonality",
+"desc": "Statistical: Returns the length of the repetitive pattern Excel detects for the specified time series"
+},
+{
+"name": "FORECAST.ETS.STAT  (2016)",
+"href": "forecasting-functions-reference#_forecast.ets.stat",
+"desc": "Statistical: Returns a statistical value as a result of time series forecasting"
+},
+{
+"name": "FORECAST.LINEAR  (2016)",
+"href": "forecasting-functions-reference#_forecast.linear",
+"desc": "Statistical: Returns a future value based on existing values"
+},
+{
+"name": "FORMATNUMBER  (Microsoft 365)",
+"href": "functions/formatnumber-function",
+"desc": "Text: Returns a value with the number format you specify"
+},
+{
+"name": "FORMULATEXT  (2013)",
+"href": "functions/formulatext-function",
+"desc": "Lookup and reference: Returns the formula at the given reference as text"
+},
+{
+"name": "FREQUENCY",
+"href": "functions/frequency-function",
+"desc": "Statistical: Returns a frequency distribution as a vertical array"
+},
+{
+"name": "F.TEST  (2010)",
+"href": "functions/f-test-function",
+"desc": "Statistical: Returns the result of an F-test"
+},
+{
+"name": "FTEST",
+"href": "functions/ftest-function",
+"desc": "Compatibility: Returns the result of an F-test"
+},
+{
+"name": "FV",
+"href": "functions/fv-function",
+"desc": "Financial: Returns the future value of an investment"
+},
+{
+"name": "FVSCHEDULE",
+"href": "functions/fvschedule-function",
+"desc": "Financial: Returns the future value of an initial principal after applying a series of compound interest rates"
+},
+{
+"name": "GAMMA  (2013)",
+"href": "functions/gamma-function",
+"desc": "Statistical: Returns the Gamma function value"
+},
+{
+"name": "GAMMA.DIST  (2010)",
+"href": "functions/gamma-dist-function",
+"desc": "Statistical: Returns the gamma distribution"
+},
+{
+"name": "GAMMADIST",
+"href": "functions/gammadist-function",
+"desc": "Compatibility: Returns the gamma distribution"
+},
+{
+"name": "GAMMA.INV  (2010)",
+"href": "functions/gamma-inv-function",
+"desc": "Statistical: Returns the inverse of the gamma cumulative distribution"
+},
+{
+"name": "GAMMAINV",
+"href": "functions/gammainv-function",
+"desc": "Compatibility: Returns the inverse of the gamma cumulative distribution"
+},
+{
+"name": "GAMMALN",
+"href": "functions/gammaln-function",
+"desc": "Statistical: Returns the natural logarithm of the gamma function, \u0393(x)"
+},
+{
+"name": "GAMMALN.PRECISE  (2010)",
+"href": "functions/gammaln-precise-function",
+"desc": "Statistical: Returns the natural logarithm of the gamma function, \u0393(x)"
+},
+{
+"name": "GAUSS  (2013)",
+"href": "functions/gauss-function",
+"desc": "Statistical: Returns 0.5 less than the standard normal cumulative distribution"
+},
+{
+"name": "GCD",
+"href": "functions/gcd-function",
+"desc": "Math and trigonometry: Returns the greatest common divisor"
+},
+{
+"name": "GEOMEAN",
+"href": "functions/geomean-function",
+"desc": "Statistical: Returns the geometric mean"
+},
+{
+"name": "GESTEP",
+"href": "functions/gestep-function",
+"desc": "Engineering: Tests whether a number is greater than a threshold value"
+},
+{
+"name": ".GetFieldNames()  (Microsoft 365)",
+"href": "functions/getfieldnames-function",
+"desc": "Dot function: Returns a vertical array of field names"
+},
+{
+"name": ".GetFields()  (Microsoft 365)",
+"href": "functions/getfields-function",
+"desc": "Dot function: Returns a two-column array of field names and their values"
+},
+{
+"name": ".GetFieldValues()  (Microsoft 365)",
+"href": "functions/getfieldvalues-function",
+"desc": "Dot function: Returns a vertical array of field values"
+},
+{
+"name": "GETPIVOTDATA",
+"href": "functions/getpivotdata-function",
+"desc": "Lookup and reference: Returns data stored in a PivotTable report"
+},
+{
+"name": "GROUPBY  (Microsoft 365)",
+"href": "functions/groupby-function",
+"desc": "Lookup and reference: Helps a user group, aggregate, sort, and filter data based on the fields you specify"
+},
+{
+"name": "GROWTH",
+"href": "functions/growth-function",
+"desc": "Statistical: Returns values along an exponential trend"
+},
+{
+"name": "HARMEAN",
+"href": "functions/harmean-function",
+"desc": "Statistical: Returns the harmonic mean"
+},
+{
+"name": ".HasField()  (Microsoft 365)",
+"href": "functions/hasfield-function",
+"desc": "Dot function: Returns TRUE if a value has the field you specify, and FALSE otherwise"
+},
+{
+"name": "HEX2BIN",
+"href": "functions/hex2bin-function",
+"desc": "Engineering: Converts a hexadecimal number to binary"
+},
+{
+"name": "HEX2DEC",
+"href": "functions/hex2dec-function",
+"desc": "Engineering: Converts a hexadecimal number to decimal"
+},
+{
+"name": "HEX2OCT",
+"href": "functions/hex2oct-function",
+"desc": "Engineering: Converts a hexadecimal number to octal"
+},
+{
+"name": "HLOOKUP",
+"href": "functions/hlookup-function",
+"desc": "Lookup and reference: Looks in the top row of an array and returns the value of the indicated cell"
+},
+{
+"name": "HOUR",
+"href": "functions/hour-function",
+"desc": "Date and time: Converts a serial number to an hour"
+},
+{
+"name": "HSTACK  (2024)",
+"href": "functions/hstack-function",
+"desc": "Lookup and reference: Appends arrays horizontally and in sequence to return a larger array"
+},
+{
+"name": "HYPERLINK",
+"href": "functions/hyperlink-function",
+"desc": "Lookup and reference: Creates a shortcut or jump that opens a document stored on a network server, an intranet, or the Internet"
+},
+{
+"name": "HYPGEOM.DIST",
+"href": "functions/hypgeom-dist-function",
+"desc": "Statistical: Returns the hypergeometric distribution"
+},
+{
+"name": "HYPGEOMDIST",
+"href": "functions/hypgeomdist-function",
+"desc": "Compatibility: Returns the hypergeometric distribution"
+},
+{
+"name": "IF",
+"href": "functions/if-function",
+"desc": "Logical: Specifies a logical test to perform"
+},
+{
+"name": "IFERROR",
+"href": "functions/iferror-function",
+"desc": "Logical: Returns a value you specify if a formula evaluates to an error; otherwise, returns the result of the formula"
+},
+{
+"name": "IFNA  (2013)",
+"href": "functions/ifna-function",
+"desc": "Logical: Returns the value you specify if the expression resolves to #N/A, otherwise returns the result of the expression"
+},
+{
+"name": "IFS  (2019)",
+"href": "functions/ifs-function",
+"desc": "Logical: Checks whether one or more conditions are met and returns a value that corresponds to the first TRUE condition."
+},
+{
+"name": "IMABS",
+"href": "functions/imabs-function",
+"desc": "Engineering: Returns the absolute value (modulus) of a complex number"
+},
+{
+"name": "IMAGE  (2024)",
+"href": "functions/image-function",
+"desc": "Lookup and reference: Returns an image from a given source"
+},
+{
+"name": "IMAGINARY",
+"href": "functions/imaginary-function",
+"desc": "Engineering: Returns the imaginary coefficient of a complex number"
+},
+{
+"name": "IMARGUMENT",
+"href": "functions/imargument-function",
+"desc": "Engineering: Returns the argument theta, an angle expressed in radians"
+},
+{
+"name": "IMCONJUGATE",
+"href": "functions/imconjugate-function",
+"desc": "Engineering: Returns the complex conjugate of a complex number"
+},
+{
+"name": "IMCOS",
+"href": "functions/imcos-function",
+"desc": "Engineering: Returns the cosine of a complex number"
+},
+{
+"name": "IMCOSH  (2013)",
+"href": "functions/imcosh-function",
+"desc": "Engineering: Returns the hyperbolic cosine of a complex number"
+},
+{
+"name": "IMCOT  (2013)",
+"href": "functions/imcot-function",
+"desc": "Engineering: Returns the cotangent of a complex number"
+},
+{
+"name": "IMCSC  (2013)",
+"href": "functions/imcsc-function",
+"desc": "Engineering: Returns the cosecant of a complex number"
+},
+{
+"name": "IMCSCH  (2013)",
+"href": "functions/imcsch-function",
+"desc": "Engineering: Returns the hyperbolic cosecant of a complex number"
+},
+{
+"name": "IMDIV",
+"href": "functions/imdiv-function",
+"desc": "Engineering: Returns the quotient of two complex numbers"
+},
+{
+"name": "IMEXP",
+"href": "functions/imexp-function",
+"desc": "Engineering: Returns the exponential of a complex number"
+},
+{
+"name": "IMLN",
+"href": "functions/imln-function",
+"desc": "Engineering: Returns the natural logarithm of a complex number"
+},
+{
+"name": "IMLOG10",
+"href": "functions/imlog10-function",
+"desc": "Engineering: Returns the base-10 logarithm of a complex number"
+},
+{
+"name": "IMLOG2",
+"href": "functions/imlog2-function",
+"desc": "Engineering: Returns the base-2 logarithm of a complex number"
+},
+{
+"name": "IMPOWER",
+"href": "functions/impower-function",
+"desc": "Engineering: Returns a complex number raised to an integer power"
+},
+{
+"name": "IMPRODUCT",
+"href": "functions/improduct-function",
+"desc": "Engineering: Returns the product of complex numbers"
+},
+{
+"name": "IMREAL",
+"href": "functions/imreal-function",
+"desc": "Engineering: Returns the real coefficient of a complex number"
+},
+{
+"name": "IMSEC  (2013)",
+"href": "functions/imsec-function",
+"desc": "Engineering: Returns the secant of a complex number"
+},
+{
+"name": "IMSECH  (2013)",
+"href": "functions/imsech-function",
+"desc": "Engineering: Returns the hyperbolic secant of a complex number"
+},
+{
+"name": "IMSIN",
+"href": "functions/imsin-function",
+"desc": "Engineering: Returns the sine of a complex number"
+},
+{
+"name": "IMSINH  (2013)",
+"href": "functions/imsinh-function",
+"desc": "Engineering: Returns the hyperbolic sine of a complex number"
+},
+{
+"name": "IMSQRT",
+"href": "functions/imsqrt-function",
+"desc": "Engineering: Returns the square root of a complex number"
+},
+{
+"name": "IMSUB",
+"href": "functions/imsub-function",
+"desc": "Engineering: Returns the difference between two complex numbers"
+},
+{
+"name": "IMSUM",
+"href": "functions/imsum-function",
+"desc": "Engineering: Returns the sum of complex numbers"
+},
+{
+"name": "IMTAN  (2013)",
+"href": "functions/imtan-function",
+"desc": "Engineering: Returns the tangent of a complex number"
+},
+{
+"name": "INDEX",
+"href": "functions/index-function",
+"desc": "Lookup and reference: Uses an index to choose a value from a reference or array"
+},
+{
+"name": "INDIRECT",
+"href": "functions/indirect-function",
+"desc": "Lookup and reference: Returns a reference indicated by a text value"
+},
+{
+"name": "INFO",
+"href": "functions/info-function",
+"desc": "Information: Returns information about the current operating environmentThis function is not available in Excel for the web."
+},
+{
+"name": "INT",
+"href": "functions/int-function",
+"desc": "Math and trigonometry: Rounds a number down to the nearest integer"
+},
+{
+"name": "INTERCEPT",
+"href": "functions/intercept-function",
+"desc": "Statistical: Returns the intercept of the linear regression line"
+},
+{
+"name": "INTRATE",
+"href": "functions/intrate-function",
+"desc": "Financial: Returns the interest rate for a fully invested security"
+},
+{
+"name": "IPMT",
+"href": "functions/ipmt-function",
+"desc": "Financial: Returns the interest payment for an investment for a given period"
+},
+{
+"name": "IRR",
+"href": "functions/irr-function",
+"desc": "Financial: Returns the internal rate of return for a series of cash flows"
+},
+{
+"name": "ISBLANK",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is blank"
+},
+{
+"name": "ISERR",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is any error value except #N/A"
+},
+{
+"name": "ISERROR",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is any error value"
+},
+{
+"name": "ISEVEN",
+"href": "functions/iseven-function",
+"desc": "Information: Returns TRUE if the number is even"
+},
+{
+"name": "ISFORMULA  (2013)",
+"href": "functions/isformula-function",
+"desc": "Information: Returns TRUE if there is a reference to a cell that contains a formula"
+},
+{
+"name": "ISLOGICAL",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is a logical value"
+},
+{
+"name": "ISNA",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is the #N/A error value"
+},
+{
+"name": "ISNONTEXT",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is not text"
+},
+{
+"name": "ISNUMBER",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is a number"
+},
+{
+"name": "ISODD",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the number is odd"
+},
+{
+"name": "ISOMITTED  (2024)",
+"href": "functions/isomitted-function",
+"desc": "Information: Checks whether the value in a LAMBDA is missing and returns TRUE or FALSE"
+},
+{
+"name": "ISREF",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is a reference"
+},
+{
+"name": "ISTEXT",
+"href": "is-functions",
+"desc": "Information: Returns TRUE if the value is text"
+},
+{
+"name": "ISO.CEILING  (2013)",
+"href": "functions/iso-ceiling-function",
+"desc": "Math and trigonometry: Returns a number that is rounded up to the nearest integer or to the nearest multiple of significance"
+},
+{
+"name": "ISOWEEKNUM  (2013)",
+"href": "functions/isoweeknum-function",
+"desc": "Date and time: Returns the number of the ISO week number of the year for a given date"
+},
+{
+"name": "ISPMT",
+"href": "functions/ispmt-function",
+"desc": "Financial: Calculates the interest paid during a specific period of an investment"
+},
+{
+"name": "JIS",
+"href": "functions/jis-function",
+"desc": "Text: Changes half-width (single-byte) characters within a string to full-width (double-byte) characters"
+},
+{
+"name": "KURT",
+"href": "functions/kurt-function",
+"desc": "Statistical: Returns the kurtosis of a data set"
+},
+{
+"name": "LAMBDA  (2024)",
+"href": "functions/lambda-function",
+"desc": "Logical: Create custom, reusable and call them by a friendly name"
+},
+{
+"name": "LARGE",
+"href": "functions/large-function",
+"desc": "Statistical: Returns the k-th largest value in a data set"
+},
+{
+"name": "LCM",
+"href": "functions/lcm-function",
+"desc": "Math and trigonometry: Returns the least common multiple"
+},
+{
+"name": "LEFT, LEFTB",
+"href": "functions/left-function",
+"desc": "Text: Returns the leftmost characters from a text value"
+},
+{
+"name": "LEN, LENB",
+"href": "functions/len-function",
+"desc": "Text: Returns the number of characters in a text string"
+},
+{
+"name": "LET  (2021)",
+"href": "functions/let-function",
+"desc": "Logical: Assigns names to calculation results"
+},
+{
+"name": "LINEST",
+"href": "functions/linest-function",
+"desc": "Statistical: Returns the parameters of a linear trend"
+},
+{
+"name": "LN",
+"href": "functions/ln-function",
+"desc": "Math and trigonometry: Returns the natural logarithm of a number"
+},
+{
+"name": "LOG",
+"href": "functions/log-function",
+"desc": "Math and trigonometry: Returns the logarithm of a number to a specified base"
+},
+{
+"name": "LOG10",
+"href": "functions/log10-function",
+"desc": "Math and trigonometry: Returns the base-10 logarithm of a number"
+},
+{
+"name": "LOGEST",
+"href": "functions/logest-function",
+"desc": "Statistical: Returns the parameters of an exponential trend"
+},
+{
+"name": "LOGINV",
+"href": "functions/loginv-function",
+"desc": "Compatibility: Returns the inverse of the lognormal cumulative distribution"
+},
+{
+"name": "LOGNORM.DIST  (2010)",
+"href": "functions/lognorm-dist-function",
+"desc": "Statistical: Returns the cumulative lognormal distribution"
+},
+{
+"name": "LOGNORMDIST",
+"href": "functions/lognormdist-function",
+"desc": "Compatibility: Returns the cumulative lognormal distribution"
+},
+{
+"name": "LOGNORM.INV  (2010)",
+"href": "functions/lognorm-inv-function",
+"desc": "Statistical: Returns the inverse of the lognormal cumulative distribution"
+},
+{
+"name": "LOOKUP",
+"href": "functions/lookup-function",
+"desc": "Lookup and reference: Looks up values in a vector or array"
+},
+{
+"name": "LOWER",
+"href": "functions/lower-function",
+"desc": "Text: Converts text to lowercase"
+},
+{
+"name": "MAKEARRAY  (2024)",
+"href": "functions/makearray-function",
+"desc": "Logical: Returns a calculated array of a specified row and column size, by applying a LAMBDA"
+},
+{
+"name": "MAP  (2024)",
+"href": "functions/map-function",
+"desc": "Logical: Returns an array formed by mapping each value in the array(s) to a new value by applying a LAMBDA to create a new value"
+},
+{
+"name": "MATCH",
+"href": "functions/match-function",
+"desc": "Lookup and reference: Looks up values in a reference or array"
+},
+{
+"name": "MAX",
+"href": "functions/max-function",
+"desc": "Statistical: Returns the maximum value in a list of arguments"
+},
+{
+"name": "MAXA",
+"href": "functions/maxa-function",
+"desc": "Statistical: Returns the maximum value in a list of arguments, including numbers, text, and logical values"
+},
+{
+"name": "MAXIFS  (2019)",
+"href": "functions/maxifs-function",
+"desc": "Statistical: Returns the maximum value among cells specified by a given set of conditions or criteria"
+},
+{
+"name": "MDETERM",
+"href": "functions/mdeterm-function",
+"desc": "Math and trigonometry: Returns the matrix determinant of an array"
+},
+{
+"name": "MDURATION",
+"href": "functions/mduration-function",
+"desc": "Financial: Returns the Macauley modified duration for a security with an assumed par value of $100"
+},
+{
+"name": "MEDIAN",
+"href": "functions/median-function",
+"desc": "Statistical: Returns the median of the given numbers"
+},
+{
+"name": "MID, MIDB",
+"href": "functions/mid-function",
+"desc": "Text: Returns a specific number of characters from a text string starting at the position you specify"
+},
+{
+"name": "MIN",
+"href": "functions/min-function",
+"desc": "Statistical: Returns the minimum value in a list of arguments"
+},
+{
+"name": "MINIFS  (2019)",
+"href": "functions/minifs-function",
+"desc": "Statistical: Returns the minimum value among cells specified by a given set of conditions or criteria."
+},
+{
+"name": "MINA",
+"href": "functions/mina-function",
+"desc": "Statistical: Returns the smallest value in a list of arguments, including numbers, text, and logical values"
+},
+{
+"name": "MINUTE",
+"href": "functions/minute-function",
+"desc": "Date and time: Converts a serial number to a minute"
+},
+{
+"name": "MINVERSE",
+"href": "functions/minverse-function",
+"desc": "Math and trigonometry: Returns the matrix inverse of an array"
+},
+{
+"name": "MIRR",
+"href": "functions/mirr-function",
+"desc": "Financial: Returns the internal rate of return where positive and negative cash flows are financed at different rates"
+},
+{
+"name": "MMULT",
+"href": "functions/mmult-function",
+"desc": "Math and trigonometry: Returns the matrix product of two arrays"
+},
+{
+"name": "MOD",
+"href": "functions/mod-function",
+"desc": "Math and trigonometry: Returns the remainder from division"
+},
+{
+"name": "MODE",
+"href": "functions/mode-function",
+"desc": "Compatibility: Returns the most common value in a data set"
+},
+{
+"name": "MODE.MULT  (2010)",
+"href": "functions/mode-mult-function",
+"desc": "Statistical: Returns a vertical array of the most frequently occurring, or repetitive values in an array or range of data"
+},
+{
+"name": "MODE.SNGL  (2010)",
+"href": "functions/mode-sngl-function",
+"desc": "Statistical: Returns the most common value in a data set"
+},
+{
+"name": "MONTH",
+"href": "functions/month-function",
+"desc": "Date and time: Converts a serial number to a month"
+},
+{
+"name": "MROUND",
+"href": "functions/mround-function",
+"desc": "Math and trigonometry: Returns a number rounded to the desired multiple"
+},
+{
+"name": "MULTINOMIAL",
+"href": "functions/multinomial-function",
+"desc": "Math and trigonometry: Returns the multinomial of a set of numbers"
+},
+{
+"name": "MUNIT  (2013)",
+"href": "functions/munit-function",
+"desc": "Math and trigonometry: Returns the unit matrix or the specified dimension"
+},
+{
+"name": "N",
+"href": "functions/n-function",
+"desc": "Information: Returns a value converted to a number"
+},
+{
+"name": "NA",
+"href": "functions/na-function",
+"desc": "Information: Returns the error value #N/A"
+},
+{
+"name": "NEGBINOM.DIST  (2010)",
+"href": "functions/negbinom-dist-function",
+"desc": "Statistical: Returns the negative binomial distribution"
+},
+{
+"name": "NEGBINOMDIST",
+"href": "functions/negbinomdist-function",
+"desc": "Compatibility: Returns the negative binomial distribution"
+},
+{
+"name": "NETWORKDAYS",
+"href": "functions/networkdays-function",
+"desc": "Date and time: Returns the number of whole workdays between two dates"
+},
+{
+"name": "NETWORKDAYS.INTL  (2010)",
+"href": "functions/networkdays-intl-function",
+"desc": "Date and time: Returns the number of whole workdays between two dates using parameters to indicate which and how many days are weekend days"
+},
+{
+"name": "NOMINAL",
+"href": "functions/nominal-function",
+"desc": "Financial: Returns the annual nominal interest rate"
+},
+{
+"name": "NORM.DIST  (2010)",
+"href": "functions/norm-dist-function",
+"desc": "Statistical: Returns the normal cumulative distribution"
+},
+{
+"name": "NORMDIST",
+"href": "functions/normdist-function",
+"desc": "Compatibility: Returns the normal cumulative distribution"
+},
+{
+"name": "NORMINV",
+"href": "functions/norminv-function",
+"desc": "Statistical: Returns the inverse of the normal cumulative distribution"
+},
+{
+"name": "NORM.INV  (2010)",
+"href": "functions/norm-inv-function",
+"desc": "Compatibility: Returns the inverse of the normal cumulative distribution"
+},
+{
+"name": "NORM.S.DIST  (2010)",
+"href": "functions/norm-s-dist-function",
+"desc": "Statistical: Returns the standard normal cumulative distribution"
+},
+{
+"name": "NORMSDIST",
+"href": "functions/normsdist-function",
+"desc": "Compatibility: Returns the standard normal cumulative distribution"
+},
+{
+"name": "NORM.S.INV  (2010)",
+"href": "functions/norm-s-inv-function",
+"desc": "Statistical: Returns the inverse of the standard normal cumulative distribution"
+},
+{
+"name": "NORMSINV",
+"href": "functions/normsinv-function",
+"desc": "Compatibility: Returns the inverse of the standard normal cumulative distribution"
+},
+{
+"name": "NOT",
+"href": "functions/not-function",
+"desc": "Logical: Reverses the logic of its argument"
+},
+{
+"name": "NOW",
+"href": "functions/now-function",
+"desc": "Date and time: Returns the serial number of the current date and time"
+},
+{
+"name": "NPER",
+"href": "functions/nper-function",
+"desc": "Financial: Returns the number of periods for an investment"
+},
+{
+"name": "NPV",
+"href": "functions/npv-function",
+"desc": "Financial: Returns the net present value of an investment based on a series of periodic cash flows and a discount rate"
+},
+{
+"name": "NUMBERVALUE  (2013)",
+"href": "functions/numbervalue-function",
+"desc": "Text: Converts text to number in a locale-independent manner"
+},
+{
+"name": "OCT2BIN",
+"href": "functions/oct2bin-function",
+"desc": "Engineering: Converts an octal number to binary"
+},
+{
+"name": "OCT2DEC",
+"href": "functions/oct2dec-function",
+"desc": "Engineering: Converts an octal number to decimal"
+},
+{
+"name": "OCT2HEX",
+"href": "functions/oct2hex-function",
+"desc": "Engineering: Converts an octal number to hexadecimal"
+},
+{
+"name": "ODD",
+"href": "functions/odd-function",
+"desc": "Math and trigonometry: Rounds a number up to the nearest odd integer"
+},
+{
+"name": "ODDFPRICE",
+"href": "functions/oddfprice-function",
+"desc": "Financial: Returns the price per $100 face value of a security with an odd first period"
+},
+{
+"name": "ODDFYIELD",
+"href": "functions/oddfyield-function",
+"desc": "Financial: Returns the yield of a security with an odd first period"
+},
+{
+"name": "ODDLPRICE",
+"href": "functions/oddlprice-function",
+"desc": "Financial: Returns the price per $100 face value of a security with an odd last period"
+},
+{
+"name": "ODDLYIELD",
+"href": "functions/oddlyield-function",
+"desc": "Financial: Returns the yield of a security with an odd last period"
+},
+{
+"name": "OFFSET",
+"href": "functions/offset-function",
+"desc": "Lookup and reference: Returns a reference offset from a given reference"
+},
+{
+"name": "OR",
+"href": "functions/or-function",
+"desc": "Logical: Returns TRUE if any argument is TRUE"
+},
+{
+"name": "PDURATION  (2013)",
+"href": "functions/pduration-function",
+"desc": "Financial: Returns the number of periods required by an investment to reach a specified value"
+},
+{
+"name": "PEARSON",
+"href": "functions/pearson-function",
+"desc": "Statistical: Returns the Pearson product moment correlation coefficient"
+},
+{
+"name": "PERCENTILE.EXC  (2010)",
+"href": "functions/percentile-exc-function",
+"desc": "Statistical: Returns the k-th percentile of values in a range, where k is in the range 0..1, exclusive"
+},
+{
+"name": "PERCENTILE.INC  (2010)",
+"href": "functions/percentile-inc-function",
+"desc": "Statistical: Returns the k-th percentile of values in a range"
+},
+{
+"name": "PERCENTILE",
+"href": "functions/percentile-function",
+"desc": "Compatibility: Returns the k-th percentile of values in a range"
+},
+{
+"name": "PERCENTOF  (Microsoft 365)",
+"href": "functions/percentof-function",
+"desc": "Math and trigonometry: Sums the values in the subset and divides it by all the values"
+},
+{
+"name": "PERCENTRANK.EXC  (2010)",
+"href": "functions/percentrank-exc-function",
+"desc": "Statistical: Returns the rank of a value in a data set as a percentage (0..1, exclusive) of the data set"
+},
+{
+"name": "PERCENTRANK.INC  (2010)",
+"href": "functions/percentrank-inc-function",
+"desc": "Statistical: Returns the percentage rank of a value in a data set"
+},
+{
+"name": "PERCENTRANK",
+"href": "functions/percentrank-function",
+"desc": "Compatibility: Returns the percentage rank of a value in a data set"
+},
+{
+"name": "PERMUT",
+"href": "functions/permut-function",
+"desc": "Statistical: Returns the number of permutations for a given number of objects"
+},
+{
+"name": "PERMUTATIONA  (2013)",
+"href": "functions/permutationa-function",
+"desc": "Statistical: Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects"
+},
+{
+"name": "PHI  (2013)",
+"href": "functions/phi-function",
+"desc": "Statistical: Returns the value of the density function for a standard normal distribution"
+},
+{
+"name": "PHONETIC",
+"href": "functions/phonetic-function",
+"desc": "Text: Extracts the phonetic (furigana) characters from a text string"
+},
+{
+"name": "PI",
+"href": "functions/pi-function",
+"desc": "Math and trigonometry: Returns the value of pi"
+},
+{
+"name": "PIVOTBY  (Microsoft 365)",
+"href": "functions/pivotby-function",
+"desc": "Lookup and reference: Helps a user group, aggregate, sort, and filter data based on the row and column fields that you specify"
+},
+{
+"name": "PMT",
+"href": "functions/pmt-function",
+"desc": "Financial: Returns the periodic payment for an annuity"
+},
+{
+"name": "POISSON.DIST  (2010)",
+"href": "functions/poisson-dist-function",
+"desc": "Statistical: Returns the Poisson distribution"
+},
+{
+"name": "POISSON",
+"href": "functions/poisson-function",
+"desc": "Compatibility: Returns the Poisson distribution"
+},
+{
+"name": "POWER",
+"href": "functions/power-function",
+"desc": "Math and trigonometry: Returns the result of a number raised to a power"
+},
+{
+"name": "PPMT",
+"href": "functions/ppmt-function",
+"desc": "Financial: Returns the payment on the principal for an investment for a given period"
+},
+{
+"name": "PRICE",
+"href": "functions/price-function",
+"desc": "Financial: Returns the price per $100 face value of a security that pays periodic interest"
+},
+{
+"name": "PRICEDISC",
+"href": "functions/pricedisc-function",
+"desc": "Financial: Returns the price per $100 face value of a discounted security"
+},
+{
+"name": "PRICEMAT",
+"href": "functions/pricemat-function",
+"desc": "Financial: Returns the price per $100 face value of a security that pays interest at maturity"
+},
+{
+"name": "PROB",
+"href": "functions/prob-function",
+"desc": "Statistical: Returns the probability that values in a range are between two limits"
+},
+{
+"name": "PRODUCT",
+"href": "functions/product-function",
+"desc": "Math and trigonometry: Multiplies its arguments"
+},
+{
+"name": "PROPER",
+"href": "functions/proper-function",
+"desc": "Text: Capitalizes the first letter in each word of a text value"
+},
+{
+"name": "PV",
+"href": "functions/pv-function",
+"desc": "Financial: Returns the present value of an investment"
+},
+{
+"name": "QUARTILE",
+"href": "functions/quartile-function",
+"desc": "Compatibility: Returns the quartile of a data set"
+},
+{
+"name": "QUARTILE.EXC  (2010)",
+"href": "functions/quartile-exc-function",
+"desc": "Statistical: Returns the quartile of the data set, based on percentile values from 0..1, exclusive"
+},
+{
+"name": "QUARTILE.INC  (2010)",
+"href": "functions/quartile-inc-function",
+"desc": "Statistical: Returns the quartile of a data set"
+},
+{
+"name": "QUOTIENT",
+"href": "functions/quotient-function",
+"desc": "Math and trigonometry: Returns the integer portion of a division"
+},
+{
+"name": "RADIANS",
+"href": "functions/radians-function",
+"desc": "Math and trigonometry: Converts degrees to radians"
+},
+{
+"name": "RAND",
+"href": "functions/rand-function",
+"desc": "Math and trigonometry: Returns a random number between 0 and 1"
+},
+{
+"name": "RANDARRAY  (2021)",
+"href": "functions/randarray-function",
+"desc": "Math and trigonometry: Returns an array of random numbers between 0 and 1. However, you can specify the number of rows and columns to fill, minimum and maximum values, and whether to return whole numbers or decimal values."
+},
+{
+"name": "RANDBETWEEN",
+"href": "functions/randbetween-function",
+"desc": "Math and trigonometry: Returns a random number between the numbers you specify"
+},
+{
+"name": "RANK.AVG  (2010)",
+"href": "functions/rank-avg-function",
+"desc": "Statistical: Returns the rank of a number in a list of numbers"
+},
+{
+"name": "RANK.EQ  (2010)",
+"href": "functions/rank-eq-function",
+"desc": "Statistical: Returns the rank of a number in a list of numbers"
+},
+{
+"name": "RANK",
+"href": "functions/rank-function",
+"desc": "Compatibility: Returns the rank of a number in a list of numbers"
+},
+{
+"name": "RATE",
+"href": "functions/rate-function",
+"desc": "Financial: Returns the interest rate per period of an annuity"
+},
+{
+"name": "RECEIVED",
+"href": "functions/received-function",
+"desc": "Financial: Returns the amount received at maturity for a fully invested security"
+},
+{
+"name": "REDUCE  (2024)",
+"href": "functions/reduce-function",
+"desc": "Logical: Reduces an array to an accumulated value by applying a LAMBDA to each value and returning the total value in the accumulator"
+},
+{
+"name": "REGEXEXTRACT  (Microsoft 365)",
+"href": "functions/regexextract-function",
+"desc": "Text: Extracts strings within the provided text that matches the pattern"
+},
+{
+"name": "REGEXREPLACE  (Microsoft 365)",
+"href": "functions/regexreplace-function",
+"desc": "Text: Replaces strings within the provided text that matches the pattern with replacement"
+},
+{
+"name": "REGEXTEST  (Microsoft 365)",
+"href": "functions/regextest-function",
+"desc": "Text: Determines whether any part of text matches the pattern"
+},
+{
+"name": "REGISTER.ID",
+"href": "functions/register-id-function",
+"desc": "Add-in and Automation: Returns the register ID of the specified dynamic link library (DLL) or code resource that has been previously registered"
+},
+{
+"name": ".RemoveFields()  (Microsoft 365)",
+"href": "functions/removefields-function",
+"desc": "Dot function: Returns a copy of a value with fields removed"
+},
+{
+"name": "REPLACE, REPLACEB",
+"href": "functions/replace-function",
+"desc": "Text: Replaces characters within text"
+},
+{
+"name": "REPT",
+"href": "functions/rept-function",
+"desc": "Text: Repeats text a given number of times"
+},
+{
+"name": "RIGHT, RIGHTB",
+"href": "functions/right-function",
+"desc": "Text: Returns the rightmost characters from a text value"
+},
+{
+"name": "ROMAN",
+"href": "functions/roman-function",
+"desc": "Math and trigonometry: Converts an arabic numeral to roman, as text"
+},
+{
+"name": "ROUND",
+"href": "functions/round-function",
+"desc": "Math and trigonometry: Rounds a number to a specified number of digits"
+},
+{
+"name": "ROUNDDOWN",
+"href": "functions/rounddown-function",
+"desc": "Math and trigonometry: Rounds a number down, toward zero"
+},
+{
+"name": "ROUNDUP",
+"href": "functions/roundup-function",
+"desc": "Math and trigonometry: Rounds a number up, away from zero"
+},
+{
+"name": "ROW",
+"href": "functions/row-function",
+"desc": "Lookup and reference: Returns the row number of a reference"
+},
+{
+"name": "ROWS",
+"href": "functions/rows-function",
+"desc": "Lookup and reference: Returns the number of rows in a reference"
+},
+{
+"name": "RRI  (2013)",
+"href": "functions/rri-function",
+"desc": "Financial: Returns an equivalent interest rate for the growth of an investment"
+},
+{
+"name": "RSQ",
+"href": "functions/rsq-function",
+"desc": "Statistical: Returns the square of the Pearson product moment correlation coefficient"
+},
+{
+"name": "RTD",
+"href": "functions/rtd-function",
+"desc": "Lookup and reference: Retrieves real-time data from a program that supports COM automation"
+},
+{
+"name": "SCAN  (2024)",
+"href": "functions/scan-function",
+"desc": "Logical: Scans an array by applying a LAMBDA to each value and returns an array that has each intermediate value"
+},
+{
+"name": "SEARCH, SEARCHB",
+"href": "functions/search-function",
+"desc": "Text: Finds one text value within another (not case-sensitive)"
+},
+{
+"name": "SEC  (2013)",
+"href": "functions/sec-function",
+"desc": "Math and trigonometry: Returns the secant of an angle"
+},
+{
+"name": "SECH  (2013)",
+"href": "functions/sech-function",
+"desc": "Math and trigonometry: Returns the hyperbolic secant of an angle"
+},
+{
+"name": "SECOND",
+"href": "functions/second-function",
+"desc": "Date and time: Converts a serial number to a second"
+},
+{
+"name": "SEQUENCE  (2021)",
+"href": "functions/sequence-function",
+"desc": "Math and trigonometry: Generates a list of sequential numbers in an array, such as 1, 2, 3, 4"
+},
+{
+"name": "SERIESSUM",
+"href": "functions/seriessum-function",
+"desc": "Math and trigonometry: Returns the sum of a power series based on the formula"
+},
+{
+"name": ".SetEntityText()  (Microsoft 365)",
+"href": "functions/setentitytext-function",
+"desc": "Dot function: Returns a copy of an entity with new display text"
+},
+{
+"name": ".SetFields()  (Microsoft 365)",
+"href": "functions/setfields-function",
+"desc": "Dot function: Returns a copy of a value with the modified fields"
+},
+{
+"name": ".SetIcon()  (Microsoft 365)",
+"href": "functions/seticon-function",
+"desc": "Dot function: Returns a copy of a value with the specified icon"
+},
+{
+"name": ".SetNumberFormat()  (Microsoft 365)",
+"href": "functions/setnumberformat-function",
+"desc": "Dot function: Returns a copy of a value with the number format you specify"
+},
+{
+"name": "SHEET  (2013)",
+"href": "functions/sheet-function",
+"desc": "Information: Returns the sheet number of the referenced sheet"
+},
+{
+"name": "SHEETS  (2013)",
+"href": "functions/sheets-function",
+"desc": "Information: Returns the number of sheets in a reference"
+},
+{
+"name": "SIGN",
+"href": "functions/sign-function",
+"desc": "Math and trigonometry: Returns the sign of a number"
+},
+{
+"name": "SIN",
+"href": "functions/sin-function",
+"desc": "Math and trigonometry: Returns the sine of the given angle"
+},
+{
+"name": "SINH",
+"href": "functions/sinh-function",
+"desc": "Math and trigonometry: Returns the hyperbolic sine of a number"
+},
+{
+"name": "SKEW",
+"href": "functions/skew-function",
+"desc": "Statistical: Returns the skewness of a distribution"
+},
+{
+"name": "SKEW.P  (2013)",
+"href": "functions/skew-p-function",
+"desc": "Statistical: Returns the skewness of a distribution based on a population: a characterization of the degree of asymmetry of a distribution around its mean"
+},
+{
+"name": "SLN",
+"href": "functions/sln-function",
+"desc": "Financial: Returns the straight-line depreciation of an asset for one period"
+},
+{
+"name": "SLOPE",
+"href": "functions/slope-function",
+"desc": "Statistical: Returns the slope of the linear regression line"
+},
+{
+"name": "SMALL",
+"href": "functions/small-function",
+"desc": "Statistical: Returns the k-th smallest value in a data set"
+},
+{
+"name": "SORT  (2021)",
+"href": "functions/sort-function",
+"desc": "Lookup and reference: Sorts the contents of a range or array"
+},
+{
+"name": "SORTBY  (2021)",
+"href": "functions/sortby-function",
+"desc": "Lookup and reference: Sorts the contents of a range or array based on the values in a corresponding range or array"
+},
+{
+"name": "SQRT",
+"href": "functions/sqrt-function",
+"desc": "Math and trigonometry: Returns a positive square root"
+},
+{
+"name": "SQRTPI",
+"href": "functions/sqrtpi-function",
+"desc": "Math and trigonometry: Returns the square root of (number * pi)"
+},
+{
+"name": "STANDARDIZE",
+"href": "functions/standardize-function",
+"desc": "Statistical: Returns a normalized value"
+},
+{
+"name": "STDEV",
+"href": "functions/stdev-function",
+"desc": "Compatibility: Estimates standard deviation based on a sample"
+},
+{
+"name": "STDEV.P  (2010)",
+"href": "functions/stdev-p-function",
+"desc": "Statistical: Calculates standard deviation based on the entire population"
+},
+{
+"name": "STDEV.S  (2010)",
+"href": "functions/stdev-s-function",
+"desc": "Statistical: Estimates standard deviation based on a sample"
+},
+{
+"name": "STDEVA",
+"href": "functions/stdeva-function",
+"desc": "Statistical: Estimates standard deviation based on a sample, including numbers, text, and logical values"
+},
+{
+"name": "STDEVP",
+"href": "functions/stdevp-function",
+"desc": "Compatibility: Calculates standard deviation based on the entire population"
+},
+{
+"name": "STDEVPA",
+"href": "functions/stdevpa-function",
+"desc": "Statistical: Calculates standard deviation based on the entire population, including numbers, text, and logical values"
+},
+{
+"name": "STEYX",
+"href": "functions/steyx-function",
+"desc": "Statistical: Returns the standard error of the predicted y-value for each x in the regression"
+},
+{
+"name": "STOCKHISTORY",
+"href": "functions/stockhistory-function",
+"desc": "Information: Retrieves historical data about a financial instrument and loads it as an array"
+},
+{
+"name": "SUBSTITUTE",
+"href": "functions/substitute-function",
+"desc": "Text: Substitutes new text for old text in a text string"
+},
+{
+"name": "SUBTOTAL",
+"href": "functions/subtotal-function",
+"desc": "Math and trigonometry: Returns a subtotal in a list or database"
+},
+{
+"name": "SUM",
+"href": "functions/sum-function",
+"desc": "Math and trigonometry: Adds its arguments"
+},
+{
+"name": "SUMIF",
+"href": "functions/sumif-function",
+"desc": "Math and trigonometry: Adds the cells specified by a given criteria"
+},
+{
+"name": "SUMIFS",
+"href": "functions/sumifs-function",
+"desc": "Math and trigonometry: Adds the cells in a range that meet multiple criteria"
+},
+{
+"name": "SUMPRODUCT",
+"href": "functions/sumproduct-function",
+"desc": "Math and trigonometry: Returns the sum of the products of corresponding array components"
+},
+{
+"name": "SUMSQ",
+"href": "functions/sumsq-function",
+"desc": "Math and trigonometry: Returns the sum of the squares of the arguments"
+},
+{
+"name": "SUMX2MY2",
+"href": "functions/sumx2my2-function",
+"desc": "Math and trigonometry: Returns the sum of the difference of squares of corresponding values in two arrays"
+},
+{
+"name": "SUMX2PY2",
+"href": "functions/sumx2py2-function",
+"desc": "Math and trigonometry: Returns the sum of the sum of squares of corresponding values in two arrays"
+},
+{
+"name": "SUMXMY2",
+"href": "functions/sumxmy2-function",
+"desc": "Math and trigonometry: Returns the sum of squares of differences of corresponding values in two arrays"
+},
+{
+"name": "SWITCH  (2019)",
+"href": "functions/switch-function",
+"desc": "Logical: Evaluates an expression against a list of values and returns the result corresponding to the first matching value. If there is no match, an optional default value may be returned."
+},
+{
+"name": "SYD",
+"href": "functions/syd-function",
+"desc": "Financial: Returns the sum-of-years' digits depreciation of an asset for a specified period"
+},
+{
+"name": "T",
+"href": "functions/t-function",
+"desc": "Text: Converts its arguments to text"
+},
+{
+"name": "TAN",
+"href": "functions/tan-function",
+"desc": "Math and trigonometry: Returns the tangent of a number"
+},
+{
+"name": "TANH",
+"href": "functions/tanh-function",
+"desc": "Math and trigonometry: Returns the hyperbolic tangent of a number"
+},
+{
+"name": "TAKE  (2024)",
+"href": "functions/take-function",
+"desc": "Lookup and reference: Returns a specified number of contiguous rows or columns from the start or end of an array"
+},
+{
+"name": "TBILLEQ",
+"href": "functions/tbilleq-function",
+"desc": "Financial: Returns the bond-equivalent yield for a Treasury bill"
+},
+{
+"name": "TBILLPRICE",
+"href": "functions/tbillprice-function",
+"desc": "Financial: Returns the price per $100 face value for a Treasury bill"
+},
+{
+"name": "TBILLYIELD",
+"href": "functions/tbillyield-function",
+"desc": "Financial: Returns the yield for a Treasury bill"
+},
+{
+"name": "T.DIST  (2010)",
+"href": "functions/t-dist-function",
+"desc": "Statistical: Returns the Percentage Points (probability) for the Student t-distribution"
+},
+{
+"name": "T.DIST.2T  (2010)",
+"href": "functions/t-dist-2t-function",
+"desc": "Statistical: Returns the Percentage Points (probability) for the Student t-distribution"
+},
+{
+"name": "T.DIST.RT  (2010)",
+"href": "functions/t-dist-rt-function",
+"desc": "Statistical: Returns the Student's t-distribution"
+},
+{
+"name": "TDIST",
+"href": "functions/tdist-function",
+"desc": "Compatibility: Returns the Student's t-distribution"
+},
+{
+"name": "TEXT",
+"href": "functions/text-function",
+"desc": "Text: Formats a number and converts it to text"
+},
+{
+"name": "TEXTAFTER  (2024)",
+"href": "functions/textafter-function",
+"desc": "Text: Returns text that occurs after given character or string"
+},
+{
+"name": "TEXTBEFORE  (2024)",
+"href": "functions/textbefore-function",
+"desc": "Text: Returns text that occurs before a given character or string"
+},
+{
+"name": "TEXTJOIN  (2019)",
+"href": "functions/textjoin-function",
+"desc": "Text: Combines the text from multiple ranges and/or strings"
+},
+{
+"name": "TEXTSPLIT  (2024)",
+"href": "functions/textsplit-function",
+"desc": "Text: Splits text strings by using column and row delimiters"
+},
+{
+"name": "TIME",
+"href": "functions/time-function",
+"desc": "Date and time: Returns the serial number of a particular time"
+},
+{
+"name": "TIMEVALUE",
+"href": "functions/timevalue-function",
+"desc": "Date and time: Converts a time in the form of text to a serial number"
+},
+{
+"name": "T.INV  (2010)",
+"href": "functions/t-inv-function",
+"desc": "Statistical: Returns the t-value of the Student's t-distribution as a function of the probability and the degrees of freedom"
+},
+{
+"name": "T.INV.2T  (2010)",
+"href": "functions/t-inv-2t-function",
+"desc": "Statistical: Returns the inverse of the Student's t-distribution"
+},
+{
+"name": "TINV",
+"href": "functions/tinv-function",
+"desc": "Compatibility: Returns the inverse of the Student's t-distribution"
+},
+{
+"name": "TOCOL  (2024)",
+"href": "functions/tocol-function",
+"desc": "Lookup and reference: Returns the array in a single column"
+},
+{
+"name": "TOROW  (2024)",
+"href": "functions/torow-function",
+"desc": "Lookup and reference: Returns the array in a single row"
+},
+{
+"name": "TODAY",
+"href": "functions/today-function",
+"desc": "Date and time: Returns the serial number of today's date"
+},
+{
+"name": "TRANSLATE  (Microsoft 365)",
+"href": "functions/translate-function",
+"desc": "Text: Translates a text from one language to another"
+},
+{
+"name": "TRANSPOSE",
+"href": "functions/transpose-function",
+"desc": "Lookup and reference: Returns the transpose of an array"
+},
+{
+"name": "TREND",
+"href": "functions/trend-function",
+"desc": "Statistical: Returns values along a linear trend"
+},
+{
+"name": "TRIM",
+"href": "functions/trim-function",
+"desc": "Text: Removes spaces from text"
+},
+{
+"name": "TRIMMEAN",
+"href": "functions/trimmean-function",
+"desc": "Statistical: Returns the mean of the interior of a data set"
+},
+{
+"name": "TRIMRANGE  (Microsoft 365)",
+"href": "functions/trimrange-function",
+"desc": "Lookup and reference: Scans in from the edges of a range or array until it finds a non-blank cell (or value), it then excludes those blank rows or columns"
+},
+{
+"name": "TRUE",
+"href": "functions/true-function",
+"desc": "Logical: Returns the logical value TRUE"
+},
+{
+"name": "TRUNC",
+"href": "functions/trunc-function",
+"desc": "Math and trigonometry: Truncates a number to an integer"
+},
+{
+"name": "T.TEST  (2010)",
+"href": "functions/t-test-function",
+"desc": "Statistical: Returns the probability associated with a Student's t-test"
+},
+{
+"name": "TTEST",
+"href": "functions/ttest-function",
+"desc": "Compatibility: Returns the probability associated with a Student's t-test"
+},
+{
+"name": "TYPE",
+"href": "functions/type-function",
+"desc": "Information: Returns a number indicating the data type of a value"
+},
+{
+"name": "UNICHAR  (2013)",
+"href": "functions/unichar-function",
+"desc": "Text: Returns the Unicode character that is references by the given numeric value"
+},
+{
+"name": "UNICODE  (2013)",
+"href": "functions/unicode-function",
+"desc": "Text: Returns the number (code point) that corresponds to the first character of the text"
+},
+{
+"name": "UNIQUE  (2021)",
+"href": "functions/unique-function",
+"desc": "Lookup and reference: Returns a list of unique values in a list or range"
+},
+{
+"name": "UPPER",
+"href": "functions/upper-function",
+"desc": "Text: Converts text to uppercase"
+},
+{
+"name": "VALUE",
+"href": "functions/value-function",
+"desc": "Text: Converts a text argument to a number"
+},
+{
+"name": "VALUETOTEXT  (2021)",
+"href": "functions/valuetotext-function",
+"desc": "Text: Returns text from any specified value"
+},
+{
+"name": "VAR",
+"href": "functions/var-function",
+"desc": "Compatibility: Estimates variance based on a sample"
+},
+{
+"name": "VAR.P  (2010)",
+"href": "functions/var-p-function",
+"desc": "Statistical: Calculates variance based on the entire population"
+},
+{
+"name": "VAR.S  (2010)",
+"href": "functions/var-s-function",
+"desc": "Statistical: Estimates variance based on a sample"
+},
+{
+"name": "VARA",
+"href": "functions/vara-function",
+"desc": "Statistical: Estimates variance based on a sample, including numbers, text, and logical values"
+},
+{
+"name": "VARP",
+"href": "functions/varp-function",
+"desc": "Compatibility: Calculates variance based on the entire population"
+},
+{
+"name": "VARPA",
+"href": "functions/varpa-function",
+"desc": "Statistical: Calculates variance based on the entire population, including numbers, text, and logical values"
+},
+{
+"name": "VDB",
+"href": "functions/vdb-function",
+"desc": "Financial: Returns the depreciation of an asset for a specified or partial period by using a declining balance method"
+},
+{
+"name": "VLOOKUP",
+"href": "functions/vlookup-function",
+"desc": "Lookup and reference: Looks in the first column of an array and moves across the row to return the value of a cell"
+},
+{
+"name": "VSTACK  (2024)",
+"href": "functions/vstack-function",
+"desc": "Look and reference: Appends arrays vertically and in sequence to return a larger array"
+},
+{
+"name": "WEBSERVICE  (2013)",
+"href": "functions/webservice-function",
+"desc": "Web: Returns data from a web service.This function is not available in Excel for the web."
+},
+{
+"name": "WEEKDAY",
+"href": "functions/weekday-function",
+"desc": "Date and time: Converts a serial number to a day of the week"
+},
+{
+"name": "WEEKNUM",
+"href": "functions/weeknum-function",
+"desc": "Date and time: Converts a serial number to a number representing where the week falls numerically with a year"
+},
+{
+"name": "WEIBULL",
+"href": "functions/weibull-function",
+"desc": "Compatibility: Calculates variance based on the entire population, including numbers, text, and logical values"
+},
+{
+"name": "WEIBULL.DIST  (2010)",
+"href": "functions/weibull-dist-function",
+"desc": "Statistical: Returns the Weibull distribution"
+},
+{
+"name": "WORKDAY",
+"href": "functions/workday-function",
+"desc": "Date and time: Returns the serial number of the date before or after a specified number of workdays"
+},
+{
+"name": "WORKDAY.INTL  (2010)",
+"href": "functions/workday-intl-function",
+"desc": "Date and time: Returns the serial number of the date before or after a specified number of workdays using parameters to indicate which and how many days are weekend days"
+},
+{
+"name": "WRAPCOLS  (2024)",
+"href": "functions/wrapcols-function",
+"desc": "Look and reference: Wraps the provided row or column of values by columns after a specified number of elements"
+},
+{
+"name": "WRAPROWS  (2024)",
+"href": "functions/wraprows-function",
+"desc": "Look and reference: Wraps the provided row or column of values by rows after a specified number of elements"
+},
+{
+"name": "XIRR",
+"href": "functions/xirr-function",
+"desc": "Financial: Returns the internal rate of return for a schedule of cash flows that is not necessarily periodic"
+},
+{
+"name": "XLOOKUP  (2021)",
+"href": "functions/xlookup-function",
+"desc": "Lookup and reference: Searches a range or an array, and returns an item corresponding to the first match it finds. If a match doesn't exist, then XLOOKUP can return the closest (approximate) match."
+},
+{
+"name": "XMATCH  (2021)",
+"href": "functions/xmatch-function",
+"desc": "Lookup and reference: Returns the relative position of an item in an array or range of cells."
+},
+{
+"name": "XNPV",
+"href": "functions/xnpv-function",
+"desc": "Financial: Returns the net present value for a schedule of cash flows that is not necessarily periodic"
+},
+{
+"name": "XOR  (2013)",
+"href": "functions/xor-function",
+"desc": "Logical: Returns a logical exclusive OR of all arguments"
+},
+{
+"name": "YEAR",
+"href": "functions/year-function",
+"desc": "Date and time: Converts a serial number to a year"
+},
+{
+"name": "YEARFRAC",
+"href": "functions/yearfrac-function",
+"desc": "Date and time: Returns the year fraction representing the number of whole days between start_date and end_date"
+},
+{
+"name": "YIELD",
+"href": "functions/yield-function",
+"desc": "Financial: Returns the yield on a security that pays periodic interest"
+},
+{
+"name": "YIELDDISC",
+"href": "functions/yielddisc-function",
+"desc": "Financial: Returns the annual yield for a discounted security; for example, a Treasury bill"
+},
+{
+"name": "YIELDMAT",
+"href": "functions/yieldmat-function",
+"desc": "Financial: Returns the annual yield of a security that pays interest at maturity"
+},
+{
+"name": "Z.TEST  (2010)",
+"href": "functions/z-test-function",
+"desc": "Statistical: Returns the one-tailed probability-value of a z-test"
+},
+{
+"name": "ZTEST",
+"href": "functions/ztest-function",
+"desc": "Compatibility: Returns the one-tailed probability-value of a z-test"
+}
+]

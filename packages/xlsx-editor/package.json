@@ -1,0 +1,35 @@
+{
+  "name": "@ooxml-editor/xlsx-editor",
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./open-problem": {
+      "types": "./dist/src/open-problem.d.ts",
+      "default": "./dist/src/open-problem.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "tsc -b && node --test 'dist/test/*.test.js'",
+    "e2e": "node e2e/run.mjs"
+  },
+  "dependencies": {
+    "@ironcalc/wasm-xlsx": "0.9.1",
+    "@ooxml-editor/keys": "0.0.0",
+    "@ooxml-editor/opc-patch": "0.0.0",
+    "@silurus/ooxml": "0.91.2",
+    "@zip.js/zip.js": "2.25.1"
+  },
+  "devDependencies": {
+    "@ooxml-editor/input-recorder": "0.0.0",
+    "@ooxml-editor/roundtrip-harness": "0.0.0",
+    "playwright-core": "1.57.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@ooxml-editor/roundtrip-harness",
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ooxml-roundtrip": "dist/src/cli.js",
+    "ooxml-probe": "dist/src/probe.js",
+    "ooxml-resave": "dist/src/resave.js",
+    "ooxml-run-all": "dist/src/run-all.js"
+  },
+  "dependencies": {
+    "@ironcalc/wasm-xlsx": "0.9.1",
+    "@ooxml-editor/keys": "0.0.0",
+    "@ooxml-editor/opc-patch": "0.0.0",
+    "@silurus/ooxml": "0.91.2",
+    "@zip.js/zip.js": "2.25.1",
+    "diff": "9.0.0",
+    "fast-formula-parser": "1.0.19",
+    "file-type": "22.3.0",
+    "playwright-core": "1.57.0"
+  },
+  "devDependencies": {
+    "@ooxml-editor/input-recorder": "0.0.0"
+  }
+}

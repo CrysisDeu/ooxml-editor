@@ -1,0 +1,45 @@
+From d7a1705a3517c9cc04232a353aa2ab94b7849e61 Mon Sep 17 00:00:00 2001
+From: CrysisDeu <1420973012@qq.com>
+Date: Mon, 14 Dec 2026 22:34:47 +0000
+Subject: [PATCH 2/6] fix(xlsx): double borders: both rails on pixel centres
+
+---
+ packages/xlsx/src/renderer.ts | 15 +++++++++++----
+ 1 file changed, 11 insertions(+), 4 deletions(-)
+
+diff --git a/packages/xlsx/src/renderer.ts b/packages/xlsx/src/renderer.ts
+index 5eb1e7825..6906ee848 100644
+--- a/packages/xlsx/src/renderer.ts
++++ b/packages/xlsx/src/renderer.ts
+@@ -6627,8 +6627,13 @@ function renderBorder(
+         // perpendicular inner lines meet exactly at the inner corner. In the
+         // two-pass order each side draws its own double fully (no fill erases
+         // it), so no inherited-redraw "swap" is needed.
+-        const outerY = isTop ? y - off : y + h + off;
+-        const innerY = isTop ? y + off : y + h - off;
++        // Each 1-px rail on a pixel centre: on a whole-pixel coordinate a 1-px
++        // stroke covers two device rows at half strength and the pair merges
++        // into one grey bar.
++        const outerY0 = isTop ? y - off : y + h + off;
++        const innerY0 = isTop ? y + off : y + h - off;
++        const outerY = outerY0 + crispOffset(outerY0, 1, dpr);
++        const innerY = innerY0 + crispOffset(innerY0, 1, dpr);
+         const rails = doubleBorderRailEndpoints(
+           x,
+           x + w,
+@@ -6640,8 +6645,10 @@ function renderBorder(
+         ctx.moveTo(rails.innerStart, innerY); ctx.lineTo(rails.innerEnd, innerY);
+       } else {
+         const isLeft = x1 === x;
+-        const outerX = isLeft ? x - off : x + w + off;
+-        const innerX = isLeft ? x + off : x + w - off;
++        const outerX0 = isLeft ? x - off : x + w + off;
++        const innerX0 = isLeft ? x + off : x + w - off;
++        const outerX = outerX0 + crispOffset(outerX0, 1, dpr);
++        const innerX = innerX0 + crispOffset(innerX0, 1, dpr);
+         const rails = doubleBorderRailEndpoints(
+           y,
+           y + h,
+-- 
+2.50.1
+

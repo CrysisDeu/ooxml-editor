@@ -1,0 +1,2594 @@
+{
+ "rows": {
+  "tested": 842,
+  "bug": 196,
+  "not supported": 212
+ },
+ "functions": {
+  ".GetFieldNames": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 5
+  },
+  ".GetFieldValues": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 5
+  },
+  ".GetFields": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 5
+  },
+  ".HasField": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 5
+  },
+  ".RemoveFields": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 8
+  },
+  ".SetEntityText": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 6
+  },
+  ".SetFields": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 13
+  },
+  ".SetIcon": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 6
+  },
+  ".SetNumberFormat": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 5
+  },
+  "ABS": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ACCRINT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ACCRINTM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ACOS": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ACOSH": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ACOT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "ACOTH": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "ADDRESS": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AGGREGATE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 4
+  },
+  "AMORDEGRC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AMORLINC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AND": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ARABIC": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "AREAS": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 2
+  },
+  "ARRAYTOTEXT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ASC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ASIN": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ASINH": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ATAN": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ATAN2": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ATANH": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AVEDEV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AVERAGE": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AVERAGEA": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AVERAGEIF": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 0
+  },
+  "AVERAGEIFS": {
+   "tested": 4,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BAHTTEXT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "BASE": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 0
+  },
+  "BESSELI": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BESSELJ": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BESSELK": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BESSELY": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BETA.DIST": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "BETA.INVn": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BETADIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BETAINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BIN2DEC": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BIN2HEX": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BIN2OCT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BINOM.DIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BINOM.DIST.RANGE": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "BINOM.INV": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BINOMDIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "BITAND": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "BITLSHIFT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BITOR": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BITRSHIFT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BITXOR": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BYCOL": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "BYROW": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "CALL": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CEILING": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CEILING.MATH": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CEILING.PRECISE": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CELL": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CHAR": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CHIDIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CHIINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CHISQ.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CHISQ.DIST.RT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "CHISQ.INV": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "CHISQ.INV.RT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "CHISQ.TEST": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "CHITEST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CHOOSE": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CHOOSECOLS": {
+   "tested": 0,
+   "bug": 4,
+   "not supported": 0
+  },
+  "CHOOSEROWS": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 1
+  },
+  "CLEAN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CODE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COLUMN": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COLUMNS": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COMBIN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COMBINA": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "COMPLEX": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CONCAT": {
+   "tested": 7,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CONCATENATE": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CONFIDENCE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CONFIDENCE.NORM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CONFIDENCE.T": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "CONVERT": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CORREL": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COS": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COSH": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COT": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "COTH": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "COUNT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUNTA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUNTBLANK": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUNTIF": {
+   "tested": 8,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUNTIFS": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUPDAYBS": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUPDAYS": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUPDAYSNC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUPNCD": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUPNUM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COUPPCD": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COVAR": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COVARIANCE.P": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "COVARIANCE.S": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CRITBINOM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CSC": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "CSCH": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "CUBEKPIMEMBER": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CUBEMEMBER": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CUBEMEMBERPROPERTY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CUBERANKEDMEMBER": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CUBESET": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CUBESETCOUNT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CUBEVALUE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "CUMIPMT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "CUMPRINC": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DATE": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DATEDIF": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 3
+  },
+  "DATEVALUE": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DAVERAGE": {
+   "tested": 1,
+   "bug": 1,
+   "not supported": 0
+  },
+  "DAY": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DAYS": {
+   "tested": 1,
+   "bug": 1,
+   "not supported": 0
+  },
+  "DAYS360": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DB": {
+   "tested": 7,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DBCS": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "DCOUNT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DCOUNTA": {
+   "tested": 3,
+   "bug": 5,
+   "not supported": 0
+  },
+  "DDB": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DEC2BIN": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DEC2HEX": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DEC2OCT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DECIMAL": {
+   "tested": 3,
+   "bug": 1,
+   "not supported": 0
+  },
+  "DEGREES": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DELTA": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DETECTLANGUAGE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "DEVSQ": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DGET": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DISC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DMAX": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DMIN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DOLLAR": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DOLLARDE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DOLLARFR": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DPRODUCT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "DROP": {
+   "tested": 1,
+   "bug": 4,
+   "not supported": 0
+  },
+  "DSTDEV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DSTDEVP": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DSUM": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DURATION": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DVAR": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "DVARP": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "EDATE": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "EFFECT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ENCODEURL": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ENTITY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 11
+  },
+  "EOMONTH": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ERF": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ERF.PRECISE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ERFC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ERFC.PRECISE": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "ERROR.TYPE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "EUROCONVERT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 4
+  },
+  "EVEN": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "EXACT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "EXP": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "EXPAND": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 0
+  },
+  "EXPON.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "EXPONDIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "F.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "F.DIST.RT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "F.INV": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "F.INV.RT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "F.TEST": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "FACT": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FACTDOUBLE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FALSE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FDIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FIELDVALUE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FILTER": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FILTERXML": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FIND, FINDB": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FISHER": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FISHERINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FIXED": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FLOOR": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FLOOR.MATH": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FLOOR.PRECISE": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FORECAST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FORECAST.ETS": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FORECAST.ETS.CONFINT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FORECAST.ETS.SEASONALITY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FORECAST.ETS.STAT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FORECAST.LINEAR": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FORMATNUMBER": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 8
+  },
+  "FORMULATEXT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "FREQUENCY": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "FTEST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FV": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "FVSCHEDULE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GAMMA": {
+   "tested": 0,
+   "bug": 4,
+   "not supported": 0
+  },
+  "GAMMA.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GAMMA.INV": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "GAMMADIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GAMMAINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GAMMALN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GAMMALN.PRECISE": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "GAUSS": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "GCD": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GEOMEAN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GESTEP": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "GETPIVOTDATA": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 6
+  },
+  "GROUPBY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "GROWTH": {
+   "tested": 1,
+   "bug": 2,
+   "not supported": 0
+  },
+  "HARMEAN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "HEX2BIN": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "HEX2DEC": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "HEX2OCT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "HLOOKUP": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "HOUR": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "HSTACK": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 0
+  },
+  "HYPERLINK": {
+   "tested": 11,
+   "bug": 0,
+   "not supported": 0
+  },
+  "HYPGEOM.DIST": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "HYPGEOMDIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IF": {
+   "tested": 7,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IFERROR": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IFNA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IFS": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMABS": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMAGE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 4
+  },
+  "IMAGINARY": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMARGUMENT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMCONJUGATE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMCOS": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMCOSH": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "IMCOT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "IMCSC": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "IMCSCH": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "IMDIV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMEXP": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMLN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMLOG10": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMLOG2": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMPOWER": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMPRODUCT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMREAL": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMSEC": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "IMSECH": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "IMSIN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMSINH": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "IMSQRT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMSUB": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMSUM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IMTAN": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "INDEX": {
+   "tested": 4,
+   "bug": 1,
+   "not supported": 2
+  },
+  "INDIRECT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 4
+  },
+  "INFO": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 2
+  },
+  "INT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "INTERCEPT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "INTRATE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IPMT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "IRR": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ISBLANK, ISERR, ISERROR, ISLOGICAL, ISNA, ISNONTEXT, ISNUMBER, ISODD, ISREF, ISTEXT": {
+   "tested": 12,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ISEVEN": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ISFORMULA": {
+   "tested": 0,
+   "bug": 4,
+   "not supported": 0
+  },
+  "ISO.CEILING": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ISOMITTED": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "ISOWEEKNUM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ISPMT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "JIS": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "KURT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LAMBDA": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 19
+  },
+  "LARGE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LCM": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LEFT, LEFTB": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 1
+  },
+  "LEN, LENB": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "LET": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LINEST": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "LN": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOG": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOG10": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOGEST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOGINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOGNORM.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOGNORM.INV": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "LOGNORMDIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOOKUP": {
+   "tested": 8,
+   "bug": 0,
+   "not supported": 0
+  },
+  "LOWER": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MAKEARRAY": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "MAP": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "MATCH": {
+   "tested": 2,
+   "bug": 1,
+   "not supported": 0
+  },
+  "MAX": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MAXA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MAXIFS": {
+   "tested": 5,
+   "bug": 1,
+   "not supported": 0
+  },
+  "MDETERM": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MDURATION": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MEDIAN": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MID, MIDB": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 1
+  },
+  "MIN": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MINA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MINIFS": {
+   "tested": 5,
+   "bug": 1,
+   "not supported": 0
+  },
+  "MINUTE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MINVERSE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MIRR": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MMULT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MOD": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MODE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MODE.MULT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "MODE.SNGL": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MONTH": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MROUND": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MULTINOMIAL": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "MUNIT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "N": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NEGBINOM.DIST": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "NEGBINOMDIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NETWORKDAYS": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NETWORKDAYS.INTL": {
+   "tested": 2,
+   "bug": 2,
+   "not supported": 0
+  },
+  "NOMINAL": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORM.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORM.INV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORM.S.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORM.S.INV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORMDIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORMINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORMSDIST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NORMSINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NOT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NOW": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 4
+  },
+  "NPER": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NPV": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "NUMBERVALUE": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "OCT2BIN": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "OCT2DEC": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "OCT2HEX": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ODD": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ODDFPRICE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ODDFYIELD": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ODDLPRICE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ODDLYIELD": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "OFFSET": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 3
+  },
+  "OR": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PDURATION": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "PEARSON": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PERCENTILE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PERCENTILE.EXC": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PERCENTILE.INC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PERCENTOF": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PERCENTRANK": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PERCENTRANK.EXC": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 0
+  },
+  "PERCENTRANK.INC": {
+   "tested": 0,
+   "bug": 4,
+   "not supported": 0
+  },
+  "PERMUT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PERMUTATIONA": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "PHI": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "PHONETIC": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "PI": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PIVOTBY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "PMT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "POISSON": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "POISSON.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "POWER": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PPMT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PRICE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PRICEDISC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PRICEMAT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PROB": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PRODUCT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PROPER": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "PV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "QUARTILE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "QUARTILE.EXC": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "QUARTILE.INC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "QUOTIENT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RADIANS": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RAND": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 3
+  },
+  "RANDARRAY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "RANDBETWEEN": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 2
+  },
+  "RANK": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RANK.AVG": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RANK.EQ": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RATE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RECEIVED": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "REDUCE": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "REGEXEXTRACT": {
+   "tested": 2,
+   "bug": 2,
+   "not supported": 0
+  },
+  "REGEXREPLACE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "REGEXTEST": {
+   "tested": 9,
+   "bug": 0,
+   "not supported": 0
+  },
+  "REGISTER.ID": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "REPLACE, REPLACEB": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 1
+  },
+  "REPT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RIGHT, RIGHTB": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 1
+  },
+  "ROMAN": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ROUND": {
+   "tested": 7,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ROUNDDOWN": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ROUNDUP": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ROW": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "ROWS": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RRI": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "RSQ": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "RTD": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "SCAN": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "SEARCH, SEARCHB": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 1
+  },
+  "SEC": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "SECH": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "SECOND": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SEQUENCE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "SERIESSUM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SHEET": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 3
+  },
+  "SHEETS": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 1
+  },
+  "SIGN": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SIN": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SINH": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SKEW": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SKEW.P": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "SLN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SLOPE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SMALL": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SORT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "SORTBY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "SQRT": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SQRTPI": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STANDARDIZE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STDEV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STDEV.P": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STDEV.S": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STDEVA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STDEVP": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STDEVPA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STEYX": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "STOCKHISTORY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "SUBSTITUTE": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUBTOTAL": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUM": {
+   "tested": 4,
+   "bug": 1,
+   "not supported": 0
+  },
+  "SUMIF": {
+   "tested": 8,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUMIFS": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUMPRODUCT": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUMSQ": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUMX2MY2": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUMX2PY2": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SUMXMY2": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SWITCH": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "SYD": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "T": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "T.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "T.DIST.2T": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "T.DIST.RT": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "T.INV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "T.INV.2T": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "T.TEST": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "TAKE": {
+   "tested": 0,
+   "bug": 5,
+   "not supported": 0
+  },
+  "TAN": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TANH": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TBILLEQ": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TBILLPRICE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TBILLYIELD": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TDIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TEXT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 11
+  },
+  "TEXTAFTER": {
+   "tested": 6,
+   "bug": 7,
+   "not supported": 0
+  },
+  "TEXTBEFORE": {
+   "tested": 6,
+   "bug": 6,
+   "not supported": 0
+  },
+  "TEXTJOIN": {
+   "tested": 2,
+   "bug": 1,
+   "not supported": 0
+  },
+  "TEXTSPLIT": {
+   "tested": 0,
+   "bug": 11,
+   "not supported": 0
+  },
+  "TIME": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TIMEVALUE": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TINV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TOCOL": {
+   "tested": 0,
+   "bug": 5,
+   "not supported": 0
+  },
+  "TODAY": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 5
+  },
+  "TOROW": {
+   "tested": 0,
+   "bug": 5,
+   "not supported": 0
+  },
+  "TRANSLATE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "TRANSPOSE": {
+   "tested": 0,
+   "bug": 1,
+   "not supported": 0
+  },
+  "TREND": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TRIM": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TRIMMEAN": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TRIMRANGE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "TRUE": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TRUNC": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TTEST": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "TYPE": {
+   "tested": 5,
+   "bug": 0,
+   "not supported": 0
+  },
+  "UNICHAR": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "UNICODE": {
+   "tested": 0,
+   "bug": 2,
+   "not supported": 0
+  },
+  "UNIQUE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "UPPER": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VALUE": {
+   "tested": 1,
+   "bug": 1,
+   "not supported": 0
+  },
+  "VALUETOTEXT": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 8
+  },
+  "VAR": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VAR.P": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VAR.S": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VARA": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VARP": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VARPA": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VDB": {
+   "tested": 6,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VLOOKUP": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "VSTACK": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 0
+  },
+  "WEBSERVICE": {
+   "tested": 0,
+   "bug": 0,
+   "not supported": 1
+  },
+  "WEEKDAY": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "WEEKNUM": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "WEIBULL": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "WEIBULL.DIST": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "WORKDAY": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 1
+  },
+  "WORKDAY.INTL": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 1
+  },
+  "WRAPCOLS": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 0
+  },
+  "WRAPROWS": {
+   "tested": 0,
+   "bug": 3,
+   "not supported": 0
+  },
+  "XIRR": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "XLOOKUP": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "XMATCH": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "XNPV": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "XOR": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "YEAR": {
+   "tested": 2,
+   "bug": 0,
+   "not supported": 0
+  },
+  "YEARFRAC": {
+   "tested": 3,
+   "bug": 0,
+   "not supported": 0
+  },
+  "YIELD": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "YIELDDISC": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "YIELDMAT": {
+   "tested": 1,
+   "bug": 0,
+   "not supported": 0
+  },
+  "Z.TEST": {
+   "tested": 0,
+   "bug": 4,
+   "not supported": 0
+  },
+  "ZTEST": {
+   "tested": 4,
+   "bug": 0,
+   "not supported": 0
+  }
+ }
+}

@@ -1,0 +1,6883 @@
+[
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupClipboard",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "PasteMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "Paste",
+"type": "button",
+"parent": "PasteMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "PasteGallery",
+"type": "gallery",
+"parent": "PasteMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "PasteUsingTextImportWizard",
+"type": "button",
+"parent": "PasteMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "PasteRefreshableWebQuery",
+"type": "button",
+"parent": "PasteMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "PasteSpecialDialog",
+"type": "button",
+"parent": "PasteMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "Cut",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "CopySplitButton",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "Copy",
+"type": "button",
+"parent": "CopySplitButton"
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "CopyAsPicture",
+"type": "button",
+"parent": "CopySplitButton"
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "FormatPainter",
+"type": "control",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupClipboard",
+"name": "ShowClipboard",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupFont",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "Font",
+"type": "comboBox",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "FontSize",
+"type": "comboBox",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "FontSizeIncrease",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "FontSizeDecrease",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "Bold",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "Italic",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "UnderlineGallery",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "Underline",
+"type": "toggleButton",
+"parent": "UnderlineGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "UnderlineDouble",
+"type": "toggleButton",
+"parent": "UnderlineGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BordersGallery",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderBottomNoToggle",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderTopNoToggle",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderLeftNoToggle",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderRightNoToggle",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderNone",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BordersAll",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderOutside",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderThickOutside",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderDoubleBottom",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderThickBottom",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderTopAndBottom",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderTopAndThickBottom",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderTopAndDoubleBottom",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderDrawLine",
+"type": "toggleButton",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderDrawGrid",
+"type": "toggleButton",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderErase",
+"type": "toggleButton",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderColorPickerExcel",
+"type": "gallery",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderMoreColorsDialog",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BorderStyle",
+"type": "dropDown",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "BordersMoreDialog",
+"type": "button",
+"parent": "BordersGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "CellFillColorPicker",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "FontShadingColorMoreColorsDialog",
+"type": "button",
+"parent": "CellFillColorPicker"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "FontColorPicker",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "FontColorMoreColorsDialogExcel",
+"type": "button",
+"parent": "FontColorPicker"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "PhoneticGuideMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "PhoneticGuideFieldShow",
+"type": "toggleButton",
+"parent": "PhoneticGuideMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "PhoneticGuideEdit",
+"type": "button",
+"parent": "PhoneticGuideMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "PhoneticGuideSettings",
+"type": "button",
+"parent": "PhoneticGuideMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupFont",
+"name": "FormatCellsFontDialog",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupAlignmentExcel",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "AlignTopExcel",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "AlignMiddleExcel",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "AlignBottomExcel",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "OrientationMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextOrientationAngleCounterclockwise",
+"type": "toggleButton",
+"parent": "OrientationMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextOrientationAngleClockwise",
+"type": "toggleButton",
+"parent": "OrientationMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextOrientationVertical",
+"type": "toggleButton",
+"parent": "OrientationMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextOrientationRotateUp",
+"type": "toggleButton",
+"parent": "OrientationMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextOrientationRotateDown",
+"type": "toggleButton",
+"parent": "OrientationMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "CellAlignmentOptions",
+"type": "button",
+"parent": "OrientationMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "AlignLeftToRightMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextDirectionLeftToRight",
+"type": "toggleButton",
+"parent": "AlignLeftToRightMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextDirectionRightToLeft",
+"type": "toggleButton",
+"parent": "AlignLeftToRightMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "TextDirectionContext",
+"type": "toggleButton",
+"parent": "AlignLeftToRightMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "AlignLeft",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "AlignCenter",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "AlignRight",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "IndentDecreaseExcel",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "IndentIncreaseExcel",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "WrapText",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "MergeCenterMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "MergeCenter",
+"type": "toggleButton",
+"parent": "MergeCenterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "MergeCellsAcross",
+"type": "button",
+"parent": "MergeCenterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "MergeCells",
+"type": "button",
+"parent": "MergeCenterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "UnmergeCells",
+"type": "button",
+"parent": "MergeCenterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "CenterAcrossSelection",
+"type": "toggleButton",
+"parent": "MergeCenterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupAlignmentExcel",
+"name": "CellAlignmentOptions",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupNumber",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "NumberFormatGallery",
+"type": "comboBox",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "NumberFormatsDialog",
+"type": "button",
+"parent": "NumberFormatGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "AccountingFormatMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "AccountingFormat",
+"type": "button",
+"parent": "AccountingFormatMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "AccountingFormatExcel",
+"type": "button",
+"parent": "AccountingFormatMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "AccountingFormatMoreExcel",
+"type": "button",
+"parent": "AccountingFormatMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "PercentStyle",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "CommaStyle",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "DecimalsIncrease",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "DecimalsDecrease",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupNumber",
+"name": "FormatCellsNumberDialog",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupStyles",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightCellsMenu",
+"type": "menu",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightGreaterThan",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightLessThan",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightBetween",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightEqualTo",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightTextContaining",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightDateOccuring",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightDuplicateValues",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingHighlightRulesMore",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingTopBottomMenu",
+"type": "menu",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingTopNItems",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingTopNPercent",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingBottomNItems",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingBottomNPercent",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingAboveAverage",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingBelowAverage",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingTopBottomMore",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingDataBarsGallery",
+"type": "gallery",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingDataBarsMoreOptions",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingColorScalesGallery",
+"type": "gallery",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingColorScalesMore",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingIconSetsGallery",
+"type": "gallery",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingIconSetsMore",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingNewRule",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingClearMenu",
+"type": "menu",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingClearSelectedCells",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingClearSheet",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingClearTable",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingClearPivotTable",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "ConditionalFormattingsManage",
+"type": "button",
+"parent": "ConditionalFormattingMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "FormatAsTableGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "TableStyleNew",
+"type": "button",
+"parent": "FormatAsTableGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "PivotTableNewStyle",
+"type": "button",
+"parent": "FormatAsTableGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "CellStylesGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "CellStyleNew",
+"type": "button",
+"parent": "CellStylesGallery"
+},
+{
+"tab": "TabHome",
+"group": "GroupStyles",
+"name": "CellStylesMerge",
+"type": "button",
+"parent": "CellStylesGallery"
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupCells",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "InsertCellstMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "CellsInsertSmart",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "CellsInsertDialog",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetRowsInsert",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetColumnsInsert",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "TableRowsInsertAboveExcel",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "TableRowsInsertBelowExcel",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "TableColumnsInsertLeftExcel",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "TableColumnsInsertRightExcel",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetInsert",
+"type": "button",
+"parent": "InsertCellstMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "TableDeleteRowsAndColumnsMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "CellsDeleteSmart",
+"type": "button",
+"parent": "TableDeleteRowsAndColumnsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "CellsDelete",
+"type": "button",
+"parent": "TableDeleteRowsAndColumnsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetRowsDelete",
+"type": "button",
+"parent": "TableDeleteRowsAndColumnsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetColumnsDelete",
+"type": "button",
+"parent": "TableDeleteRowsAndColumnsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "TableRowsDeleteExcel",
+"type": "button",
+"parent": "TableDeleteRowsAndColumnsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "TableColumnsDeleteExcel",
+"type": "button",
+"parent": "TableDeleteRowsAndColumnsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetDelete",
+"type": "button",
+"parent": "TableDeleteRowsAndColumnsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "FormatCellsMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "RowHeight",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "RowHeightAutoFit",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "ColumnWidth",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "ColumnWidthAutoFit",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "ColumnWidthDefault",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "HideAndUnhideMenu",
+"type": "menu",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "RowsHide",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "ColumnsHide",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetHide",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "RowsUnhide",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "ColumnsUnhide",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetUnhide",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetRename",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetMoveOrCopy",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetTabColorGallery",
+"type": "gallery",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetTabColorMoreColorsDialog",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "CollapseArrays",
+"type": "toggleButton",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "SheetProtect",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "Lock",
+"type": "toggleButton",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupCells",
+"name": "FormatCellsDialog",
+"type": "button",
+"parent": "FormatCellsMenu"
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupEditingExcel",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "AutoSumMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "AutoSum",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "AutoSumAverage",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "AutoSumCount",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "AutoSumMax",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "AutoSumMin",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "AutoSumMoreFunctions",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillDown",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillRight",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillUp",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillLeft",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillAcrossWorksheets",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillSeries",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FillJustify",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "QuickCode",
+"type": "button",
+"parent": "FillMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ClearMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ClearAll",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ClearFormats",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ClearContents",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ClearComments",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ClearThreadedCommentsAndNotes",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "HyperlinksClear",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "HyperlinksRemove",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "CleanupWorkbook",
+"type": "button",
+"parent": "ClearMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "SortFilterMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "SortAscendingExcel",
+"type": "button",
+"parent": "SortFilterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "SortDescendingExcel",
+"type": "button",
+"parent": "SortFilterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "SortCustomExcel",
+"type": "button",
+"parent": "SortFilterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "Filter",
+"type": "toggleButton",
+"parent": "SortFilterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "SortClear",
+"type": "button",
+"parent": "SortFilterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FilterReapply",
+"type": "button",
+"parent": "SortFilterMenu"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "SelectMenuExcel",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "FindDialogExcel",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ReplaceDialog",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoTo",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoToSpecial",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoToFormulas",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoToComments",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoToCommentsLegacy",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoToConditionalFormatting",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoToConstants",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "GoToDataValidation",
+"type": "button",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "ObjectsSelect",
+"type": "toggleButton",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": "GroupEditingExcel",
+"name": "SelectionPane",
+"type": "toggleButton",
+"parent": "SelectMenuExcel"
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupActivation",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupActivation",
+"name": "ActivateOffice",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupIdeas",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupIdeas",
+"name": "DataCleansing",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupIdeas",
+"name": "AnalyzeData",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupClassifyLabelProtect",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupClassifyLabelProtect",
+"name": "ClassifyLabelProtect",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupClassifyLabelProtect",
+"name": null,
+"type": "gallery",
+"parent": "ClassifyLabelProtect"
+},
+{
+"tab": "TabHome",
+"group": "GroupClassifyLabelProtect",
+"name": null,
+"type": "toggleButton",
+"parent": "ClassifyLabelProtect"
+},
+{
+"tab": "TabHome",
+"group": "GroupClassifyLabelProtect",
+"name": null,
+"type": "gallery",
+"parent": "ClassifyLabelProtect"
+},
+{
+"tab": "TabHome",
+"group": "GroupClassifyLabelProtect",
+"name": null,
+"type": "gallery",
+"parent": "ClassifyLabelProtect"
+},
+{
+"tab": "TabHome",
+"group": "GroupClassifyLabelProtect",
+"name": null,
+"type": "button",
+"parent": "ClassifyLabelProtect"
+},
+{
+"tab": "TabHome",
+"group": "GroupClassifyLabelProtect",
+"name": null,
+"type": "button",
+"parent": "ClassifyLabelProtect"
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupOfficeExtensionsAddinFlyout",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupOfficeExtensionsAddinFlyout",
+"name": "OfficeExtensionsShowAddinFlyout",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupOfficeExtensionsAddinFlyout",
+"name": "OfficeExtensionsShowAddinFlyout",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupHomePowerOptions",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupHomePowerOptions",
+"name": "UXPPPowerOptions",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": null,
+"name": "GroupAIAssistance",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAIAssistance",
+"name": "DataCleansing",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAIAssistance",
+"name": "AnalyzeData",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabHome",
+"group": "GroupAIAssistance",
+"name": "Copilot",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupInsertTablesExcel",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "PivotTableInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "InsertPivotTableSplit",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "NewPivotTable",
+"type": "button",
+"parent": "InsertPivotTableSplit"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "PowerBIDataInsert",
+"type": "button",
+"parent": "InsertPivotTableSplit"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "InsertPivotTableDropdown",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "CreatePivotTableFromTableRange",
+"type": "button",
+"parent": "InsertPivotTableDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "CreatePivotTableFromExternalDataSource",
+"type": "button",
+"parent": "InsertPivotTableDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "CreatePivotTableFromDataModel",
+"type": "button",
+"parent": "InsertPivotTableDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "PowerBIDataInsert",
+"type": "button",
+"parent": "InsertPivotTableDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "PivotTableSuggestion",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "TableInsertExcel",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "SplitButtonMsForm",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "MsFormInsert",
+"type": "button",
+"parent": "SplitButtonMsForm"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "MsFormPreview",
+"type": "button",
+"parent": "SplitButtonMsForm"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "MsFormEdit",
+"type": "button",
+"parent": "SplitButtonMsForm"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "MsFormSend",
+"type": "button",
+"parent": "SplitButtonMsForm"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertTablesExcel",
+"name": "MsFormDelete",
+"type": "button",
+"parent": "SplitButtonMsForm"
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupInsertIllustrations",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "FlyoutAnchorInsertPictures",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "PictureInsertFromFile",
+"type": "button",
+"parent": "FlyoutAnchorInsertPictures"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertMobilePicture",
+"type": "button",
+"parent": "FlyoutAnchorInsertPictures"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertM365Picture",
+"type": "button",
+"parent": "FlyoutAnchorInsertPictures"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "ClipArtInsertDialog",
+"type": "button",
+"parent": "FlyoutAnchorInsertPictures"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "ShapesInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "IconInsertFromFile",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "Insert3DModelDropdown",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "Insert3DModelDefault",
+"type": "button",
+"parent": "Insert3DModelDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "Insert3DModelFromFile",
+"type": "button",
+"parent": "Insert3DModelDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "Insert3DModelFromFileConsumer",
+"type": "button",
+"parent": "Insert3DModelDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "Insert3DModelFromOnline",
+"type": "button",
+"parent": "Insert3DModelDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "Insert3DModelFromOnlineConsumer",
+"type": "button",
+"parent": "Insert3DModelDropdown"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "SmartArtInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "Insert3DModelFallback",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "ScreenshotInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "ScreenClipping",
+"type": "button",
+"parent": "ScreenshotInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertPicturesInCellOverCellsMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertPicturePlaceInCellsMenu",
+"type": "menu",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertCellPictureFromFile",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertCellMobilePicture",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertCellM365Picture",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertCellClipArtDialog",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertPicturePlaceOverCellsMenu",
+"type": "menu",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "PictureInsertFromFile",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertMobilePicture",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "InsertM365Picture",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertIllustrations",
+"name": "ClipArtInsertDialog",
+"type": "button",
+"parent": "InsertPicturesInCellOverCellsMenu"
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupOfficeExtension",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsAppStore",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsGallery2",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsDialog",
+"type": "button",
+"parent": "OfficeExtensionsGallery2"
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsManageOtherAddins",
+"type": "button",
+"parent": "OfficeExtensionsGallery2"
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "ExtensibilityExperimentation",
+"type": "button",
+"parent": "OfficeExtensionsGallery2"
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsFeaturedApp1",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsFeaturedApp2",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsFeaturedApp3",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsFeaturedApp4",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsFeaturedApp5",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupOfficeExtension",
+"name": "OfficeExtensionsFeaturedApp6",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupInsertChartsExcel",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartInsertGalleryNew",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeColumnInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeColumnInsertDialog",
+"type": "button",
+"parent": "ChartTypeColumnInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeLineInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeLineInsertDialog",
+"type": "button",
+"parent": "ChartTypeLineInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypePieInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypePieInsertDialog",
+"type": "button",
+"parent": "ChartTypePieInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeHierarchyInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeHierarchyInsertDialog",
+"type": "button",
+"parent": "ChartTypeHierarchyInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeStatisticalInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeStatisticalInsertDialog",
+"type": "button",
+"parent": "ChartTypeStatisticalInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeXYScatterInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeScatterInsertDialog",
+"type": "button",
+"parent": "ChartTypeXYScatterInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeWaterfallInsertChartGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeStockInsertDialog",
+"type": "button",
+"parent": "ChartTypeWaterfallInsertChartGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeComboInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeComboInsertDialog",
+"type": "button",
+"parent": "ChartTypeComboInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeCustomVisualInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeCustomVisualInsertDialog",
+"type": "button",
+"parent": "ChartTypeCustomVisualInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeMapsInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartTypeMapsInsertDialog",
+"type": "button",
+"parent": "ChartTypeMapsInsertGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "NewPivotChartSplitButton",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "PivotChartInsert",
+"type": "button",
+"parent": "NewPivotChartSplitButton"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "SxNewPivotChartAndTable",
+"type": "button",
+"parent": "NewPivotChartSplitButton"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertChartsExcel",
+"name": "ChartDialogLauncherAll",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupPowerMap",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupPowerMap",
+"name": "SplitButtonPowerMap",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupPowerMap",
+"name": "PowerMapLaunch",
+"type": "button",
+"parent": "SplitButtonPowerMap"
+},
+{
+"tab": "TabInsert",
+"group": "GroupPowerMap",
+"name": "PowerMapAddData",
+"type": "button",
+"parent": "SplitButtonPowerMap"
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupSparklinesInsert",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupSparklinesInsert",
+"name": "SparklineLineInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupSparklinesInsert",
+"name": "SparklineColumnInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupSparklinesInsert",
+"name": "SparklineWinLossInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupSlicerInsert",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupSlicerInsert",
+"name": "SlicerInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupSlicerInsert",
+"name": "InsertTimeline",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupInsertLinks",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertLinks",
+"name": "InsertLinkGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertLinks",
+"name": null,
+"type": "button",
+"parent": "InsertLinkGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertLinks",
+"name": "HyperlinkInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupInsertComments",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertComments",
+"name": "InsertNewComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupCellControls",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupCellControls",
+"name": "InsertInCellCheckbox",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupCellControls",
+"name": "InCellStarRating",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupCellControls",
+"name": "InCellPictureCellFormat",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupInsertText",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "TextBoxInsertExcel",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "TextBoxInsertMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "TextBoxInsertHorizontal",
+"type": "toggleButton",
+"parent": "TextBoxInsertMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "TextBoxInsertVertical",
+"type": "toggleButton",
+"parent": "TextBoxInsertMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "HeaderFooterInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "WordArtInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "SignatureLineInsertMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "SignatureLineInsert",
+"type": "button",
+"parent": "SignatureLineInsertMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "SignatureServicesAdd",
+"type": "button",
+"parent": "SignatureLineInsertMenu"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertText",
+"name": "OleObjectctInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": null,
+"name": "GroupInsertSymbols",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertSymbols",
+"name": "InsertBuildingBlocksEquationsGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertSymbols",
+"name": "EquationInsertNew",
+"type": "button",
+"parent": "InsertBuildingBlocksEquationsGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertSymbols",
+"name": "InkEquation",
+"type": "button",
+"parent": "InsertBuildingBlocksEquationsGallery"
+},
+{
+"tab": "TabInsert",
+"group": "GroupInsertSymbols",
+"name": "SymbolInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": null,
+"name": "GroupThemesExcel",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemesGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeSearchOfficeOnline",
+"type": "button",
+"parent": "ThemesGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeBrowseForThemes",
+"type": "button",
+"parent": "ThemesGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeSaveCurrent",
+"type": "button",
+"parent": "ThemesGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeColorsGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeColorsCreateNew",
+"type": "button",
+"parent": "ThemeColorsGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeFontsGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeFontsCreateNew",
+"type": "button",
+"parent": "ThemeFontsGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupThemesExcel",
+"name": "ThemeEffectsGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": null,
+"name": "GroupPageSetup",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageMarginsGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "MarginsCustomMargins",
+"type": "button",
+"parent": "PageMarginsGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageOrientationGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageSizeGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageSizeMorePaperSizesDialogExcel",
+"type": "button",
+"parent": "PageSizeGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PrintAreaMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PrintAreaSetPrintArea",
+"type": "button",
+"parent": "PrintAreaMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PrintAreaClearPrintArea",
+"type": "button",
+"parent": "PrintAreaMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PrintAreaAddToPrintArea",
+"type": "button",
+"parent": "PrintAreaMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageBreakMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageBreakInsertExcel",
+"type": "button",
+"parent": "PageBreakMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageBreakRemove",
+"type": "button",
+"parent": "PageBreakMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageBreaksResetAll",
+"type": "button",
+"parent": "PageBreakMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "SheetBackground",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PrintTitles",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageSetup",
+"name": "PageSetupPageDialog",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": null,
+"name": "GroupPageLayoutScaleToFit",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutScaleToFit",
+"name": "PageScaleToFitWidth",
+"type": "comboBox",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutScaleToFit",
+"name": "PageScaleToFitOptionsDialog",
+"type": "button",
+"parent": "PageScaleToFitWidth"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutScaleToFit",
+"name": "PageScaleToFitHeight",
+"type": "comboBox",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutScaleToFit",
+"name": "PageScaleToFitOptionsDialog",
+"type": "button",
+"parent": "PageScaleToFitHeight"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutScaleToFit",
+"name": "PageScaleToFitScale",
+"type": "control",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutScaleToFit",
+"name": "PageSetupPageDialog",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": null,
+"name": "GroupPageLayoutSheetOptions",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "RightToLeftDocument",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "GridlinesLabel",
+"type": "labelControl",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "ViewSheetGridlines",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "SheetPrintGridlines",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "HeadingsLabel",
+"type": "labelControl",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "ViewSheetHeadings",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "SheetPrintHeadings",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupPageLayoutSheetOptions",
+"name": "PageSetupSheetDialog",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": null,
+"name": "GroupArrange",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectBringForwardMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectBringForward",
+"type": "button",
+"parent": "ObjectBringForwardMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectBringToFront",
+"type": "button",
+"parent": "ObjectBringForwardMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectSendBackwardMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectSendBackward",
+"type": "button",
+"parent": "ObjectSendBackwardMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectSendToBack",
+"type": "button",
+"parent": "ObjectSendBackwardMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "SelectionPane",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectAlignMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignLeft",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignCenterHorizontal",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignRight",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignTop",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignMiddleVertical",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignBottom",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "AlignDistributeHorizontallyClassic",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "AlignDistributeVerticallyClassic",
+"type": "button",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "SnapToGrid",
+"type": "toggleButton",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "SnapToShapes",
+"type": "toggleButton",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ViewGridlinesToggleExcel",
+"type": "toggleButton",
+"parent": "ObjectAlignMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsGroupMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsGroup",
+"type": "button",
+"parent": "ObjectsGroupMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsRegroup",
+"type": "button",
+"parent": "ObjectsGroupMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsUngroup",
+"type": "button",
+"parent": "ObjectsGroupMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectRotateGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectRotationOptionsDialog",
+"type": "button",
+"parent": "ObjectRotateGallery"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsArrangeMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectBringToFront",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectBringForward",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectSendToBack",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectSendBackward",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsGroup",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsUngroup",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsRegroup",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectAlignMenu",
+"type": "menu",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignLeft",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignCenterHorizontal",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignRight",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignTop",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignMiddleVertical",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectsAlignBottom",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "AlignDistributeHorizontallyClassic",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "AlignDistributeVerticallyClassic",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "SnapToGrid",
+"type": "toggleButton",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "SnapToShapes",
+"type": "toggleButton",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ViewGridlinesToggleExcel",
+"type": "toggleButton",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectRotateGallery",
+"type": "gallery",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabPageLayoutExcel",
+"group": "GroupArrange",
+"name": "ObjectRotationOptionsDialog",
+"type": "button",
+"parent": "ObjectsArrangeMenu"
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupFunctionLibrary",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "AutoSumMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "AutoSum",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "AutoSumAverage",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "AutoSumCount",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "AutoSumMax",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "AutoSumMin",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "AutoSumMoreFunctions",
+"type": "button",
+"parent": "AutoSumMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsRecentlyUsedtInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FunctionsRecentlyUsedtInsertGallery"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsFinancialInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FunctionsFinancialInsertGallery"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsLogicalInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FunctionsLogicalInsertGallery"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsTextInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FunctionsTextInsertGallery"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsDateTimeInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FunctionsDateTimeInsertGallery"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsLookupReferenceInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FunctionsLookupReferenceInsertGallery"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsMathTrigInsertGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FunctionsMathTrigInsertGallery"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FormulaMoreFunctionsMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsStatisticalInsertGallery",
+"type": "gallery",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsEngineeringInsertGallery",
+"type": "gallery",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsCubeInsertGallery",
+"type": "gallery",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsInformationInsertGallery",
+"type": "gallery",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsCompatibility",
+"type": "gallery",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsWebInsertGallery",
+"type": "gallery",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionsAzureInsertGallery",
+"type": "gallery",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFunctionLibrary",
+"name": "FunctionWizard",
+"type": "button",
+"parent": "FormulaMoreFunctionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupPythonChunk",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "InsertPythonMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "InsertPython",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "PythonInExcelOption",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "TryPythonSamples",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "PythonResetMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "PythonClearGlobals",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "PythonResetRuntime",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "ShowExternalCodeDiagnostics",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunk",
+"name": "InitPyEditor",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupPythonChunkCommercialPreview",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "InsertPythonMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "InsertPython",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "PythonInExcelOption",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "TryPythonSamples",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "PythonResetMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "PythonClearGlobals",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "PythonResetRuntime",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "ShowExternalCodeDiagnostics",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkCommercialPreview",
+"name": "InitPyEditor",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupPythonChunkLFT",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "InsertPythonMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "InsertPython",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "PythonInExcelOption",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "TryPythonSamples",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "PythonResetMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "PythonClearGlobals",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "PythonResetRuntime",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "ShowExternalCodeDiagnostics",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkLFT",
+"name": "InitPyEditor",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupPythonChunkConsumerPreview",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "InsertPythonMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "InsertPython",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "PythonInExcelOption",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "TryPythonSamples",
+"type": "button",
+"parent": "InsertPythonMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "PythonResetMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "PythonClearGlobals",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "PythonResetRuntime",
+"type": "button",
+"parent": "PythonResetMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "ShowExternalCodeDiagnostics",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupPythonChunkConsumerPreview",
+"name": "InitPyEditor",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupNamedCells",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupNamedCells",
+"name": "NameManager",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupNamedCells",
+"name": "NameDefineMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupNamedCells",
+"name": "NameDefine",
+"type": "button",
+"parent": "NameDefineMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupNamedCells",
+"name": "NamesApply",
+"type": "button",
+"parent": "NameDefineMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupNamedCells",
+"name": "NameUseInFormula",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupNamedCells",
+"name": "NamePasteName",
+"type": "button",
+"parent": "NameUseInFormula"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupNamedCells",
+"name": "NameCreateFromSelection",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupFormulaAuditing",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "TracePrecedents",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "TraceDependents",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "TraceRemoveArrowsMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "TraceRemoveAllArrows",
+"type": "button",
+"parent": "TraceRemoveArrowsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "TracePrecedentsRemoveArrows",
+"type": "button",
+"parent": "TraceRemoveArrowsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "TraceDependentRemoveArrows",
+"type": "button",
+"parent": "TraceRemoveArrowsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "ShowFormulas",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "ErrorCheckingMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "ErrorChecking",
+"type": "button",
+"parent": "ErrorCheckingMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "TraceError",
+"type": "button",
+"parent": "ErrorCheckingMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "CircularReferences",
+"type": "gallery",
+"parent": "ErrorCheckingMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "FormulaEvaluate",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupFormulaAuditing",
+"name": "WatchWindow",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": null,
+"name": "GroupCalculation",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupCalculation",
+"name": "CalculationOptionsMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupCalculation",
+"name": "CalculationOptionsAutomatically",
+"type": "toggleButton",
+"parent": "CalculationOptionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupCalculation",
+"name": "CalculationOptionsAutomaticallyExceptDataTables",
+"type": "toggleButton",
+"parent": "CalculationOptionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupCalculation",
+"name": "CalculationOptionsManuallly",
+"type": "toggleButton",
+"parent": "CalculationOptionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupCalculation",
+"name": "StaleValueNotification",
+"type": "toggleButton",
+"parent": "CalculationOptionsMenu"
+},
+{
+"tab": "TabFormulas",
+"group": "GroupCalculation",
+"name": "CalculateNow",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabFormulas",
+"group": "GroupCalculation",
+"name": "CalculateSheet",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupGetExternalData",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupGetExternalData",
+"name": "GetExternalDataFromAccess",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupGetExternalData",
+"name": "GetExternalDataFromWeb",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupGetExternalData",
+"name": "GetExternalDataFromText",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupGetExternalData",
+"name": "GetExternalDataFromOtherSources",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupGetExternalData",
+"name": "GetExternalDataExistingConnections",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupPowerQueryGetTransformDataSubscription19",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataMenuSubscription19",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryModernGetData",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataFromFileSubscription19",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromExcel",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataFromText",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromXml",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromJson",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromPDFFile",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromFolder",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSharePointFolder",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataFromDatabaseSubscription19",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSqlServerDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromAccessDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataFromAnalysisServices",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataFromSqlServerASServices",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromOracleDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromIbmDb2Database",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromMySqlDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromPostgreSqlDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSybaseDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromTeradataDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSapHanaDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromSnowflake",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataFromAzureSubscription19",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromAzureSqlDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromAzureDataWarehouse",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromWindowsAzureHdInsight",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromWindowsAzureBlob",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromWindowsAzureTable",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromAzureDataLakeStore",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromAzureDataLakeStoreGen2",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromKusto",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromPowerPlatform",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerBIData",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromPowerBIDataFlows",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromPowerBIDataVerse",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataFromOnlineServicesSubscription19",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSharePointOnlineList",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromMicrosoftExchangeOnline",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromDynamicsCRM",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromMicrosoftDynamics365BusinessCentral",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSalesforceObjects",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSalesforceReports",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryDataFromAdobeAnalytics",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataFromOtherSourceSubscription19",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataFromTable",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromWeb",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataFromMicrosoftQuery",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromSharePointList",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromODataFeed",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromHdfsFile",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromActiveDirectory",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromMicrosoftExchange",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromODBC",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromOLEDB",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "DataFromPicture",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "DataFromScreenshot",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "DataFromClipboardImage",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromEmptyFormula",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataLegacyWizard",
+"type": "gallery",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataCombineSubscription19",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryMerge",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryAppend",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryGetTransformDataLaunchQueryEditor",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataSourceSettings",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryShowQuerySettings",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenuSubscription19"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataFromText",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryDataFromWeb",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetPowerQueryGetTransformDataFromTable",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "DataFromPicture",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "DataFromScreenshot",
+"type": "button",
+"parent": "DataFromPicture"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "DataFromClipboardImage",
+"type": "button",
+"parent": "DataFromPicture"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "PowerQueryRecentSources",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformDataSubscription19",
+"name": "GetTransformExistingConnections",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupPowerQueryGetTransformData",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryGetTransformDataMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromFile",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromExcel",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromText",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromXml",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromJson",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromFolder",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSharePointFolder",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromDatabaseSubscription",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSqlServerDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromAccessDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromAnalysisServices",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromSqlServerASServices",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromOracleDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromIbmDb2Database",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromMySqlDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromPostgreSqlDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSybaseDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromTeradataDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSapHanaDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryDataFromSnowflake",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryGetTransformDataFromAzure",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromAzureSqlDatabase",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromAzureDataWarehouse",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromWindowsAzureHdInsight",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromWindowsAzureBlob",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromWindowsAzureTable",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromAzureDataLakeStore",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryGetTransformDataFromOnlineServices",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSharePointOnlineList",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromMicrosoftExchangeOnline",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromDynamicsCRM",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryDataFromMicrosoftDynamics365BusinessCentral",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSalesforceObjects",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSalesforceReports",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryDataFromAdobeAnalytics",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromOtherSource",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromTable",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromWeb",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromMicrosoftQuery",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromSharePointList",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromODataFeed",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromHdfsFile",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromActiveDirectory",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromMicrosoftExchange",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromODBC",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromOLEDB",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromEmptyFormula",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataLegacyWizard",
+"type": "gallery",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryGetTransformDataCombine",
+"type": "menu",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryMerge",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryAppend",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryGetTransformDataLaunchQueryEditor",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataSourceSettings",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryShowQuerySettings",
+"type": "button",
+"parent": "PowerQueryGetTransformDataMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromText",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryDataFromWeb",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetPowerQueryGetTransformDataFromTable",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "PowerQueryRecentSources",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryGetTransformData",
+"name": "GetTransformExistingConnections",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupPowerQueryDataSubscription",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "FlyoutAnchorPowerQueryNewQuerySubscription",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromFileSubscription",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromExcel",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromCsv",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromXml",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromText",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromJson",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromFolder",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSharePointFolder",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromDatabaseSubscription",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSqlServerDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromAccessDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSqlServerASServices",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromOracleDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromIbmDb2Database",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromMySqlDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromPostgreSqlDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSybaseDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromTeradataDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSapHanaDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromAzureSubscription",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromAzureSqlDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromAzureDataWarehouse",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromWindowsAzureHdInsight",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromWindowsAzureBlob",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromWindowsAzureTable",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromAzureDataLakeStore",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromOnlineServicesSubscription",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSharePointOnlineList",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromMicrosoftExchangeOnline",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromDynamicsCRM",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "PowerQueryDataFromMicrosoftDynamics365BusinessCentral",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSalesforceObjects",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSalesforceReports",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromOtherSourceSubscription",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromWeb",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromSharePointList",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromODataFeed",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromHdfsFile",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromActiveDirectory",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromMicrosoftExchange",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromODBC",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromOLEDB",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataFromEmptyFormula",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "FlyoutAnchorPowerQueryCombineSubscription",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryMerge",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryAppend",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "PowerQueryLaunchQueryEditor",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryDataSourceSettings",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "PowerQueryShowQuerySettings",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuerySubscription"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "PowerQueryManageWorkbookQueries",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "GetPowerQueryExcelDataFromTable",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryDataSubscription",
+"name": "PowerQueryRecentSources",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupPowerQueryData",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "FlyoutAnchorPowerQueryNewQuery",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromFile",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromExcel",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromCsv",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromXml",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromText",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromFolder",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromDatabase",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromSqlServerDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromAccessDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromSqlServerASServices",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromOracleDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromIbmDb2Database",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromMySqlDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromPostgreSqlDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromSybaseDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromTeradataDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromAzure",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromAzureSqlDatabase",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromWindowsAzureHdInsight",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromWindowsAzureBlob",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromWindowsAzureTable",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromOnlineServices",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromSharePointOnlineList",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromMicrosoftExchangeOnline",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromDynamicsCRM",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromSalesforceObjects",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromSalesforceReports",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromOtherSource",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromWeb",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromSharePointList",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromODataFeed",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromHdfsFile",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromActiveDirectory",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromMicrosoftExchange",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromODBC",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataFromEmptyFormula",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "FlyoutAnchorPowerQueryCombine",
+"type": "menu",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryMerge",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryAppend",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "PowerQueryLaunchQueryEditor",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryDataSourceSettings",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "PowerQueryShowQuerySettings",
+"type": "button",
+"parent": "FlyoutAnchorPowerQueryNewQuery"
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "PowerQueryManageWorkbookQueries",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "GetPowerQueryExcelDataFromTable",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupPowerQueryData",
+"name": "PowerQueryRecentSources",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupConnections",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "RefreshAllMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "RefreshAll",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "Refresh",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "RefreshStatus",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "RefreshCancel",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "ConnectionProperties",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "Connections",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "DataRangeProperties",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupConnections",
+"name": "EditLinks",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupDataQueriesAndConnections",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "RefreshAllMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "RefreshAll",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "Refresh",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "RefreshStatus",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "RefreshCancel",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "ConnectionProperties",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "ShowQueriesAndConnections",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "DataRangeProperties",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnections",
+"name": "EditLinks",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "RefreshAllMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "RefreshAll",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "Refresh",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "RefreshStatus",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "RefreshCancel",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "ConnectionProperties",
+"type": "button",
+"parent": "RefreshAllMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "ShowQueriesAndConnections",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "DataRangeProperties",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataQueriesAndConnectionsWorkbookLinks",
+"name": "WorkbookLinks",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupLinkedEntityConvert",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupLinkedEntityConvert",
+"name": "ConvertToLinkedEntity",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupLinkedEntityConvert",
+"name": "LinkedEntityMoreDataBtn",
+"type": "button",
+"parent": "ConvertToLinkedEntity"
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupSortFilter",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupSortFilter",
+"name": "SortAscendingExcel",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupSortFilter",
+"name": "SortDescendingExcel",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupSortFilter",
+"name": "SortDialog",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupSortFilter",
+"name": "Filter",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupSortFilter",
+"name": "SortClear",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupSortFilter",
+"name": "FilterReapply",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupSortFilter",
+"name": "AdvancedFilterDialog",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupDataTools",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "ConvertTextToTable",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "QuickCode",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "RemoveDuplicates",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "DataValidationMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "DataValidation",
+"type": "button",
+"parent": "DataValidationMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "DataValidationCircleInvalid",
+"type": "button",
+"parent": "DataValidationMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "DataValidationClearValidationCircles",
+"type": "button",
+"parent": "DataValidationMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "Consolidate",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "AsppRelationships",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupDataTools",
+"name": "DataModelManage",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupForecast",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupForecast",
+"name": "WhatIfAnalysisMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupForecast",
+"name": "ScenarioManager",
+"type": "button",
+"parent": "WhatIfAnalysisMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupForecast",
+"name": "GoalSeek",
+"type": "button",
+"parent": "WhatIfAnalysisMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupForecast",
+"name": "DataTable",
+"type": "button",
+"parent": "WhatIfAnalysisMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupForecast",
+"name": "ForecastInsert",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": null,
+"name": "GroupOutline",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineGroupMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineGroup",
+"type": "button",
+"parent": "OutlineGroupMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineAuto",
+"type": "button",
+"parent": "OutlineGroupMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineUngroupMenu",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineUngroup",
+"type": "button",
+"parent": "OutlineUngroupMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineClear",
+"type": "button",
+"parent": "OutlineUngroupMenu"
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineSubtotals",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineShowDetail",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineHideDetail",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabData",
+"group": "GroupOutline",
+"name": "OutlineSettings",
+"type": "button (dialogBoxLauncher)",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupProofing",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupProofing",
+"name": "Spelling",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupProofing",
+"name": "Thesaurus",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupProofing",
+"name": "StatusWorkbookStatistics",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupPerformance",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupPerformance",
+"name": "CheckPerformance",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupAccessibility",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "MenuAccessibility",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "AccessibilityChecker",
+"type": "button",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "AltTextPaneRibbon",
+"type": "toggleButton",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "FormatAsTableGallery",
+"type": "gallery",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "TableStyleNew",
+"type": "button",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "PivotTableNewStyle",
+"type": "button",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "UnmergeCells",
+"type": "button",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "OpenOptionsEaseOfAcess",
+"type": "button",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": "GroupAccessibility",
+"name": "AccessibilityHelp",
+"type": "button",
+"parent": "MenuAccessibility"
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupInsights",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupInsights",
+"name": "Insights",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupLanguage",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupLanguage",
+"name": "Translate",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupLanguage",
+"name": "Translator",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupLanguage",
+"name": "HangulHanjaConversion",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupLineage",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupLineage",
+"name": "LineageShowChanges",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupComments",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupComments",
+"name": "ReviewNewComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupComments",
+"name": "ReviewDeleteComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupComments",
+"name": "ReviewPreviousComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupComments",
+"name": "ReviewNextComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupComments",
+"name": "ReviewShowOrHideComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupComments",
+"name": "ReviewShowAllComments",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupThreadedComments",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupThreadedComments",
+"name": "NewThreadedComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupThreadedComments",
+"name": "ReviewDeleteComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupThreadedComments",
+"name": "PreviousThreadedComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupThreadedComments",
+"name": "NextThreadedComment",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupThreadedComments",
+"name": "ShowThreadedComments",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupCommentsLegacy",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupCommentsLegacy",
+"name": "ReviewNoteSplit",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupCommentsLegacy",
+"name": "NewCommentLegacy",
+"type": "button",
+"parent": "ReviewNoteSplit"
+},
+{
+"tab": "TabReview",
+"group": "GroupCommentsLegacy",
+"name": "PreviousCommentLegacy",
+"type": "button",
+"parent": "ReviewNoteSplit"
+},
+{
+"tab": "TabReview",
+"group": "GroupCommentsLegacy",
+"name": "NextCommentLegacy",
+"type": "button",
+"parent": "ReviewNoteSplit"
+},
+{
+"tab": "TabReview",
+"group": "GroupCommentsLegacy",
+"name": "ShowCommentLegacy",
+"type": "button",
+"parent": "ReviewNoteSplit"
+},
+{
+"tab": "TabReview",
+"group": "GroupCommentsLegacy",
+"name": "ShowAllCommentsLegacy",
+"type": "toggleButton",
+"parent": "ReviewNoteSplit"
+},
+{
+"tab": "TabReview",
+"group": "GroupCommentsLegacy",
+"name": "ConvertComments",
+"type": "button",
+"parent": "ReviewNoteSplit"
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupChangesExcel",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "SheetProtect",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "ReviewRestrictEditing",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "ReviewShareWorkbook",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "ReviewProtectAndShareWorkbook",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "ReviewAllowUsersToEditRanges",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "ReviewTrackChangesMenu",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "ReviewHighlightChanges",
+"type": "button",
+"parent": "ReviewTrackChangesMenu"
+},
+{
+"tab": "TabReview",
+"group": "GroupChangesExcel",
+"name": "ReviewAcceptOrRejectChangeDialog",
+"type": "button",
+"parent": "ReviewTrackChangesMenu"
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupProtectExcel",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupProtectExcel",
+"name": "SheetProtect",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupProtectExcel",
+"name": "ReviewRestrictEditing",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupProtectExcel",
+"name": "ReviewAllowUsersToEditRangesCoauth",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupProtectExcel",
+"name": "SameAsName",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupInk",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupInk",
+"name": "InkingStart",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupInk",
+"name": "HideInkSplitButton",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupInk",
+"name": "HideInk",
+"type": "toggleButton",
+"parent": "HideInkSplitButton"
+},
+{
+"tab": "TabReview",
+"group": "GroupInk",
+"name": "InkDeleteAllOnSheet",
+"type": "button",
+"parent": "HideInkSplitButton"
+},
+{
+"tab": "TabReview",
+"group": "GroupInk",
+"name": "InkDeleteAll",
+"type": "button",
+"parent": "HideInkSplitButton"
+},
+{
+"tab": "TabReview",
+"group": null,
+"name": "GroupDebug",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabReview",
+"group": "GroupDebug",
+"name": "CollaborateChanges",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupNamedSheetView",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupNamedSheetView",
+"name": "SheetViewComboBox",
+"type": "comboBox",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupNamedSheetView",
+"name": "KeepTemporarySheetView",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupNamedSheetView",
+"name": "ExitSheetView",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupNamedSheetView",
+"name": "NewSheetView",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupNamedSheetView",
+"name": "SheetViewOptions",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupWorkbookViews",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWorkbookViews",
+"name": "ViewNormalViewExcel",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWorkbookViews",
+"name": "ViewPageBreakPreviewView",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWorkbookViews",
+"name": "ViewPageLayoutView",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWorkbookViews",
+"name": "ViewCustomViews",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupNightMode",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupNightMode",
+"name": "DarkModeOn",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupViewShowHide",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "ViewDocumentActionsPane",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "NavigationPaneExcelFeature",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "FocusActiveCell",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "ViewRulerExcel",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "GridlinesExcel",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "ViewFormulaBar",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "ViewHeadings",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewShowHide",
+"name": "DataTypeIcons",
+"type": "checkBox",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupZoom",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupZoom",
+"name": "ZoomDialog",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupZoom",
+"name": "ZoomCurrent100",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupZoom",
+"name": "ZoomToSelection",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupWindow",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowNew",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowsArrangeAll",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "ViewFreezePanesGallery",
+"type": "gallery",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowSplitToggle",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowHide",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowUnhide",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "ViewSideBySide",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowSideBySideSynchronousScrolling",
+"type": "toggleButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowResetPosition",
+"type": "button",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupWindow",
+"name": "WindowSwitchWindowsMenuExcel",
+"type": "menu",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupMacros",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupMacros",
+"name": "MenuMacros",
+"type": "splitButton",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupMacros",
+"name": "PlayMacro",
+"type": "button",
+"parent": "MenuMacros"
+},
+{
+"tab": "TabView",
+"group": "GroupMacros",
+"name": "MacroRecord",
+"type": "button",
+"parent": "MenuMacros"
+},
+{
+"tab": "TabView",
+"group": "GroupMacros",
+"name": "MacroRelativeReferences",
+"type": "toggleButton",
+"parent": "MenuMacros"
+},
+{
+"tab": "TabView",
+"group": null,
+"name": "GroupViewDebug",
+"type": "group",
+"parent": null
+},
+{
+"tab": "TabView",
+"group": "GroupViewDebug",
+"name": "DisableGdiHWAcceleration",
+"type": "toggleButton",
+"parent": null
+}
+]

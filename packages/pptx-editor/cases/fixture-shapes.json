@@ -1,0 +1,80 @@
+[
+ {
+  "name": "f003-s1-2",
+  "file": "pptx-003-table-units.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "2"
+ },
+ {
+  "name": "f003-s1-4",
+  "file": "pptx-003-table-units.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "4"
+ },
+ {
+  "name": "f005-s1-2",
+  "file": "pptx-005-japanese-text.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "2"
+ },
+ {
+  "name": "f005-s1-3",
+  "file": "pptx-005-japanese-text.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "3"
+ },
+ {
+  "name": "f005-s1-4",
+  "file": "pptx-005-japanese-text.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "4"
+ },
+ {
+  "name": "f007-s1-2",
+  "file": "pptx-007-group-connectors.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "2"
+ },
+ {
+  "name": "f007-s1-10",
+  "file": "pptx-007-group-connectors.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "10"
+ },
+ {
+  "name": "f008-s1-2",
+  "file": "pptx-008-placeholders.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "2"
+ },
+ {
+  "name": "f008-s1-3",
+  "file": "pptx-008-placeholders.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "3"
+ },
+ {
+  "name": "f008-s1-4",
+  "file": "pptx-008-placeholders.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "4"
+ },
+ {
+  "name": "f008-s1-5",
+  "file": "pptx-008-placeholders.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "5"
+ },
+ {
+  "name": "f020-s1-2",
+  "file": "pptx-020-table-row-growth.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "2"
+ },
+ {
+  "name": "f020-s1-4",
+  "file": "pptx-020-table-row-growth.pptx",
+  "part": "ppt/slides/slide1.xml",
+  "id": "4"
+ }
+]

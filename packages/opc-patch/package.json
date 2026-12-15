@@ -1,0 +1,13 @@
+{
+  "name": "@ooxml-editor/opc-patch",
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": { ".": { "types": "./dist/src/index.d.ts", "default": "./dist/src/index.js" } },
+  "dependencies": {
+    "@zip.js/zip.js": "2.25.1",
+    "saxes": "6.0.0"
+  }
+}

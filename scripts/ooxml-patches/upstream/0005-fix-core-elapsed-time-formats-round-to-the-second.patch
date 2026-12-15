@@ -1,0 +1,46 @@
+From b5d645be6cd595016645ceca749bbddace901e1b Mon Sep 17 00:00:00 2001
+From: CrysisDeu <1420973012@qq.com>
+Date: Mon, 14 Dec 2026 22:35:09 +0000
+Subject: [PATCH 5/6] fix(core): elapsed time formats round to the second
+
+---
+ packages/core/src/excel-number-format.ts | 6 ++++--
+ packages/xlsx/src/number-format.test.ts  | 5 +++++
+ 2 files changed, 9 insertions(+), 2 deletions(-)
+
+diff --git a/packages/core/src/excel-number-format.ts b/packages/core/src/excel-number-format.ts
+index 6909d1ecc..bbca3ff6f 100644
+--- a/packages/core/src/excel-number-format.ts
++++ b/packages/core/src/excel-number-format.ts
+@@ -452,8 +452,10 @@ export function formatExcelDateTime(serial: number, section: string, date1904 =
+   // MS-OE376 §2.1.739(b), NFPartSubSecond: one to three zero placeholders
+   // after a decimal separator display tenths/hundredths/milliseconds. Round
+   // the entire clock once, so a fraction carry also updates seconds/minutes.
+-  // Formats without subsecond tokens retain the existing millisecond clock.
+-  const quantumMs = 10 ** (3 - (subSecondDigits || 3));
++  // Formats without subsecond tokens retain the existing millisecond clock,
++  // except an elapsed section (`[h]:mm:ss`), which Excel rounds to the second
++  // it shows (45291.5678 as [h]:mm:ss is 1086997:37:38, not :37).
++  const quantumMs = 10 ** (3 - (subSecondDigits || (elapsedSection ? 0 : 3)));
+   const absMs = Math.round(Math.abs(serial) * 86_400_000 / quantumMs) * quantumMs;
+   const roundedSerial = (serial < 0 ? -absMs : absMs) / 86_400_000;
+   // Preserve the final-day saturation provided by excelSerialToUtcDate: a
+diff --git a/packages/xlsx/src/number-format.test.ts b/packages/xlsx/src/number-format.test.ts
+index daf49841a..4e868dbe3 100644
+--- a/packages/xlsx/src/number-format.test.ts
++++ b/packages/xlsx/src/number-format.test.ts
+@@ -551,6 +551,11 @@ describe('time-only formats (§18.8.30 h / s / AM/PM without a date part)', () =
+     expect(fmt(45292.33333333333, '[h]:mm')).toBe('1087016:00');
+     expect(fmt(45292.33333333333, '[m]:ss')).toBe('65220960:00');
+   });
++
++  it('rounds an elapsed-time section with no fraction of a second to the second, as Excel does', () => {
++    expect(fmt(45291.5678, '[h]:mm:ss')).toBe('1086997:37:38');
++    expect(fmt(1.5 / 86400, '[ss]')).toBe('02');
++  });
+ });
+ 
+ describe('date formats — 1900 Lotus leap-year-bug compat (§18.17.4.1)', () => {
+-- 
+2.50.1
+

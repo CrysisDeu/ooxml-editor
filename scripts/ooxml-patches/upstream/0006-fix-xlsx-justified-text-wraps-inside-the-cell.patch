@@ -1,0 +1,32 @@
+From 6b16d2829d49e99cf82468821d0d9fae08b96dd7 Mon Sep 17 00:00:00 2001
+From: CrysisDeu <1420973012@qq.com>
+Date: Mon, 14 Dec 2026 22:41:48 +0000
+Subject: [PATCH 6/6] fix(xlsx): justified text wraps inside the cell
+
+---
+ packages/xlsx/src/renderer.ts | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+
+diff --git a/packages/xlsx/src/renderer.ts b/packages/xlsx/src/renderer.ts
+index 3b3f17308..d7c1f62c0 100644
+--- a/packages/xlsx/src/renderer.ts
++++ b/packages/xlsx/src/renderer.ts
+@@ -1561,9 +1561,14 @@ function authoredRunFont(base: CellFont, run: Run): CellFont {
+ }
+ 
+ function resolveXf(styles: Styles, styleIndex: number): { font: CellFont; fill: CellFill; border: Border; xf: CellXf } {
+-  const xf: CellXf = cellXfAt(styles, styleIndex) ?? {
++  let xf: CellXf = cellXfAt(styles, styleIndex) ?? {
+     fontId: 0, fillId: 0, borderId: 0, numFmtId: 0, alignH: null, alignV: null, wrapText: false,
+   };
++  // Excel wraps justified text inside the cell whether or not wrapText is set
++  // (ECMA-376 §18.18.40 `justify` speaks of "the wrapped text in a cell";
++  // LibreOffice does the same). The wrapped lines are left-aligned; inner
++  // lines are not yet stretched.
++  if (xf.alignH === 'justify' && !xf.wrapText) xf = { ...xf, wrapText: true };
+   const font: CellFont = styles.fonts[xf.fontId] ?? { bold: false, italic: false, underline: false, strike: false, size: DEFAULT_FONT_SIZE, color: null, name: null };
+   const fill: CellFill = styles.fills[xf.fillId] ?? { patternType: 'none', fgColor: null, bgColor: null };
+   const border: Border = styles.borders[xf.borderId] ?? { left: null, right: null, top: null, bottom: null };
+-- 
+2.50.1
+

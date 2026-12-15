@@ -1,0 +1,186 @@
+[
+ {
+  "original": "docx-013-run-properties.docx",
+  "save": "43-docx-013-run-properties.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:14,p:15}"
+  ]
+ },
+ {
+  "original": "docx-013-run-properties.docx",
+  "save": "44-docx-013-run-properties.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:14,p:15}"
+  ]
+ },
+ {
+  "original": "docx-053-vertical-sections.docx",
+  "save": "240-docx-053-vertical-sections.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:15,p:16}"
+  ]
+ },
+ {
+  "original": "docx-053-vertical-sections.docx",
+  "save": "241-docx-053-vertical-sections.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:15,p:16}"
+  ]
+ },
+ {
+  "original": "docx-062-anchor-line-cycle.docx",
+  "save": "284-docx-062-anchor-line-cycle.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:40,p:41}"
+  ]
+ },
+ {
+  "original": "docx-062-anchor-line-cycle.docx",
+  "save": "285-docx-062-anchor-line-cycle.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:40,p:41}"
+  ]
+ },
+ {
+  "original": "docx-088-anchors-in-stories.docx",
+  "save": "408-docx-088-anchors-in-stories.docx",
+  "action": "delete-at-end-join",
+  "declared": [
+   "word/document.xml#w:body{host:2,p:12}"
+  ]
+ },
+ {
+  "original": "docx-088-anchors-in-stories.docx",
+  "save": "409-docx-088-anchors-in-stories.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{host:2,p:12}"
+  ]
+ },
+ {
+  "original": "docx-088-anchors-in-stories.docx",
+  "save": "410-docx-088-anchors-in-stories.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{host:2,p:12}"
+  ]
+ },
+ {
+  "original": "docx-011-notes-links.docx",
+  "save": "29-docx-011-notes-links.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:4,p:5}"
+  ]
+ },
+ {
+  "original": "docx-026-floating-pictures.docx",
+  "save": "109-docx-026-floating-pictures.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:13,p:14}"
+  ]
+ },
+ {
+  "original": "docx-026-floating-pictures.docx",
+  "save": "110-docx-026-floating-pictures.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:13,p:14}"
+  ]
+ },
+ {
+  "original": "docx-076-note-numbering.docx",
+  "save": "376-docx-076-note-numbering.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:7,p:8}"
+  ]
+ },
+ {
+  "original": "docx-076-note-numbering.docx",
+  "save": "377-docx-076-note-numbering.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:7,p:8}"
+  ]
+ },
+ {
+  "original": "docx-076-note-numbering.docx",
+  "save": "385-docx-076-note-numbering.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:26,p:27}"
+  ]
+ },
+ {
+  "original": "docx-076-note-numbering.docx",
+  "save": "386-docx-076-note-numbering.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:26,p:27}"
+  ]
+ },
+ {
+  "original": "docx-030-cover-page.docx",
+  "save": "117-docx-030-cover-page.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:0,p:1}"
+  ]
+ },
+ {
+  "original": "docx-043-floating-placement.docx",
+  "save": "177-docx-043-floating-placement.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:7,p:8}"
+  ]
+ },
+ {
+  "original": "docx-043-floating-placement.docx",
+  "save": "178-docx-043-floating-placement.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:7,p:8}"
+  ]
+ },
+ {
+  "original": "docx-046-lists-contents-dropcap.docx",
+  "save": "205-docx-046-lists-contents-dropcap.docx",
+  "action": "cross-para-delete",
+  "declared": [
+   "word/document.xml#w:body{p:20,p:21}"
+  ]
+ },
+ {
+  "original": "docx-046-lists-contents-dropcap.docx",
+  "save": "206-docx-046-lists-contents-dropcap.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:20,p:21}"
+  ]
+ },
+ {
+  "original": "docx-055-anchor-alignment-effects.docx",
+  "save": "254-docx-055-anchor-alignment-effects.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:25,p:26}"
+  ]
+ },
+ {
+  "original": "docx-077-long-notes.docx",
+  "save": "358-docx-077-long-notes.docx",
+  "action": "cross-para-retype",
+  "declared": [
+   "word/document.xml#w:body{p:33,p:34}"
+  ]
+ }
+]

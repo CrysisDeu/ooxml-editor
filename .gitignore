@@ -1,0 +1,26 @@
+node_modules/
+dist/
+*.tsbuildinfo
+out/
+tmp/
+
+# Private samples must never enter this repository. They live OUTSIDE it
+# (see docs/handover/a1.md). scripts/check-no-private.mjs catches `git add -f`.
+# Office files are refused everywhere except the vetted public fixture folder.
+*.pptx
+*.docx
+*.xlsx
+*.pptm
+*.docm
+*.xlsm
+*.ppt
+*.doc
+*.xls
+*.pdf
+private/
+private-corpus/
+ooxml-private-corpus/
+!packages/opc-patch/test/fixtures/*.pptx
+!packages/opc-patch/test/fixtures/*.docx
+!packages/opc-patch/test/fixtures/*.xlsx
+!packages/opc-patch/test/fixtures/unreadable/*.pptx

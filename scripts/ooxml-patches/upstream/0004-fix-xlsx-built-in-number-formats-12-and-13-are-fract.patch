@@ -1,0 +1,43 @@
+From df8b50872c1ddb80f03f02d317ab550adfb40cf4 Mon Sep 17 00:00:00 2001
+From: CrysisDeu <1420973012@qq.com>
+Date: Mon, 14 Dec 2026 22:35:09 +0000
+Subject: [PATCH 4/6] fix(xlsx): built-in number formats 12 and 13 are
+ fractions
+
+---
+ packages/xlsx/src/number-format.test.ts | 5 +++++
+ packages/xlsx/src/number-format.ts      | 2 ++
+ 2 files changed, 7 insertions(+)
+
+diff --git a/packages/xlsx/src/number-format.test.ts b/packages/xlsx/src/number-format.test.ts
+index 9173ee3ef..daf49841a 100644
+--- a/packages/xlsx/src/number-format.test.ts
++++ b/packages/xlsx/src/number-format.test.ts
+@@ -646,6 +646,11 @@ describe('date serial range (#1710)', () => {
+     expect(formatCellValue(numCell(12345678901), builtinStyles(0), { numFmtId: 14, formatCode: null })).toBe('#');
+   });
+ 
++  it('formats the built-in fractions 12 and 13 (ECMA-376 Part 1, 18.8.30)', () => {
++    expect(formatCellValue(numCell(0.123456), builtinStyles(12), { numFmtId: 12, formatCode: null })).toBe(' 1/8');
++    expect(formatCellValue(numCell(0.123456), builtinStyles(13), { numFmtId: 13, formatCode: null })).toBe(' 10/81');
++  });
++
+   it('keeps time fractions, zero, the final day and the selected negative section', () => {
+     expect(fmt(2958465.75, 'yyyy-mm-dd h:mm:ss')).toBe('9999-12-31 18:00:00');
+     expect(fmt(0, 'h:mm:ss')).toBe('0:00:00');
+diff --git a/packages/xlsx/src/number-format.ts b/packages/xlsx/src/number-format.ts
+index 73ae5877b..a5b9c13ff 100644
+--- a/packages/xlsx/src/number-format.ts
++++ b/packages/xlsx/src/number-format.ts
+@@ -269,6 +269,8 @@ const BUILTIN_NUMERIC_FMT: Record<number, string> = {
+   9: '0%',
+   10: '0.00%',
+   11: '0.00E+00',
++  12: '# ?/?',
++  13: '# ??/??',
+   37: '#,##0 ;(#,##0)',
+   38: '#,##0 ;[Red](#,##0)',
+   39: '#,##0.00;(#,##0.00)',
+-- 
+2.50.1
+

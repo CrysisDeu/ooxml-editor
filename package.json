@@ -1,0 +1,33 @@
+{
+  "name": "ooxml-editor",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/opc-patch",
+    "packages/input-recorder",
+    "packages/ooxml-keys",
+    "packages/pptx-editor",
+    "packages/docx-editor",
+    "packages/roundtrip-harness",
+    "packages/xlsx-editor",
+    "apps/demo"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/patch-ooxml.mjs",
+    "build": "tsc -b packages/opc-patch packages/input-recorder packages/ooxml-keys packages/pptx-editor packages/docx-editor packages/roundtrip-harness packages/xlsx-editor && tsc -p apps/demo && npm run build -w apps/demo",
+    "e2e": "npm run e2e -w apps/demo",
+    "demo": "npm start -w apps/demo",
+    "check-private": "node scripts/check-no-private.mjs",
+    "check-stories": "node scripts/check-stories.mjs",
+    "test": "node scripts/check-no-private.mjs && node scripts/check-stories.mjs && node scripts/clean.mjs && npm run build && node --test 'packages/*/dist/test/*.test.js' 'packages/*/cases/*.test.mjs'",
+    "e2e:docx": "npm run e2e:docx -w apps/demo",
+    "e2e:stories": "npm run e2e:stories -w apps/demo",
+    "clean": "node scripts/clean.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "fast-check": "4.11.0",
+    "typescript": "5.9.3"
+  }
+}

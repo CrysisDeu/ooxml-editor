@@ -1,0 +1,58 @@
+[
+ {
+  "n": 1,
+  "f": "01.png",
+  "what": "PPTX: deck open",
+  "log": 0,
+  "errors": 0
+ },
+ {
+  "n": 2,
+  "f": "02.png",
+  "what": "PPTX: editing the title, ' r17' typed and made bold (keys recorded by the shell)",
+  "log": 20,
+  "errors": 0
+ },
+ {
+  "n": 3,
+  "f": "03.png",
+  "what": "PPTX: edit finished, the slide redrawn",
+  "log": 21,
+  "errors": 0
+ },
+ {
+  "n": 4,
+  "f": "04.png",
+  "what": "Word: document open",
+  "log": 0,
+  "errors": 0
+ },
+ {
+  "n": 5,
+  "f": "05.png",
+  "what": "Word: 'r17: ' typed at a paragraph start, part of it bold",
+  "log": 19,
+  "errors": 0
+ },
+ {
+  "n": 6,
+  "f": "06.png",
+  "what": "Word: the bold undone",
+  "log": 21,
+  "errors": 0
+ },
+ {
+  "n": 7,
+  "f": "07.png",
+  "what": "Excel: workbook open",
+  "log": 0,
+  "errors": 0
+ },
+ {
+  "n": 8,
+  "f": "08.png",
+  "what": "Excel: editing",
+  "log": 0,
+  "errors": 0
+ }
+]

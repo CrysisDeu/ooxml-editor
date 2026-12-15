@@ -1,0 +1,101 @@
+From 22c07302fcf1e830fe4c02e051980414e904f690 Mon Sep 17 00:00:00 2001
+From: CrysisDeu <1420973012@qq.com>
+Date: Mon, 14 Dec 2026 22:34:23 +0000
+Subject: [PATCH 1/6] fix(xlsx): underline and strike: 1 px, Excel's position
+
+---
+ packages/xlsx/src/renderer.ts | 38 +++++++++++++++++++----------------
+ 1 file changed, 21 insertions(+), 17 deletions(-)
+
+diff --git a/packages/xlsx/src/renderer.ts b/packages/xlsx/src/renderer.ts
+index b2f2f8f43..5eb1e7825 100644
+--- a/packages/xlsx/src/renderer.ts
++++ b/packages/xlsx/src/renderer.ts
+@@ -1513,18 +1513,18 @@ function drawTextDecoLine(
+ ): void {
+   ctx.save();
+   ctx.strokeStyle = color;
+-  ctx.lineWidth = 0.5;
++  // Excel paints a 1-px rule at 100 % zoom; a 0.5-px one renders as a faint
++  // grey line at dpr 1. crispOffset snaps each stroke onto the pixel grid.
++  ctx.lineWidth = 1;
+   ctx.beginPath();
+-  // crispOffset snaps each horizontal stroke onto the device pixel grid so the
+-  // 0.5-px rule renders crisp at any dpr (matches docx/pptx underline/strike).
+   if (double) {
+     const yUp = y - 1, yDn = y + 1;
+-    const yu = yUp + crispOffset(yUp, 0.5, dpr);
+-    const yd = yDn + crispOffset(yDn, 0.5, dpr);
++    const yu = yUp + crispOffset(yUp, 1, dpr);
++    const yd = yDn + crispOffset(yDn, 1, dpr);
+     ctx.moveTo(x1, yu); ctx.lineTo(x2, yu);
+     ctx.moveTo(x1, yd); ctx.lineTo(x2, yd);
+   } else {
+-    const ys = y + crispOffset(y, 0.5, dpr);
++    const ys = y + crispOffset(y, 1, dpr);
+     ctx.moveTo(x1, ys); ctx.lineTo(x2, ys);
+   }
+   ctx.stroke();
+@@ -1655,9 +1655,12 @@ export interface RichCellGeom {
+  *  rule (OpenType post.underlinePosition / OS/2.yStrikeoutPosition) is not in
+  *  the reference-font-metrics table. */
+ function decoYForBaseline(baseline: CanvasTextBaseline, textY: number, rSizePx: number): { underline: number; strike: number } {
+-  if (baseline === 'middle') return { underline: textY + Math.round(rSizePx * 0.55), strike: textY };
+-  if (baseline === 'bottom') return { underline: textY + 1, strike: textY - Math.round(rSizePx * 0.35) };
+-  return { underline: textY + rSizePx + 1, strike: textY + Math.round(rSizePx * 0.5) };
++  // Excel's underline sits just below the baseline (crossing the descenders),
++  // ~0.15 em above the em box's bottom; the strike runs through the middle of
++  // the lower-case letters, ~0.5 em above that bottom.
++  if (baseline === 'middle') return { underline: textY + Math.round(rSizePx * 0.35), strike: textY };
++  if (baseline === 'bottom') return { underline: textY - Math.round(rSizePx * 0.15), strike: textY - Math.round(rSizePx * 0.5) };
++  return { underline: textY + Math.round(rSizePx * 0.85), strike: textY + Math.round(rSizePx * 0.5) };
+ }
+ 
+ /** Resolve the vertical anchor for content that lays out as exactly one line.
+@@ -1737,10 +1740,10 @@ export function drawResolvedRichLine(
+       }
+       if (seg.font.strike) {
+         const syBase = deco.strike + yShift;
+-        const sy = syBase + crispOffset(syBase, 0.5, dpr);
++        const sy = syBase + crispOffset(syBase, 1, dpr);
+         ctx.save();
+         ctx.strokeStyle = segColor ? hexToRgba(segColor) : '#000000';
+-        ctx.lineWidth = 0.5;
++        ctx.lineWidth = 1;
+         ctx.beginPath(); ctx.moveTo(x, sy); ctx.lineTo(x + seg.width, sy); ctx.stroke();
+         ctx.restore();
+       }
+@@ -3262,11 +3265,12 @@ function renderQuadrant(
+ 
+         if (fontForDraw.underline || hyperlinkUrl) {
+           const { x: ux, width: tW } = overlayX();
++          // Just below the baseline, as decoYForBaseline places a rich run's.
+           const uy = (alignV === 'top'
+-            ? cy + paddingY + sizePx + 1
++            ? cy + paddingY + sizePx - Math.round(sizePx * 0.15)
+             : alignV === 'center'
+-              ? cy + cellH / 2 + Math.round(sizePx * 0.55)
+-              : cy + cellH - paddingY + 1) + vaYShift;
++              ? cy + cellH / 2 + Math.round(sizePx * 0.35)
++              : cy + cellH - paddingY - Math.round(sizePx * 0.15)) + vaYShift;
+           const stroke = hyperlinkUrl ? '#0563C1' : (textColor ? hexToRgba(textColor) : '#000000');
+           const dbl = fontForDraw.underlineStyle === 'double' || fontForDraw.underlineStyle === 'doubleAccounting';
+           drawTextDecoLine(ctx, ux, ux + tW, uy, stroke, dbl, dpr);
+@@ -3278,11 +3282,11 @@ function renderQuadrant(
+             ? cy + paddingY + Math.round(sizePx * 0.5)
+             : alignV === 'center'
+               ? cy + cellH / 2
+-              : cy + cellH - paddingY - Math.round(sizePx * 0.35)) + vaYShift;
+-          const sy = syBase + crispOffset(syBase, 0.5, dpr);
++              : cy + cellH - paddingY - Math.round(sizePx * 0.5)) + vaYShift;
++          const sy = syBase + crispOffset(syBase, 1, dpr);
+           ctx.save();
+           ctx.strokeStyle = textColor ? hexToRgba(textColor) : '#000000';
+-          ctx.lineWidth = 0.5;
++          ctx.lineWidth = 1;
+           ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx + tW, sy); ctx.stroke();
+           ctx.restore();
+         }
+-- 
+2.50.1
+

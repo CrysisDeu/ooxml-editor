@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OOXML editor demo</title>
+<script type="importmap">
+{ "imports": {
+  "@silurus/ooxml/pptx": "/vendor/ooxml/pptx.mjs",
+  "@silurus/ooxml/xlsx": "/vendor/ooxml/xlsx.mjs",
+  "@silurus/ooxml/docx": "/vendor/ooxml/docx.mjs",
+  "@silurus/ooxml/chart-ex": "/vendor/ooxml/chart-ex.mjs",
+  "@silurus/ooxml/three-d": "/vendor/ooxml/three-d.mjs",
+  "@silurus/ooxml/region-map": "/vendor/ooxml/region-map.mjs",
+  "@silurus/ooxml/tiff": "/vendor/ooxml/tiff.mjs"
+} }
+</script>
+<style>
+  /*
+   * One shell for the three formats, after the Microsoft 365 web apps: a title bar in the
+   * app's colour (with Save, Undo, Redo as the Quick Access Toolbar), ribbon tabs, groups of
+   * icon buttons with their names under the group, the document, and a status bar.
+   * Icons: Fluent UI System Icons (@fluentui/svg-icons, MIT), put in by src/ribbon.ts.
+   */
+  :root { --app: #444; --app-dark: #333; --line: #e1dfdd; --hover: #edebe9; --pressed: #e1dfdd; --text: #201f1e; --muted: #605e5c; --canvas: #f3f2f1; font: 13px "Segoe UI", system-ui, sans-serif; }
+  /* The demo's own accents per format (deliberately not any vendor's brand colours). */
+  body[data-format="docx"] { --app: #3f51a8; --app-dark: #2f3d85; --app-soft: #dfe3f6; }
+  body[data-format="xlsx"] { --app: #2c7a55; --app-dark: #215f42; --app-soft: #d7eee2; }
+  body[data-format="pptx"] { --app: #a8512f; --app-dark: #874024; --app-soft: #f5e0d6; }
+  body { margin: 0; background: var(--canvas); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
+  #pptx-main, #docx-work, #welcome { flex: 1 0 auto; }
+  .hide { display: none !important; }
+  #chrome { position: sticky; top: 0; z-index: 20; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+
+  /* title bar */
+  #titlebar { display: flex; align-items: center; gap: 4px; height: 40px; padding: 0 8px; background: var(--app); color: #fff; }
+  /* Our own file-type badge (an outline icon and the format's letters), not an app logo. */
+  #titlebar .badge { display: inline-flex; align-items: center; gap: 4px; height: 24px; padding: 0 7px 0 5px; margin-right: 6px; border: 1px solid rgba(255,255,255,.7); border-radius: 12px; font: 600 11px/1 system-ui, sans-serif; letter-spacing: .04em; color: #fff; }
+  #titlebar .badge svg { width: 16px; height: 16px; fill: currentColor; }
+  #titlebar .qb { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 0; border-radius: 4px; background: transparent; color: #fff; cursor: pointer; padding: 0; }
+  #titlebar .qb:hover:not(:disabled) { background: var(--app-dark); }
+  #titlebar .qb:disabled { opacity: .45; cursor: default; }
+  #titlebar .qb svg { width: 20px; height: 20px; }
+  #titlebar .name { font-weight: 600; margin: 0 8px; max-width: 40vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #titlebar .spacer { flex: 1; }
+  #mode { font-size: 12px; padding: 2px 10px; border-radius: 10px; background: rgba(255,255,255,.2); }
+  #titlebar label.open, #titlebar .tbtn { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border: 1px solid rgba(255,255,255,.6); border-radius: 4px; background: transparent; color: #fff; cursor: pointer; font: inherit; }
+  #titlebar label.open:hover, #titlebar .tbtn:hover:not(:disabled) { background: var(--app-dark); }
+  #titlebar .tbtn:disabled { opacity: .45; cursor: default; }
+  #titlebar label.open svg, #titlebar .tbtn svg { width: 16px; height: 16px; }
+  #titlebar .tbtn.primary { background: #fff; color: var(--app); border-color: #fff; font-weight: 600; }
+  #titlebar .tbtn.primary:hover:not(:disabled) { background: #f3f2f1; }
+
+  /* ribbon tabs */
+  #tabs { display: flex; gap: 2px; padding: 0 8px; height: 36px; align-items: stretch; border-bottom: 1px solid var(--line); }
+  #tabs:empty, #tabs.none { display: none; }
+  [role=tab] { position: relative; border: 0; background: transparent; padding: 0 12px; font: inherit; color: var(--text); cursor: pointer; }
+  [role=tab]:hover { background: var(--hover); }
+  [role=tab][aria-selected=true] { font-weight: 600; color: var(--app); }
+  [role=tab][aria-selected=true]::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 0; height: 3px; border-radius: 2px; background: var(--app); }
+  [role=tab].context { color: var(--app); }
+  [role=tabpanel] { display: flex; flex-wrap: wrap; align-items: stretch; min-height: 104px; box-sizing: border-box; padding: 4px 4px 0; border-bottom: 1px solid var(--line); }
+  [role=tabpanel][hidden] { display: none; }
+
+  /* groups */
+  .grp { display: flex; flex-direction: column; padding: 0 5px; border-right: 1px solid var(--line); margin-bottom: 4px; }
+  .grp:last-child { border-right: 0; }
+  .gb { flex: 1; display: flex; gap: 2px; align-items: flex-start; }
+  .gb.rows { flex-direction: column; gap: 3px; align-items: stretch; }
+  .gb .row { display: flex; gap: 2px; align-items: center; }
+  .gl { text-align: center; font-size: 11px; color: var(--muted); padding: 2px 0 2px; white-space: nowrap; }
+  .grp:has(> .gb[data-slot]:empty) { display: none; }
+
+  /* buttons */
+  .b { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-width: 28px; height: 26px; padding: 0 5px; border: 1px solid transparent; border-radius: 3px; background: transparent; color: var(--text); font: inherit; cursor: pointer; white-space: nowrap; box-sizing: border-box; }
+  .b:hover:not(:disabled):not(:has(:disabled)) { background: var(--hover); }
+  .b[aria-pressed=true] { background: var(--pressed); border-color: #c8c6c4; }
+  .b:disabled, .b:has(:disabled) { opacity: .4; cursor: default; }
+  .b svg { width: 20px; height: 20px; flex: none; fill: currentColor; }
+  .b.lg { flex-direction: column; height: 66px; min-width: 52px; padding: 4px 4px 2px; gap: 2px; font-size: 12px; line-height: 1.15; white-space: normal; text-align: center; max-width: 78px; }
+  .b.lg svg { width: 32px; height: 32px; }
+  .b.dd::after { content: ""; width: 0; height: 0; border-left: 3px solid transparent; border-right: 3px solid transparent; border-top: 4px solid var(--muted); margin-left: 1px; }
+  .b.lg.dd::after { margin: 0; }
+  /* a native select or colour input laid over a ribbon button: the button look, the platform's menu and picker */
+  .b select, .b input[type=color], .b input[type=file] { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; margin: 0; padding: 0; border: 0; }
+  .menuwrap { position: relative; display: inline-flex; }
+  .menu { position: absolute; left: 0; top: 100%; z-index: 30; min-width: 200px; display: flex; flex-direction: column; gap: 1px; background: #fff; border: 1px solid #c8c6c4; border-radius: 4px; box-shadow: 0 6.4px 14.4px rgba(0,0,0,.13), 0 1.2px 3.6px rgba(0,0,0,.11); padding: 4px; }
+  .menu[hidden] { display: none; }
+  .menu.panel { gap: 4px; padding: 8px; min-width: 0; }
+  .menu .mi { justify-content: flex-start; width: 100%; height: 30px; padding: 0 8px; gap: 8px; }
+  .menu .mi.dd::after { margin-left: auto; }
+  .menu .mh { font-size: 11px; font-weight: 600; color: var(--muted); background: #f3f2f1; padding: 3px 8px; margin: 2px -4px; }
+  .glyph { font-weight: 600; font-size: 15px; width: 20px; text-align: center; }
+  .b.lg.clr svg { width: 28px; height: 28px; } .b.lg.clr .bar { order: 1; } .b.lg.clr span { order: 2; }
+  .b.tog input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; margin: 0; cursor: pointer; }
+  .b.tog:has(input:checked) { background: var(--pressed); border-color: #c8c6c4; }
+  .b.clr { flex-direction: column; gap: 0; padding-top: 1px; }
+  .b.clr svg { height: 17px; }
+  .b.clr .bar { display: block; width: 18px; height: 4px; background: var(--c, #c00000); }
+  .b.lg.clr .bar { width: 28px; }
+  /* boxes that are typed into or chosen from (Font, Font Size, Number Format, find) */
+  .box { font: inherit; height: 24px; box-sizing: border-box; padding: 0 6px; border: 1px solid #8a8886; border-radius: 2px; background: #fff; color: var(--text); }
+  .box:disabled { opacity: .45; }
+  select.box { padding-right: 2px; }
+  .box.font { width: 130px; } .box.size { width: 64px; } .box.num { width: 118px; } .box.find { width: 124px; } .box.short { width: 100px; } .box.tiny { width: 48px; }
+  .chk { display: inline-flex; align-items: center; gap: 4px; height: 24px; padding: 0 4px; white-space: nowrap; }
+  .chk:has(:disabled) { opacity: .45; }
+  .b.na, .chk.na { opacity: .4; }
+  #pfont { color: var(--text); background: #faf9f8; }
+  .cap { font-size: 12px; color: var(--muted); }
+  .dx-count { font-size: 12px; color: var(--muted); min-width: 2.5em; }
+  .gallery { display: flex; border: 1px solid var(--line); height: 62px; box-sizing: border-box; background: #fff; }
+  .tiles { display: flex; flex-wrap: wrap; width: 384px; height: 60px; overflow: hidden; gap: 0; scroll-behavior: smooth; }
+  .tiles .b { flex-direction: column; justify-content: center; height: 58px; width: 76px; margin: 1px 0 0 1px; gap: 2px; font-size: 11px; border-color: transparent; border-radius: 0; background: #fff; overflow: hidden; }
+  .tiles .b:hover:not(:disabled) { border-color: #c8c6c4; }
+  .tiles .b .sample { font-size: 14px; line-height: 1.2; color: var(--text); white-space: nowrap; max-width: 72px; overflow: hidden; }
+  .tiles .b .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 72px; }
+  .tiles .b.t .sample { font-size: 18px; font-family: "Calibri Light", Georgia, serif; }
+  .tiles .b.st .sample { color: #595959; }
+  .tiles .b.h1 .sample { color: #2f5496; font-size: 16px; }
+  .tiles .b.h2 .sample { color: #2f5496; font-size: 14px; }
+  .gnav { display: flex; flex-direction: column; border-left: 1px solid var(--line); }
+  .gnav .b { height: 20px; min-width: 18px; width: 18px; padding: 0; border-radius: 0; }
+  .gnav .b svg { width: 12px; height: 12px; }
+  .gnav .b.dd::after { display: none; }
+  /* Word's table grid (Insert > Table) */
+  .popwrap { position: relative; }
+  .pop { position: absolute; left: 0; top: 70px; z-index: 30; background: #fff; border: 1px solid #c8c6c4; border-radius: 4px; box-shadow: 0 6.4px 14.4px rgba(0,0,0,.13), 0 1.2px 3.6px rgba(0,0,0,.11); padding: 8px; }
+  .pop[hidden] { display: none; }
+  .pop .cap { margin-bottom: 6px; } .pop .cap.sep { margin: 8px 0 4px; padding-top: 6px; border-top: 1px solid var(--line); }
+  .tgrid { display: grid; grid-template-columns: repeat(10, 18px); gap: 2px; }
+  .tcell { width: 18px; height: 18px; padding: 0; border: 1px solid #c8c6c4; background: #fff; cursor: pointer; }
+  .tcell.on { border-color: var(--app); background: var(--app-soft); }
+
+  #tip { position: fixed; z-index: 100; max-width: 280px; padding: 8px 10px; background: #fff; color: var(--text); border-radius: 4px; box-shadow: 0 3.2px 7.2px rgba(0,0,0,.13), 0 .6px 1.8px rgba(0,0,0,.11); font-size: 12px; line-height: 1.4; pointer-events: none; }
+  #tip b { display: block; font-weight: 600; }
+  #tip div { color: var(--muted); margin-top: 2px; }
+  /* formula bar (XLSX) */
+  #fbar { display: flex; align-items: center; gap: 0; height: 30px; padding: 0 8px; border-bottom: 1px solid var(--line); background: #fff; }
+  #namebox { width: 96px; height: 22px; box-sizing: border-box; border: 1px solid #c8c6c4; padding: 0 6px; font: inherit; }
+  #fbar .fx { border: 0; background: transparent; cursor: pointer; padding: 0; height: 22px; width: 36px; text-align: center; color: var(--muted); font: italic 600 14px Georgia, serif; border-right: 1px solid var(--line); margin-right: 6px; }
+  #fx { flex: 1; height: 22px; box-sizing: border-box; border: 0; outline: none; font: 13px Consolas, "Cascadia Mono", monospace; background: transparent; }
+  #fx:focus { box-shadow: inset 0 -2px 0 var(--app); }
+
+  /* status bar */
+  /* After the document (not sticky): a bar fixed over the pages would cover what a click aims at. */
+  #statusbar { display: flex; align-items: center; gap: 12px; min-height: 24px; padding: 0 12px; background: #f3f2f1; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+  #status { flex: 1; padding: 3px 0; }
+  #status.warn { color: #8a4b00; } #status.error { color: #a4262c; font-weight: 600; }
+  #slidenav { display: inline-flex; align-items: center; gap: 2px; }
+  #slidenav .b { height: 20px; min-width: 20px; padding: 0 2px; }
+  #slidenav .b svg { width: 16px; height: 16px; }
+  #notice { font-size: 12px; color: #8a4b00; background: #fff4ce; padding: 4px 12px; }
+  #notice:empty { display: none; }
+  #welcome { max-width: 520px; margin: 80px auto; text-align: center; color: var(--muted); font-size: 15px; }
+  body:not([data-format="none"]) #welcome { display: none; }
+
+  /* PPTX: slide thumbnail panel on the left, slide, notes pane below */
+  #pptx-main { display: flex; align-items: flex-start; }
+  #rail { width: 196px; flex: none; max-height: calc(100vh - 190px); overflow: auto; padding: 12px 8px 12px 28px; position: sticky; top: var(--chrome-h, 170px); box-sizing: border-box; background: #fff; border-right: 1px solid var(--line); min-height: calc(100vh - 190px); }
+  #rail .thumb { display: block; margin: 0 0 12px; border: 2px solid transparent; border-radius: 4px; background: #fff; cursor: pointer; position: relative; box-shadow: 0 0 0 1px #c8c6c4; }
+  #rail .thumb:hover { box-shadow: 0 0 0 1px #8a8886; }
+  #rail .thumb.current { border-color: var(--app); box-shadow: none; }
+  #rail .thumb.drop { border-top: 3px solid #f59e0b; }
+  #rail { user-select: none; }
+  #rail .thumb span { position: absolute; left: -4px; top: 0; font-size: 12px; color: var(--muted); transform: translateX(-100%); padding-right: 2px; }
+  #rail canvas { display: block; width: 156px; }
+  #pptx-center { flex: 1; }
+  /* Wide enough for the rail beside the slide: the slide panel and the slide scroll each on their own, as in PowerPoint. */
+  @media (min-width: 1181px) {
+    #pptx-main { flex: none; height: calc(100vh - var(--chrome-h, 190px) - var(--status-h, 25px)); align-items: stretch; }
+    #rail { position: static; max-height: none; min-height: 0; }
+    #pptx-center { overflow: auto; }
+  }
+  #stage { position: relative; margin: 20px auto 12px; width: fit-content; box-shadow: 0 1.6px 3.6px rgba(0,0,0,.13), 0 .3px .9px rgba(0,0,0,.11); background: #fff; }
+  #stage canvas { display: block; }
+  #notes { position: relative; width: 960px; margin: 0 auto 16px; min-height: 72px; background: #fff; border: 1px solid var(--line); padding: 0; font-size: 14px; }
+  #notes::before { content: "Notes"; display: block; font-size: 11px; color: var(--muted); padding: 4px 10px 0; }
+  #notes .ooxml-notes-text { padding: 4px 10px 8px; color: #333; }
+  body.no-notes #notes { display: none; }
+  @media (max-width: 1180px) {
+    #pptx-main { flex-direction: column; align-items: stretch; }
+    #rail { order: 2; width: auto; max-height: none; min-height: 0; position: static; display: flex; gap: 8px; overflow-x: auto; padding-left: 24px; border-right: 0; border-top: 1px solid var(--line); }
+    #rail .thumb { flex: none; margin: 0; }
+  }
+
+  /* DOCX: pages on a grey canvas, a task pane on the right */
+  #docx-work { display: flex; align-items: flex-start; }
+  #pages { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 20px 16px; background: var(--canvas); }
+  .page { position: relative; background: #fff; box-shadow: 0 1.6px 3.6px rgba(0,0,0,.13), 0 .3px .9px rgba(0,0,0,.11); cursor: text; }
+  .page canvas { display: block; }
+  .view .page { cursor: default; }
+  #docx-side { width: 300px; flex: none; box-sizing: border-box; position: sticky; top: var(--chrome-h, 170px); max-height: calc(100vh - 200px); overflow: auto; background: #fff; border-left: 1px solid var(--line); padding: 8px 14px; font-size: 13px; }
+  #docx-side:empty { display: none; }
+  #docx-side h2 { font-size: 15px; font-weight: 600; margin: 4px 0 8px; }
+  #docx-side button { font: inherit; padding: 2px 8px; border: 1px solid #8a8886; border-radius: 2px; background: #fff; cursor: pointer; margin: 2px 0; }
+  #docx-side button:hover { background: var(--hover); }
+  #docx-side ul, #docx-side ol { padding-left: 16px; } #docx-side li { margin: 8px 0; } #docx-side textarea { width: 100%; box-sizing: border-box; font: inherit; } #docx-side input { font: inherit; } #docx-side .dx-done > textarea { color: #888; } #docx-side li span { display: block; color: var(--muted); font-size: 12px; }
+
+  /* XLSX: Excel's grid look (header colours are the viewer's chrome variables) */
+  #xlsx-main { display: flex; height: calc(100vh - var(--chrome-h, 200px) - var(--status-h, 25px)); background: #fff; }
+  #root { position: relative; flex: 1; }
+  #viewer { position: absolute; inset: 0; --ooxml-xlsx-chrome-surface: #f3f2f1; --ooxml-xlsx-chrome-border: #d2d0ce; --ooxml-xlsx-chrome-text: #323130; --ooxml-xlsx-chrome-text-muted: #605e5c; --ooxml-xlsx-chrome-selection-background: #a9d6bf; --ooxml-xlsx-chrome-accent: #2c7a55; --ooxml-xlsx-chrome-background: #fff; --ooxml-xlsx-chrome-surface-muted: #d7eee2; }
+  /* The headers of the selection are green-tinted (the viewer paints them with surface-muted); its sheet tabs use the same
+     variable inline, so an inactive tab gets its grey back here. */
+  #viewer button[style*="--ooxml-xlsx-chrome-surface-muted"] { --ooxml-xlsx-chrome-surface-muted: #f3f2f1; }
+  .xlsx-fill-handle { position: absolute; z-index: 5; width: 7px; height: 7px; box-sizing: border-box; background: #2c7a55; border: 1px solid #fff; cursor: crosshair; display: none; touch-action: none; }
+  aside { width: 280px; border-left: 1px solid var(--line); overflow: auto; padding: 8px 12px; display: none; }
+  aside.on { display: block; }
+  aside h2 { font-size: 13px; margin: 4px 0 8px; }
+  aside li { margin-bottom: 6px; cursor: pointer; }
+  aside li span { color: var(--muted); display: block; font-size: 12px; }
+</style>
+</head>
+<body data-format="none">
+<div id="chrome">
+<div id="titlebar">
+  <span class="badge" id="badge"><span id="badge-icon" aria-hidden="true"></span><span id="badge-text">OOXML</span></span>
+  <button id="save" data-for="pptx docx" class="qb edit-only" disabled title="Save a copy (Ctrl+S)" aria-label="Save" data-icon="save"></button>
+  <button id="download" data-for="xlsx" class="qb edit-only" disabled title="Save a copy (Ctrl+S)" aria-label="Save .xlsx" data-icon="save"></button>
+  <button id="undo" class="qb edit-only" disabled title="Undo (Ctrl+Z)" aria-label="Undo" data-icon="arrow_undo"></button>
+  <button id="redo" class="qb edit-only" disabled title="Redo (Ctrl+Y)" aria-label="Redo" data-icon="arrow_redo"></button>
+  <span class="name" id="file">No file</span>
+  <span id="mode"></span>
+  <span class="spacer"></span>
+  <button id="edit" data-for="xlsx" class="tbtn primary edit-only" title="Edit Workbook: start editing cells" data-icon="edit">Edit workbook</button>
+  <label class="open" title="Open a .pptx, .xlsx or .docx file from this computer" data-icon="folder_open">Open <input id="pick" type="file" accept=".pptx,.pptm,.ppsx,.ppsm,.potx,.potm,.xlsx,.xlsm,.docx,.docm" hidden></label>
+</div>
+<div id="tabs" role="tablist" aria-label="Ribbon">
+  <button role="tab" id="tab-home" data-ribbon-tab="home" data-for="pptx docx xlsx" class="edit-only" aria-controls="panel-home">Home</button>
+  <button role="tab" id="tab-insert" data-ribbon-tab="insert" data-for="pptx docx xlsx" class="edit-only" aria-controls="panel-insert">Insert</button>
+  <button role="tab" id="tab-layout" data-ribbon-tab="layout" data-for="docx" class="edit-only" aria-controls="panel-layout">Layout</button>
+  <button role="tab" id="tab-pagelayout" data-ribbon-tab="pagelayout" data-for="xlsx" class="edit-only" aria-controls="panel-pagelayout">Page Layout</button>
+  <button role="tab" id="tab-references" data-ribbon-tab="references" data-for="docx" class="edit-only" aria-controls="panel-references">References</button>
+  <button role="tab" id="tab-formulas" data-ribbon-tab="formulas" data-for="xlsx" class="edit-only" aria-controls="panel-formulas">Formulas</button>
+  <button role="tab" id="tab-data" data-ribbon-tab="data" data-for="xlsx" class="edit-only" aria-controls="panel-data">Data</button>
+  <button role="tab" id="tab-review" data-ribbon-tab="review" data-for="docx xlsx" class="edit-only" aria-controls="panel-review">Review</button>
+  <button role="tab" id="tab-view" data-ribbon-tab="view" data-for="pptx xlsx" aria-controls="panel-view">View</button>
+  <button role="tab" id="tab-shape" data-ribbon-tab="shape" data-for="pptx" class="edit-only context" aria-controls="panel-shape">Shape Format</button>
+  <button role="tab" id="tab-table" data-ribbon-tab="table" data-for="docx" class="edit-only context" aria-controls="panel-table">Table Layout</button>
+</div>
+
+<!-- ===================== Home ===================== -->
+<div role="tabpanel" id="panel-home" aria-labelledby="tab-home" hidden>
+  <!-- PPTX: Slides, Font, Paragraph, Drawing -->
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <button id="addslide" class="b lg ptool" disabled title="New Slide (Ctrl+M): add a slide after this one, with the layout chosen in Layout" data-icon="slide_add"><span>New Slide</span></button>
+    <div class="gb rows">
+      <label class="b dd ptool" title="Layout: the layout of the next new slide" data-icon="slide_layout"><span id="layoutname">Layout</span><select id="layout" disabled></select></label>
+      <button id="dupslide" class="b ptool" disabled title="Duplicate Slide" data-icon="copy"><span>Duplicate</span></button>
+      <button id="delslide" class="b ptool" disabled title="Delete Slide" data-icon="delete"><span>Delete</span></button>
+    </div>
+  </div><div class="gl">Slides</div></div>
+  <div class="grp edit-only" data-for="pptx" id="pptx-tools"><div class="gb rows">
+    <div class="row">
+      <input id="pfont" class="box font" readonly title="Font: the font of the selection (this editor cannot change the font of slide text yet)" placeholder="" aria-label="Font">
+      <select id="fontsize" class="box size ptool" disabled title="Font Size"><option value="" hidden>Size</option><option>10</option><option>12</option><option>14</option><option>18</option><option>24</option><option>32</option><option>44</option></select>
+    </div>
+    <div class="row" data-fmt-row></div>
+  </div><div class="gl">Font</div></div>
+  <div class="grp edit-only" data-for="pptx"><div class="gb rows">
+    <div class="row">
+      <label class="b dd ptool" title="Bullets and Numbering" data-icon="text_bullet_list_ltr"><select id="bullets" disabled><option value="" hidden>Bullets</option><option value="char">Bullets</option><option value="num">Numbering</option><option value="none">None</option></select></label>
+      <label class="b dd ptool" title="Line Spacing" data-icon="text_line_spacing"><select id="spacing" disabled><option value="" hidden>Line Spacing</option><option value="100">1.0</option><option value="150">1.5</option><option value="200">2.0</option></select></label>
+    </div>
+    <div class="row">
+      <button id="align-l" class="b ptool" data-algn="l" disabled title="Align Left (Ctrl+L)" aria-label="Align Left" data-icon="text_align_left"></button>
+      <button id="align-ctr" class="b ptool" data-algn="ctr" disabled title="Center (Ctrl+E)" aria-label="Center" data-icon="text_align_center"></button>
+      <button id="align-r" class="b ptool" data-algn="r" disabled title="Align Right (Ctrl+R)" aria-label="Align Right" data-icon="text_align_right"></button>
+      <button id="align-just" class="b ptool" data-algn="just" disabled title="Justify (Ctrl+J)" aria-label="Justify" data-icon="text_align_justify"></button>
+    </div>
+  </div><div class="gl">Paragraph</div></div>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <button id="textbox" class="b lg" disabled title="Text Box: draw a text box on the slide" data-icon="textbox"><span>Text Box</span></button>
+    <label class="b lg dd ptool" title="Shapes: insert a shape" data-icon="shapes"><span>Shapes</span><select id="addshape" disabled><option value="" hidden>Shapes</option><option value="rect">Rectangle</option><option value="roundRect">Rectangle: Rounded Corners</option><option value="ellipse">Oval</option><option value="line">Line</option><option value="arrow">Line Arrow</option></select></label>
+  </div><div class="gl">Drawing</div></div>
+
+  <!-- DOCX: Clipboard-less Font, Paragraph, Styles, Editing (filled by docx-tools.ts) -->
+  <div class="grp edit-only" data-for="docx"><div class="gb rows">
+    <div class="row" data-slot="dx-font"></div>
+    <div class="row"><span data-fmt-row></span><span class="row" data-slot="dx-char"></span></div>
+  </div><div class="gl">Font</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb rows">
+    <div class="row"><button id="list" class="b fmt edit-only" disabled title="Bullets (Ctrl+Shift+8)" aria-label="Bullets" data-icon="text_bullet_list_ltr"></button><span class="row" data-slot="dx-para1"></span></div>
+    <div class="row" data-slot="dx-para2"></div>
+  </div><div class="gl">Paragraph</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-styles"></div><div class="gl">Styles</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb rows" data-slot="dx-editing"></div><div class="gl">Editing</div></div>
+
+  <!-- XLSX: Clipboard, Font, Alignment, Number, Cells, Editing -->
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <button id="xpainter" class="b lg tool" disabled title="Format Painter: press, select the cells to format, press again" data-icon="paint_brush"><span>Format Painter</span></button>
+  </div><div class="gl">Clipboard</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb rows">
+    <div class="row">
+      <select id="xfont" class="box font tool" disabled title="Font"><option value="" hidden>Font</option><option>Arial</option><option>Calibri</option><option>Courier New</option><option>Georgia</option><option>Noto Sans</option><option>Times New Roman</option><option>Verdana</option></select>
+      <select id="xsize" class="box size tool" disabled title="Font Size"><option value="" hidden>Size</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>14</option><option>16</option><option>18</option><option>20</option><option>24</option><option>28</option><option>36</option></select>
+      <button id="xgrow" class="b tool" disabled title="Increase Font Size" aria-label="Increase Font Size" data-icon="font_increase"></button>
+      <button id="xshrink" class="b tool" disabled title="Decrease Font Size" aria-label="Decrease Font Size" data-icon="font_decrease"></button>
+    </div>
+    <div class="row">
+      <span data-fmt-row></span>
+      <button id="xunderline" class="b tool" disabled title="Underline (Ctrl+U)" aria-label="Underline" data-icon="text_underline"></button>
+      <label class="b dd tool" title="Borders" data-icon="border_all"><select id="xborder" disabled><option value="" hidden>Borders</option><option value="all">All Borders</option><option value="outer">Outside Borders</option><option value="none">No Border</option></select></label>
+      <label class="b dd tool" title="Line Style (for Borders)" data-icon="line_style"><select id="xbstyle" disabled><option value="thin">Thin</option><option value="medium">Medium</option><option value="thick">Thick</option><option value="dashed">Dashed</option><option value="dotted">Dotted</option><option value="double">Double</option><option value="hair">Hair</option></select></label>
+      <label class="b clr tool" title="Line Color (for Borders)" data-icon="pen"><input type="color" id="xbcolor" disabled value="#000000"><i class="bar"></i></label>
+      <label class="b clr tool" title="Fill Color" data-icon="paint_bucket"><input type="color" id="xfill" disabled value="#ffff00"><i class="bar"></i></label>
+      <button id="xnofill" class="b tool" disabled title="No Fill" aria-label="No Fill" data-icon="color_background"></button>
+      <label class="b clr tool" title="Font Color" data-icon="text_color"><input type="color" id="xcolor" disabled value="#c00000"><i class="bar"></i></label>
+    </div>
+  </div><div class="gl">Font</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb rows">
+    <div class="row">
+      <button id="xvalign-top" data-v="top" class="b tool" disabled title="Top Align" aria-label="Top Align" data-icon="align_top"></button>
+      <button id="xvalign-center" data-v="center" class="b tool" disabled title="Middle Align" aria-label="Middle Align" data-icon="align_center_vertical"></button>
+      <button id="xvalign-bottom" data-v="bottom" class="b tool" disabled title="Bottom Align" aria-label="Bottom Align" data-icon="align_bottom"></button>
+      <button id="xwrap" class="b tool" disabled title="Wrap Text: show long text on several lines" data-icon="text_wrap"><span>Wrap Text</span></button>
+    </div>
+    <div class="row">
+      <button id="xhalign-left" data-h="left" class="b tool" disabled title="Align Left" aria-label="Align Left" data-icon="text_align_left"></button>
+      <button id="xhalign-center" data-h="center" class="b tool" disabled title="Center" aria-label="Center" data-icon="text_align_center"></button>
+      <button id="xhalign-right" data-h="right" class="b tool" disabled title="Align Right" aria-label="Align Right" data-icon="text_align_right"></button>
+      <button id="xhalign-justify" data-h="justify" class="b tool" disabled title="Justify" aria-label="Justify" data-icon="text_align_justify"></button>
+      <button id="xoutdent" class="b tool" disabled title="Decrease Indent" aria-label="Decrease Indent" data-icon="text_indent_decrease_ltr"></button>
+      <button id="xindent" class="b tool" disabled title="Increase Indent" aria-label="Increase Indent" data-icon="text_indent_increase_ltr"></button>
+      <button id="xmerge" class="b tool" disabled title="Merge Cells: merge the selected cells into one" data-icon="table_cells_merge"><span>Merge</span></button>
+      <button id="xunmerge" class="b tool" disabled title="Unmerge Cells" aria-label="Unmerge Cells" data-icon="table_cells_split"></button>
+    </div>
+  </div><div class="gl">Alignment</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb rows">
+    <div class="row">
+    <select id="numfmt" class="box num tool" disabled title="Number Format"><option value="" hidden>General</option><option value="general">General</option><option value="number2">Number</option><option value="percent">Percentage</option><option value="date">Short Date</option></select></div>
+    <div class="row"><button id="xpercent" class="b tool" disabled title="Percent Style: show the value as a percentage" aria-label="Percent Style"><span class="glyph">%</span></button></div>
+  </div><div class="gl">Number</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <div class="menuwrap"><button class="b lg dd" aria-haspopup="menu" aria-expanded="false" aria-controls="m-xins" disabled data-xmenu title="Insert: insert cells, rows, columns or a sheet" data-icon="table_insert_row"><span>Insert</span></button>
+      <div class="menu" id="m-xins" role="menu" hidden>
+        <button id="insrow" class="b mi tool" disabled title="Insert Sheet Rows: above the selection" data-icon="table_insert_row"><span>Insert Sheet Rows</span></button>
+        <button id="inscol" class="b mi tool" disabled title="Insert Sheet Columns: left of the selection" data-icon="table_insert_column"><span>Insert Sheet Columns</span></button>
+        <button id="addsheet" class="b mi tool" disabled title="Insert Sheet (Shift+F11): add a sheet at the end" data-icon="tab_add"><span>Insert Sheet</span></button>
+      </div></div>
+    <div class="menuwrap"><button class="b lg dd" aria-haspopup="menu" aria-expanded="false" aria-controls="m-xdel" disabled data-xmenu title="Delete: delete cells, rows, columns or a sheet" data-icon="table_delete_row"><span>Delete</span></button>
+      <div class="menu" id="m-xdel" role="menu" hidden>
+        <button id="delrow" class="b mi tool" disabled title="Delete Sheet Rows" data-icon="table_delete_row"><span>Delete Sheet Rows</span></button>
+        <button id="delcol" class="b mi tool" disabled title="Delete Sheet Columns" data-icon="table_delete_column"><span>Delete Sheet Columns</span></button>
+        <button id="delsheet" class="b mi tool" disabled title="Delete Sheet" data-icon="delete"><span>Delete Sheet</span></button>
+      </div></div>
+    <div class="menuwrap"><button class="b lg dd" aria-haspopup="menu" aria-expanded="false" aria-controls="m-xfmt" disabled data-xmenu title="Format: row height, column width, hide and organize sheets" data-icon="table_resize_column"><span>Format</span></button>
+      <div class="menu" id="m-xfmt" role="menu" hidden>
+        <div class="mh">Cell Size</div>
+        <button id="xrowheight" class="b mi tool" disabled title="Row Height" data-icon="table_resize_row"><span>Row Height…</span></button>
+        <button id="xrowfit" class="b mi tool" disabled title="AutoFit Row Height" data-icon="arrow_autofit_height"><span>AutoFit Row Height</span></button>
+        <button id="xcolwidth" class="b mi tool" disabled title="Column Width" data-icon="table_resize_column"><span>Column Width…</span></button>
+        <button id="xcolfit" class="b mi tool" disabled title="AutoFit Column Width" data-icon="arrow_autofit_width"><span>AutoFit Column Width</span></button>
+        <div class="mh">Visibility</div>
+        <label class="b mi dd tool" title="Hide &amp; Unhide: rows or columns" data-icon="eye_off"><span>Hide &amp; Unhide</span><select id="xhide" disabled><option value="" hidden>Hide &amp; Unhide</option><option value="hide-row">Hide Rows</option><option value="unhide-row">Unhide Rows</option><option value="hide-col">Hide Columns</option><option value="unhide-col">Unhide Columns</option></select></label>
+        <div class="mh">Organize Sheets</div>
+        <button id="renamesheet" class="b mi tool" disabled title="Rename Sheet" data-icon="rename"><span>Rename Sheet</span></button>
+        <button id="sheetleft" class="b mi tool" disabled title="Move Sheet Left" data-icon="arrow_left"><span>Move Sheet Left</span></button>
+        <button id="sheetright" class="b mi tool" disabled title="Move Sheet Right" data-icon="arrow_right"><span>Move Sheet Right</span></button>
+      </div></div>
+  </div><div class="gl">Cells</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb rows">
+    <button class="b tool" data-same="xautosum" disabled title="AutoSum (Alt+=): add up the numbers above the active cell (or to its left)" data-icon="autosum"><span>AutoSum</span></button>
+    <div class="menuwrap"><button class="b dd" aria-haspopup="menu" aria-expanded="false" aria-controls="m-xfill" disabled data-xmenu title="Fill: continue the top row down or the left column right" data-icon="arrow_down"><span>Fill</span></button>
+      <div class="menu" id="m-xfill" role="menu" hidden>
+        <button id="filldown" class="b mi tool" disabled title="Fill Down (Ctrl+D)" data-icon="arrow_down"><span>Down</span></button>
+        <button id="fillright" class="b mi tool" disabled title="Fill Right (Ctrl+R)" data-icon="arrow_right"><span>Right</span></button>
+      </div></div>
+    <div class="menuwrap"><button class="b dd" aria-haspopup="menu" aria-expanded="false" aria-controls="m-xfind" disabled data-xmenu title="Find &amp; Select: find and replace text" data-icon="search"><span>Find &amp; Select</span></button>
+      <div class="menu panel" id="m-xfind" role="dialog" aria-label="Find and Replace" hidden>
+        <div class="row"><input id="find" class="box find tool" disabled placeholder="Find what" title="Find (Ctrl+F): type, then Enter finds the next"><button id="findnext" class="b tool" disabled title="Find Next" data-icon="search"><span>Find Next</span></button></div>
+        <div class="row"><input id="replace" class="box find tool" disabled placeholder="Replace with" title="Replace (Ctrl+H): the text to put instead"><button id="replaceall" class="b tool" disabled title="Replace All" data-icon="arrow_swap"><span>Replace All</span></button></div>
+        <div class="row"><label class="chk"><input type="checkbox" id="matchCase" class="tool" disabled> Match case</label><label class="chk"><input type="checkbox" id="inFormulas" class="tool" disabled> Look in formulas</label></div>
+      </div></div>
+  </div><div class="gl">Editing</div></div>
+</div>
+
+<!-- ===================== Insert ===================== -->
+<div role="tabpanel" id="panel-insert" aria-labelledby="tab-insert" hidden>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <label class="b lg ptool" title="Pictures: insert a picture from this device (or paste one)" data-icon="image"><span>Pictures</span><input id="picture" type="file" accept="image/png,image/jpeg,image/gif" disabled></label>
+  </div><div class="gl">Images</div></div>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <label class="b lg dd ptool" title="Shapes: insert a shape" data-icon="shapes"><span>Shapes</span><select id="addshape2" data-same="addshape" disabled><option value="" hidden>Shapes</option><option value="rect">Rectangle</option><option value="roundRect">Rectangle: Rounded Corners</option><option value="ellipse">Oval</option><option value="line">Line</option><option value="arrow">Line Arrow</option></select></label>
+  </div><div class="gl">Illustrations</div></div>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <button id="textbox2" data-same="textbox" class="b lg" disabled title="Text Box: draw a text box on the slide" data-icon="textbox"><span>Text Box</span></button>
+  </div><div class="gl">Text</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb"><button class="b lg na" disabled title="Table: not in this editor yet" data-icon="table"><span>Table</span></button></div><div class="gl">Tables</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb"><button class="b lg na" disabled title="Pictures: not in this editor yet" data-icon="image"><span>Pictures</span></button><button class="b lg na" disabled title="Shapes: not in this editor yet" data-icon="shapes"><span>Shapes</span></button></div><div class="gl">Illustrations</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb"><button class="b lg na" disabled title="Recommended Charts: not in this editor yet" data-icon="chart_multiple"><span>Recommended Charts</span></button></div><div class="gl">Charts</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb"><button class="b lg na" disabled title="Link: not in this editor yet" data-icon="link"><span>Link</span></button></div><div class="gl">Links</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb"><button class="b lg na" disabled title="Comment: threaded comments are not in this editor yet; Review &gt; Notes adds a note" data-icon="comment"><span>Comment</span></button></div><div class="gl">Comments</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb"><button class="b lg na" disabled title="Text Box: not in this editor yet" data-icon="textbox"><span>Text Box</span></button></div><div class="gl">Text</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-pages"></div><div class="gl">Pages</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-tables"></div><div class="gl">Tables</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-pictures"></div><div class="gl">Illustrations</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-links"></div><div class="gl">Links</div></div>
+</div>
+
+<!-- ===================== Layout (Word) ===================== -->
+<div role="tabpanel" id="panel-layout" aria-labelledby="tab-layout" hidden>
+  <div class="grp edit-only" data-for="docx"><div class="gb rows" data-slot="dx-spacing"></div><div class="gl">Paragraph</div></div>
+</div>
+
+<!-- ===================== References (Word) ===================== -->
+<div role="tabpanel" id="panel-references" aria-labelledby="tab-references" hidden>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-footnotes"></div><div class="gl">Footnotes</div></div>
+</div>
+
+<!-- ===================== Page Layout (Excel) ===================== -->
+<div role="tabpanel" id="panel-pagelayout" aria-labelledby="tab-pagelayout" hidden>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb"><button class="b lg na" disabled title="Margins: not in this editor yet" data-icon="document_margins"><span>Margins</span></button><button class="b lg na" disabled title="Orientation: not in this editor yet" data-icon="orientation"><span>Orientation</span></button><button class="b lg na" disabled title="Size: not in this editor yet" data-icon="document_page_top_center"><span>Size</span></button><button class="b lg na" disabled title="Print Area: not in this editor yet" data-icon="print"><span>Print Area</span></button></div><div class="gl">Page Setup</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb rows">
+    <div class="row"><span class="cap" style="width:64px">Gridlines</span><span class="cap">Headings</span></div>
+    <div class="row"><label class="chk na" title="View gridlines: the sheet's own setting; changing it is not in this editor yet"><input type="checkbox" id="xgridview" disabled> View</label><label class="chk na" title="View headings: the sheet's own setting; changing it is not in this editor yet"><input type="checkbox" id="xheadview" checked disabled> View</label></div>
+    <div class="row"><label class="chk na" title="Print gridlines: not in this editor yet"><input type="checkbox" disabled> Print</label><label class="chk na" title="Print headings: not in this editor yet"><input type="checkbox" disabled> Print</label></div>
+  </div><div class="gl">Sheet Options</div></div>
+</div>
+
+<!-- ===================== Formulas (Excel) ===================== -->
+<div role="tabpanel" id="panel-formulas" aria-labelledby="tab-formulas" hidden>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <button id="xinsfn" class="b lg tool" disabled title="Insert Function (Shift+F3): start a formula in the active cell" data-icon="math_formula"><span>Insert Function</span></button>
+    <button id="xautosum" class="b lg tool" disabled title="AutoSum (Alt+=): add up the numbers above the active cell (or to its left)" data-icon="autosum"><span>AutoSum</span></button>
+    <label class="b lg dd tool" title="Financial: insert one of these functions in the active cell" data-icon="money"><span>Financial</span><select class="xfn" disabled><option value="" hidden>Financial</option><option>PMT</option><option>FV</option><option>PV</option><option>NPV</option><option>RATE</option></select></label><label class="b lg dd tool" title="Logical: insert one of these functions in the active cell" data-icon="checkbox_checked"><span>Logical</span><select class="xfn" disabled><option value="" hidden>Logical</option><option>IF</option><option>AND</option><option>OR</option><option>NOT</option><option>IFERROR</option></select></label><label class="b lg dd tool" title="Text: insert one of these functions in the active cell" data-icon="text_t"><span>Text</span><select class="xfn" disabled><option value="" hidden>Text</option><option>CONCAT</option><option>LEFT</option><option>RIGHT</option><option>MID</option><option>LEN</option><option>UPPER</option><option>LOWER</option><option>TRIM</option><option>TEXT</option></select></label><label class="b lg dd tool" title="Date &amp; Time: insert one of these functions in the active cell" data-icon="calendar_ltr"><span>Date &amp; Time</span><select class="xfn" disabled><option value="" hidden>Date &amp; Time</option><option>TODAY</option><option>NOW</option><option>DATE</option><option>YEAR</option><option>MONTH</option><option>DAY</option></select></label><label class="b lg dd tool" title="Lookup &amp; Reference: insert one of these functions in the active cell" data-icon="search_info"><span>Lookup &amp; Reference</span><select class="xfn" disabled><option value="" hidden>Lookup &amp; Reference</option><option>VLOOKUP</option><option>HLOOKUP</option><option>INDEX</option><option>MATCH</option><option>XLOOKUP</option></select></label><label class="b lg dd tool" title="Math &amp; Trig: insert one of these functions in the active cell" data-icon="math_symbols"><span>Math &amp; Trig</span><select class="xfn" disabled><option value="" hidden>Math &amp; Trig</option><option>SUM</option><option>ROUND</option><option>ABS</option><option>SQRT</option><option>PRODUCT</option><option>SUMIF</option><option>PI</option></select></label><label class="b lg dd tool" title="More Functions: insert one of these functions in the active cell" data-icon="more_horizontal"><span>More Functions</span><select class="xfn" disabled><option value="" hidden>More Functions</option><option>AVERAGE</option><option>COUNT</option><option>COUNTA</option><option>MAX</option><option>MIN</option><option>MEDIAN</option></select></label>
+  </div><div class="gl">Function Library</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <label class="b lg dd na" title="Calculation Options: this editor always recalculates automatically" data-icon="calculator_arrow_clockwise"><span>Calculation Options</span><select disabled><option>Automatic</option></select></label>
+    <button id="xstale" class="b lg tool" disabled title="Not Recalculated: show the cells whose value the formula engine could not recalculate" data-icon="calculator"><span>Not Recalculated</span></button>
+  </div><div class="gl">Calculation</div></div>
+</div>
+
+
+<!-- ===================== Data (Excel) ===================== -->
+<div role="tabpanel" id="panel-data" aria-labelledby="tab-data" hidden>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <div class="gb rows">
+      <button id="xsortasc" class="b tool" disabled title="Sort A to Z (by the active cell's column)" data-icon="text_sort_ascending"><span>Sort A to Z</span></button>
+      <button id="xsortdesc" class="b tool" disabled title="Sort Z to A (by the active cell's column)" data-icon="text_sort_descending"><span>Sort Z to A</span></button>
+      <label class="chk" title="The first row of the block is a header and stays on top"><input type="checkbox" id="xheader" class="tool" disabled checked> My data has headers</label>
+    </div>
+    <button id="xfilter" class="b lg tool" disabled title="Filter (Ctrl+Shift+L): turn the filter on or off" data-icon="filter"><span>Filter</span></button>
+    <div class="gb rows">
+      <button id="xfilterby" class="b tool" disabled title="Filter by values (the active cell's column)" data-icon="filter_add"><span>Filter by Values…</span></button>
+      <button id="xfilterclear" class="b tool" disabled title="Clear: clear all filters" data-icon="filter_dismiss"><span>Clear</span></button>
+    </div>
+  </div><div class="gl">Sort &amp; Filter</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <button id="xdropdown" class="b lg tool" disabled title="Data Validation: a dropdown list (add, edit or remove)" data-icon="apps_list"><span>Data Validation</span></button>
+  </div><div class="gl">Data Tools</div></div>
+</div>
+
+<!-- ===================== Review ===================== -->
+<div role="tabpanel" id="panel-review" aria-labelledby="tab-review" hidden>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-comments"></div><div class="gl">Comments</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-tracking"></div><div class="gl">Tracking</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <button id="xnote" class="b lg tool" disabled title="New Note (Shift+F2): add or edit the note of the active cell; empty text deletes it" data-icon="note_add"><span>Notes</span></button>
+  </div><div class="gl">Notes</div></div>
+</div>
+
+<!-- ===================== View ===================== -->
+<div role="tabpanel" id="panel-view" aria-labelledby="tab-view" hidden>
+  <div class="grp" data-for="pptx"><div class="gb">
+    <button id="viewprev" class="b lg" disabled title="Previous Slide (Page Up)" data-icon="arrow_previous"><span>Previous</span></button>
+    <button id="viewnext" class="b lg" disabled title="Next Slide (Page Down)" data-icon="arrow_next"><span>Next</span></button>
+  </div><div class="gl">Slides</div></div>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <button id="viewnotes" class="b lg" aria-pressed="true" title="Notes: show or hide the notes pane" data-icon="notepad"><span>Notes</span></button>
+  </div><div class="gl">Show</div></div>
+  <div class="grp edit-only" data-for="xlsx"><div class="gb">
+    <label class="b lg dd tool" title="Freeze Panes" data-icon="table_freeze_column_and_row"><span>Freeze Panes</span><select id="xfreeze" disabled><option value="" hidden>Freeze Panes</option><option value="panes">Freeze Panes</option><option value="row">Freeze Top Row</option><option value="col">Freeze First Column</option><option value="none">Unfreeze Panes</option></select></label>
+  </div><div class="gl">Window</div></div>
+  <div class="grp" data-for="xlsx"><div class="gb">
+    <button id="zoomin" class="b lg" title="Zoom In" data-icon="zoom_in"><span>Zoom In</span></button>
+    <button id="zoomout" class="b lg" title="Zoom Out" data-icon="zoom_out"><span>Zoom Out</span></button>
+    <button id="zoom100" class="b lg" title="Zoom to 100%" data-icon="search"><span>100%</span></button>
+  </div><div class="gl">Zoom</div></div>
+</div>
+
+<!-- ===================== Shape Format (PowerPoint, contextual) ===================== -->
+<div role="tabpanel" id="panel-shape" aria-labelledby="tab-shape" hidden>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <label class="b lg clr ptool" title="Shape Fill" data-icon="paint_bucket"><span>Shape Fill</span><input id="fillcolor" type="color" disabled value="#4472c4"><i class="bar"></i></label>
+    <label class="b lg clr ptool" title="Shape Outline" data-icon="pen"><span>Shape Outline</span><input id="linecolor" type="color" disabled value="#2f528f"><i class="bar"></i></label>
+  </div><div class="gl">Shape Styles</div></div>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <button id="alt" class="b lg ptool" disabled title="Alt Text: describe the shape or picture for people who cannot see it" data-icon="image_alt_text"><span>Alt Text</span></button>
+  </div><div class="gl">Accessibility</div></div>
+  <div class="grp edit-only" data-for="pptx"><div class="gb">
+    <button id="front" class="b lg ptool" disabled title="Bring to Front" data-icon="position_to_front"><span>Bring to Front</span></button>
+    <button id="back" class="b lg ptool" disabled title="Send to Back" data-icon="position_to_back"><span>Send to Back</span></button>
+    <div class="gb rows">
+      <button id="dup" class="b ptool" disabled title="Duplicate (Ctrl+D)" data-icon="copy"><span>Duplicate</span></button>
+      <button id="delete" class="b" disabled title="Delete (Delete): delete the selected shape" data-icon="delete"><span>Delete</span></button>
+    </div>
+  </div><div class="gl">Arrange</div></div>
+</div>
+
+<!-- ===================== Table Layout (Word, contextual) ===================== -->
+<div role="tabpanel" id="panel-table" aria-labelledby="tab-table" hidden>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-rowscols"></div><div class="gl">Rows &amp; Columns</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb" data-slot="dx-merge"></div><div class="gl">Merge</div></div>
+  <div class="grp edit-only" data-for="docx"><div class="gb rows" data-slot="dx-cellsize"></div><div class="gl">Cell Size</div></div>
+</div>
+
+<!-- B, I (and U for PPTX/DOCX): one set of buttons, moved into the Font group of the open format -->
+<div id="fmt-buttons" hidden>
+  <button id="bold" data-for="pptx docx xlsx" class="b tool edit-only" disabled title="Bold (Ctrl+B)" aria-label="Bold" data-icon="text_bold"></button>
+  <button id="italic" data-for="pptx docx xlsx" class="b tool edit-only" disabled title="Italic (Ctrl+I)" aria-label="Italic" data-icon="text_italic"></button>
+  <button id="underline" data-for="pptx docx" class="b fmt edit-only" disabled title="Underline (Ctrl+U)" aria-label="Underline" data-icon="text_underline"></button>
+  <label class="b clr ptool edit-only" data-for="pptx" id="fontcolor-btn" title="Font Color" data-icon="text_color"><input id="fontcolor" type="color" disabled value="#c00000"><i class="bar"></i></label>
+</div>
+
+<div id="fbar" data-for="xlsx">
+  <input id="namebox" aria-label="Name Box" title="Name Box: type a cell (B3) or a range (A1:C4) and press Enter" spellcheck="false">
+  <button id="fxbtn" class="fx" type="button" title="Insert Function (Shift+F3)" aria-label="Insert Function">fx</button>
+  <input id="fx" aria-label="Formula Bar" readonly spellcheck="false" title="Contents of the active cell. Enter saves, Esc cancels.">
+</div>
+<div id="notice" data-for="docx"></div>
+</div>
+
+<div id="welcome">Open a .pptx, .xlsx or .docx file with <b>Open</b> at the top right.</div>
+<div id="pptx-main" data-for="pptx">
+  <nav id="rail" aria-label="Slides"></nav>
+  <div id="pptx-center">
+    <div id="stage"><canvas id="canvas"></canvas></div>
+    <section id="notes" class="edit-only" aria-label="Speaker notes"></section>
+  </div>
+</div>
+<div id="docx-work" data-for="docx">
+  <div id="pages"></div>
+  <div id="docx-side" class="edit-only" role="complementary" aria-label="Task pane"></div>
+</div>
+<main id="xlsx-main" data-for="xlsx">
+  <div id="root"><div id="viewer"></div></div>
+  <aside id="side"><h2>Not recalculated</h2><ul id="stale"></ul></aside>
+</main>
+
+<footer id="statusbar">
+  <span id="slidenav" data-for="pptx"><button id="prev" class="b" disabled title="Previous Slide (Page Up)" aria-label="Previous slide" data-icon="chevron_left"></button><span id="pageno">–</span><button id="next" class="b" disabled title="Next Slide (Page Down)" aria-label="Next slide" data-icon="chevron_right"></button></span>
+  <div id="status">Open a .pptx, .xlsx or .docx file.</div>
+</footer>
+<style>
+  /* An element with data-for shows only for the formats it lists. */
+  body[data-format="none"] [data-for],
+  body[data-format="pptx"] [data-for]:not([data-for~="pptx"]),
+  body[data-format="xlsx"] [data-for]:not([data-for~="xlsx"]),
+  body[data-format="docx"] [data-for]:not([data-for~="docx"]) { display: none !important; }
+</style>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

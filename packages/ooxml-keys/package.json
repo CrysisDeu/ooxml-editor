@@ -1,0 +1,17 @@
+{
+  "name": "@ooxml-editor/keys",
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "dependencies": {
+    "@ooxml-editor/opc-patch": "0.0.0"
+  }
+}
