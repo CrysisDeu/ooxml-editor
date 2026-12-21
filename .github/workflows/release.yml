@@ -1,0 +1,148 @@
+name: Test and release
+on:
+  pull_request:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Version tag to rehearse (never publishes)
+        type: string
+        required: true
+        default: v0.0.0-preview.0
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.event_name == 'push' && 'npm-release' || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    uses: ./.github/workflows/build.yml
+    with:
+      tag: ${{ github.event_name == 'push' && github.ref_name || inputs.tag || 'v0.0.0-preview.0' }}
+
+  full-suite:
+    if: github.event_name != 'pull_request'
+    runs-on: macos-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+  publish:
+    if: github.event_name == 'push' && github.ref_type == 'tag' && github.repository == 'CrysisDeu/ooxml-editor'
+    needs: [test, full-suite]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write
+    outputs:
+      version: ${{ steps.plan.outputs.version }}
+      channel: ${{ steps.plan.outputs.channel }}
+      integrity: ${{ steps.plan.outputs.integrity }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts/release.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: browser-package
+          path: upload
+      - name: Check version, channel and registry integrity
+        id: plan
+        run: |
+          cd upload
+          integrity="sha512-$(openssl dgst -sha512 -binary ooxml-editor.tgz | openssl base64 -A)"
+          echo "integrity=$integrity" >> "$GITHUB_OUTPUT"
+          node ../scripts/release.mjs "$GITHUB_REF_NAME" "$integrity"
+      - name: Publish the tested archive with npm trusted publishing
+        if: steps.plan.outputs.publish == 'true'
+        env:
+          CHANNEL: ${{ steps.plan.outputs.channel }}
+        working-directory: upload
+        run: npm publish ./ooxml-editor.tgz --access public --ignore-scripts --tag "$CHANNEL" --registry=https://registry.npmjs.org/
+
+  verify:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Wait for npm scanning and verify the published bytes
+        env:
+          VERSION: ${{ needs.publish.outputs.version }}
+          INTEGRITY: ${{ needs.publish.outputs.integrity }}
+        run: |
+          for attempt in {1..50}; do
+            if curl --max-time 10 -fsS 'https://registry.npmjs.org/@crysisdeu%2fooxml-editor' -o registry.json &&
+               jq -e '.versions[env.VERSION]' registry.json >/dev/null; then
+              jq -e '.versions[env.VERSION].dist.integrity == env.INTEGRITY' registry.json
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "::error::Package still unavailable. Check npm status and rerun failed jobs."
+          exit 1
+      - name: Verify public JavaScript and React imports
+        env:
+          VERSION: ${{ needs.publish.outputs.version }}
+          INTEGRITY: ${{ needs.publish.outputs.integrity }}
+        run: |
+          npm init -y >/dev/null
+          npm i --ignore-scripts --no-audit --no-fund "@crysisdeu/ooxml-editor@$VERSION" react@19
+          jq -e '.packages["node_modules/@crysisdeu/ooxml-editor"].integrity == env.INTEGRITY' package-lock.json
+          test -s node_modules/@crysisdeu/ooxml-editor/assets/ironcalc.wasm
+          node --input-type=module <<'NODE'
+          import { mountOffice } from "@crysisdeu/ooxml-editor";
+          import { OfficeEditor, OfficeViewer } from "@crysisdeu/ooxml-editor/react";
+          for (const entry of [mountOffice, OfficeEditor, OfficeViewer]) {
+            if (typeof entry !== "function") throw Error("Missing entry point");
+          }
+          NODE
+
+  release:
+    needs: [publish, verify]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: browser-package
+      - name: Attach the same archive to a GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CHANNEL: ${{ needs.publish.outputs.channel }}
+          INTEGRITY: ${{ needs.publish.outputs.integrity }}
+        run: |
+          test "sha512-$(openssl dgst -sha512 -binary ooxml-editor.tgz | openssl base64 -A)" = "$INTEGRITY"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release download "$GITHUB_REF_NAME" -p ooxml-editor.tgz -D existing
+            cmp existing/ooxml-editor.tgz ooxml-editor.tgz
+            exit 0
+          fi
+          flags=()
+          if [[ "$CHANNEL" == preview ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" ooxml-editor.tgz --verify-tag --generate-notes \
+            --title "OOXML Editor $GITHUB_REF_NAME" "${flags[@]}"

@@ -2,7 +2,7 @@
 
 Embed a document viewer and editor in your app. Open a Word document, Excel workbook or PowerPoint deck from your storage, let people edit it in place, then save the changed bytes through your own API. Files are processed on the device.
 
-**[Try the live demo](https://crysisdeu.github.io/ooxml-editor/)** · [React example](examples/react) · [JavaScript](#embed-in-a-web-app) · [Cloud drive](#edit-a-cloud-drive-file-and-save-it-back) · [Electron](#embed-in-electron) · [Format support](#features)
+**[Try the live demo](https://crysisdeu.github.io/ooxml-editor/)** · [npm](https://www.npmjs.com/package/@crysisdeu/ooxml-editor) · [React example](examples/react) · [JavaScript](#embed-in-a-web-app) · [Cloud drive](#edit-a-cloud-drive-file-and-save-it-back) · [Electron](#embed-in-electron) · [Format support](#features)
 
 ```jsx
 import { OfficeEditor } from "@crysisdeu/ooxml-editor/react";
@@ -26,10 +26,10 @@ Rendering comes from **[Yuki Yokotani’s office-open-xml-viewer](https://github
 
 ## Embed in a web app
 
-Install the [GitHub preview release](https://github.com/CrysisDeu/ooxml-editor/releases/tag/v0.1.0-preview.2) directly with npm. The package includes the renderer, workers and WebAssembly. The default import requires no public folder, asset copy or CDN.
+Install the [npm preview](https://www.npmjs.com/package/@crysisdeu/ooxml-editor). The package includes the renderer, workers and WebAssembly. The default import requires no public folder, asset copy or CDN.
 
 ```sh
-npm install https://github.com/CrysisDeu/ooxml-editor/releases/download/v0.1.0-preview.2/ooxml-editor.tgz
+npm install @crysisdeu/ooxml-editor@preview
 ```
 
 ### React

@@ -1,0 +1,76 @@
+name: Test browser package
+on:
+  workflow_call:
+    inputs:
+      tag:
+        type: string
+        default: v0.0.0-preview.0
+      pages:
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          fetch-depth: ${{ github.ref_type == 'tag' && '0' || '1' }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - name: Require a commit on main for publication
+        if: github.event_name == 'push' && github.ref_type == 'tag'
+        run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+      - run: node --test scripts/release.test.mjs
+      - name: Resolve package version
+        id: package
+        env:
+          TAG: ${{ inputs.tag }}
+        run: node scripts/release.mjs "$TAG"
+      - run: npm ci
+      - run: npm run check-private && npm run check-stories && npm run build
+      - name: Run unit and story tests
+        run: |
+          tests=()
+          for file in packages/*/dist/test/*.test.js packages/*/cases/*.test.mjs; do
+            case "$file" in
+              */properties.test.js|*/props.test.mjs) continue ;;
+            esac
+            tests+=("$file")
+          done
+          node --test "${tests[@]}"
+      - name: Pack and rehearse publishing the browser package
+        env:
+          VERSION: ${{ steps.package.outputs.version }}
+          CHANNEL: ${{ steps.package.outputs.channel }}
+        run: |
+          OOXML_PACKAGE_VERSION="$VERSION" node scripts/build-web.mjs
+          cd dist/pages
+          tar -xOf ooxml-editor.tgz package/package.json | jq -e '
+            .name == "@crysisdeu/ooxml-editor" and .version == env.VERSION and
+            .repository.url == "git+https://github.com/CrysisDeu/ooxml-editor.git"'
+          npm publish ./ooxml-editor.tgz --ignore-scripts --dry-run --access public --tag "$CHANNEL" --json > "$RUNNER_TEMP/plan.json"
+          jq '{id, size, integrity}' "$RUNNER_TEMP/plan.json"
+      - name: Install into a clean React app and test Vite dev and production
+        run: OOXML_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" node web/consumer.mjs
+      - run: OOXML_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" npm run test:web
+      - name: Test the packaged desktop viewer in Electron
+        run: |
+          npm install --prefix "$RUNNER_TEMP/desktop" --no-audit --no-fund --save-exact electron@45.8.2
+          node -e 'require(process.env.RUNNER_TEMP + "/desktop/node_modules/electron")'
+          export ELECTRON_PATH="$RUNNER_TEMP/desktop/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron"
+          test -x "$ELECTRON_PATH"
+          DEBUG=pw:browser node web/electron-smoke.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: browser-package
+          path: dist/pages/ooxml-editor.tgz
+      - uses: actions/upload-pages-artifact@v4
+        if: inputs.pages
+        with:
+          path: dist/pages
