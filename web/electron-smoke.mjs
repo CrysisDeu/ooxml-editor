@@ -17,6 +17,8 @@ try {
   for (const key of ["docx", "xlsx"]) {
     await page.click('[data-drive="' + key + '"]');
     const editor = page.frameLocator("#preview iframe");
+    await editor.locator("#status").waitFor({ state: "attached" });
+    await page.waitForFunction(() => !!document.querySelector("#preview iframe").contentWindow.xlsxDemo);
     await editor.locator("body").evaluate(async () => {
       await window.xlsxDemo.ready;
       if (!(window.__docx.editor || window.xlsxDemo.editor)) throw new Error(document.querySelector("#status").textContent);

@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
@@ -20,14 +20,14 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check-private && npm run build:web
-      - run: OOXML_CHROMIUM="$(command -v google-chrome)" npm run test:web
+      - run: OOXML_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" npm run test:web
       - name: Test the packaged desktop viewer in Electron
         run: |
           npm install --prefix "$RUNNER_TEMP/desktop" --no-audit --no-fund --save-exact electron@45.8.2
           node -e 'require(process.env.RUNNER_TEMP + "/desktop/node_modules/electron")'
-          export ELECTRON_PATH="$RUNNER_TEMP/desktop/node_modules/electron/dist/electron"
+          export ELECTRON_PATH="$RUNNER_TEMP/desktop/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron"
           test -x "$ELECTRON_PATH"
-          xvfb-run -a node web/electron-smoke.mjs
+          DEBUG=pw:browser node web/electron-smoke.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: browser-package
