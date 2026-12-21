@@ -41,6 +41,18 @@ try {
     await page.goto(origin + prefix);
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   }
+  const canonical = await page.locator('link[rel="canonical"]').getAttribute("href");
+  assert.equal(canonical, "https://crysisdeu.github.io/ooxml-editor/");
+  assert.ok(fs.readFileSync(path.join(root, "sitemap.xml"), "utf8").includes("<loc>" + canonical + "</loc>"));
+  const metadata = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+  assert.equal(metadata.url, canonical);
+  assert.equal(metadata.codeRepository, "https://github.com/CrysisDeu/ooxml-editor");
+  const links = await page.locator("#formats a").evaluateAll(items => items.map(item => item.href));
+  assert.equal(new Set(links).size, 6);
+  for (const href of links) {
+    const sample = new URL(href).searchParams.get("file");
+    assert.ok(fs.existsSync(path.join(root, "viewer", sample)));
+  }
   for (const format of ["docx", "xlsx", "pptx"]) {
     for (const mode of ["view", "edit"]) {
       await page.goto(origin + prefix);

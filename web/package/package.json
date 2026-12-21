@@ -3,6 +3,7 @@
   "version": "0.1.0-preview.2",
   "description": "View and edit Word DOCX, Excel XLSX and PowerPoint PPTX in web and Electron apps. Load files from your storage and save changes through your own API.",
   "license": "MIT",
+  "homepage": "https://crysisdeu.github.io/ooxml-editor/",
   "type": "module",
   "exports": {
     ".": {
