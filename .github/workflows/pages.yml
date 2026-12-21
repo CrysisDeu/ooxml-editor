@@ -19,6 +19,20 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Verify JS, worker and WASM asset dependencies
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import {fileURLToPath} from 'node:url';
+          const dir=path.dirname(fileURLToPath(import.meta.resolve('@silurus/ooxml/pptx')));
+          for(const f of fs.readdirSync(dir,{recursive:true})){
+            const file=path.join(dir,f);
+            if(!fs.statSync(file).isFile() || /[.]map$|[.]ts$/.test(f))continue;
+            const source=/[.]m?js$/.test(f)?fs.readFileSync(file,'utf8'):'';
+            console.log('ASSET',f,fs.statSync(file).size,JSON.stringify([...source.matchAll(/.{0,76}(?:import[.]meta|[.]wasm["']|new Worker[(]).{0,68}/g)].map(m=>m[0]).slice(0,10)));
+          }
+          NODE
       - run: npm run check-private && npm run build:web
       - run: OOXML_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" npm run test:web
       - name: Test the packaged desktop viewer in Electron
