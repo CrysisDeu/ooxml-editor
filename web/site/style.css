@@ -66,3 +66,4 @@ footer{gap:12px}
 .code-head button{font-size:13px;padding:7px 12px}
 .code-head+.code-head,.code pre+.code-head{margin-top:20px}
 footer span a{font-weight:650;color:var(--blue)}
+.format-links{display:grid;gap:20px}
