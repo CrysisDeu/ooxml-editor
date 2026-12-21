@@ -300,7 +300,9 @@ async function openXlsx(bytes: Uint8Array, name: string): Promise<void> {
     // xlsx-style: a host without the Office fonts paints Calibri and the rest with its own sans, whose wider
     // digits also widen every column (the viewer sizes columns by the default font's digit width, ECMA-376
     // Part 1, 18.3.1.13). The metric-compatible stand-ins served in dist/fonts (build.mjs) keep Excel's widths.
-    const fonts = [
+    // The optional CSS source accepts HTTP(S) only. On an Electron app://
+    // origin keep the viewer's native font fallback and the workbook usable.
+    const fonts = !["http:", "https:"].includes(location.protocol) ? [] : [
       fontCss({
         url: new URL("fonts/office-fonts.css", location.href).href,
         substitutions: [

@@ -73,7 +73,7 @@ Run the [desktop example](web/electron.cjs) after building the site with `npm ru
 npx --yes --package=electron@45.8.2 electron web/electron.cjs
 ```
 
-The example serves bundled assets through a [registered app protocol](https://www.electronjs.org/docs/latest/api/protocol), with no localhost server. Keep the renderer sandboxed. For a desktop file manager, expose a narrow, permission-checked storage API through a [preload bridge](https://www.electronjs.org/docs/latest/tutorial/context-isolation). Use the same adapter as the drive example and pass bytes instead of filesystem paths.
+The example serves bundled assets through a [registered app protocol](https://www.electronjs.org/docs/latest/api/protocol), with no localhost server. On custom schemes, Excel uses the viewer’s default font fallback because its optional font stylesheet requires HTTP(S). Text metrics can differ from the web preview. Keep the renderer sandboxed. For a desktop file manager, expose a narrow, permission-checked storage API through a [preload bridge](https://www.electronjs.org/docs/latest/tutorial/context-isolation). Use the same adapter as the drive example and pass bytes instead of filesystem paths.
 
 ### Local files and AI drafts
 
