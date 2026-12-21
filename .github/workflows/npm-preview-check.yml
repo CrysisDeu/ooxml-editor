@@ -20,19 +20,14 @@ jobs:
           tar -xOf office.tgz package/package.json | jq -e '.name == "@crysisdeu/ooxml-editor" and .version == "0.1.0-preview.2"'
           tar -tzf office.tgz | grep -E 'licenses/@silurus|THIRD-PARTY-NOTICES|^package/(react|index)\.(js|d.ts)$'
           echo "Local integrity: sha512-$(openssl dgst -sha512 -binary office.tgz | openssl base64 -A)"
-      - name: Registry status and publish dry run
+      - name: Check npm registry and compare with GitHub
         run: |
-          for endpoint in '@crysisdeu%2fooxml-editor' '-/user/org.couchdb.user:crysisdeu'; do
-            status=$(curl --retry 3 -sSL -w '%{http_code}' -o response.json "https://registry.npmjs.org/$endpoint")
-            echo "Registry: $endpoint -> $status"
-            if test "$status" = 200; then jq '{name,"dist-tags",integrity:.versions["0.1.0-preview.2"].dist.integrity}' response.json; fi
-          done
-          npm publish ./office.tgz --dry-run --ignore-scripts --access public --tag preview --registry=https://registry.npmjs.org/ --json > dryrun.json
-          jq '{id,name,version,size,entryCount,integrity}' dryrun.json
+          npm view @crysisdeu/ooxml-editor dist-tags --json
+          test "$(npm view @crysisdeu/ooxml-editor@preview dist.integrity)" = "sha512-$(openssl dgst -sha512 -binary office.tgz | openssl base64 -A)"
       - name: Fresh JavaScript and React imports
         run: |
           npm init -y >/dev/null
-          npm i --ignore-scripts --no-audit --no-fund ./office.tgz react@19
+          npm i --ignore-scripts --no-audit --no-fund @crysisdeu/ooxml-editor@preview react@19
           node --input-type=module <<'NODE'
           import { mountOffice } from "@crysisdeu/ooxml-editor";
           import { OfficeEditor, OfficeViewer } from "@crysisdeu/ooxml-editor/react";
