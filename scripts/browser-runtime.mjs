@@ -54,7 +54,11 @@ export async function browserRuntime(input, output) {
             code = code.replace(/new URL\(["']([^"']+)["'],\s*(import\.meta\.url|location\.href)\)/g,
               (original, relative) => {
                 if (!/\.(?:wasm|m?js)$/.test(relative)) return original;
-                const asset = path.resolve(path.dirname(source), relative);
+                // wasm-bindgen keeps a default name even though the app
+                // supplies the IronCalc URL explicitly.
+                const asset = path.resolve(path.dirname(source),
+                  source.endsWith("/xlsx-engine-worker.js") && path.basename(relative) === "wasm_bg.wasm"
+                    ? "ironcalc.wasm" : relative);
                 if (!asset.startsWith(root + path.sep)) throw new Error("Unexpected asset: " + relative);
                 const id = path.relative(root, asset).split(path.sep).join("/");
                 pending.set(asset, id);

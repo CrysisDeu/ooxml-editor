@@ -20,9 +20,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check-private && npm run build:web
-      - run: OOXML_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" npm run test:web
       - name: Install into a clean React app and test Vite dev and production
         run: OOXML_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" node web/consumer.mjs
+      - run: OOXML_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" npm run test:web
       - name: Test the packaged desktop viewer in Electron
         run: |
           npm install --prefix "$RUNNER_TEMP/desktop" --no-audit --no-fund --save-exact electron@45.8.2
