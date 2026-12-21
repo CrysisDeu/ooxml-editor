@@ -1,0 +1,43 @@
+name: Check npm preview
+on:
+  push:
+    branches: [ci/npm-preview-check]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Verify the exact public release
+        run: |
+          curl -fsSL --retry 3 -o office.tgz https://github.com/CrysisDeu/ooxml-editor/releases/download/v0.1.0-preview.2/ooxml-editor.tgz
+          echo "b36f57f09cfb7210b92e86589bed756b8d908a597022eed6447fe530cef896d5  office.tgz" | sha256sum --check
+          tar -xOf office.tgz package/package.json | jq -e '.name == "@crysisdeu/ooxml-editor" and .version == "0.1.0-preview.2"'
+          tar -tzf office.tgz | grep -E 'licenses/@silurus|THIRD-PARTY-NOTICES|^package/(react|index)\.(js|d.ts)$'
+          echo "Local integrity: sha512-$(openssl dgst -sha512 -binary office.tgz | openssl base64 -A)"
+      - name: Registry status and publish dry run
+        run: |
+          for endpoint in '@crysisdeu%2fooxml-editor' '-/user/org.couchdb.user:crysisdeu'; do
+            status=$(curl --retry 3 -sSL -w '%{http_code}' -o response.json "https://registry.npmjs.org/$endpoint")
+            echo "Registry: $endpoint -> $status"
+            if test "$status" = 200; then jq '{name,"dist-tags",integrity:.versions["0.1.0-preview.2"].dist.integrity}' response.json; fi
+          done
+          npm publish ./office.tgz --dry-run --ignore-scripts --access public --tag preview --registry=https://registry.npmjs.org/ --json > dryrun.json
+          jq '{id,name,version,size,entryCount,integrity}' dryrun.json
+      - name: Fresh JavaScript and React imports
+        run: |
+          npm init -y >/dev/null
+          npm i --ignore-scripts --no-audit --no-fund ./office.tgz react@19
+          node --input-type=module <<'NODE'
+          import { mountOffice } from "@crysisdeu/ooxml-editor";
+          import { OfficeEditor, OfficeViewer } from "@crysisdeu/ooxml-editor/react";
+          for(const item of [mountOffice, OfficeEditor, OfficeViewer]) {
+            if (typeof item !== "function") throw Error("Missing entry");
+            console.log("Verified", item.name);
+          }
+          NODE
