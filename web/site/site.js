@@ -15,7 +15,7 @@ for (const button of buttons) button.onclick = () => {
 };
 const dialog = document.querySelector("dialog");
 let preview;
-function open(file) {
+function open(file, onSave) {
   if (!file || dialog.open) return;
   if (!/\.(pptx|xlsx|docx)$/i.test(file.name)) {
     $("message").textContent = "Choose a .docx, .xlsx or .pptx file.";
@@ -23,7 +23,8 @@ function open(file) {
   }
   $("message").textContent = "";
   $("filename").textContent = file.name;
-  preview = mountOffice($("preview"), { assets: "./viewer/", file, mode: "edit" });
+  $("saved").textContent = "";
+  preview = mountOffice($("preview"), { assets: "./viewer/", file, mode: "edit", onSave });
   dialog.showModal();
 }
 $("local").onchange = e => { open(e.target.files[0]); e.target.value = ""; };
@@ -31,3 +32,31 @@ document.addEventListener("dragover", e => e.preventDefault());
 document.addEventListener("drop", e => { e.preventDefault(); open(e.dataTransfer.files[0]); });
 $("close").onclick = () => dialog.close();
 dialog.onclose = () => preview?.destroy();
+
+// A drive with stable document IDs and per-tab storage. A real host supplies
+// its own authenticated read and conditional write operations in their place.
+const documents = new Map();
+for (const row of document.querySelectorAll("[data-drive]")) {
+  const id = row.dataset.drive;
+  const name = examples[id][1];
+  let version = 0;
+  row.onclick = async () => {
+    row.disabled = true;
+    try {
+      if (!documents.has(id)) {
+        const response = await fetch("./viewer/samples/" + name);
+        if (!response.ok) throw new Error("Failed to open sample");
+        documents.set(id, await response.blob());
+      }
+      open(new File([documents.get(id)], name), bytes => {
+        documents.set(id, new Blob([bytes]));
+        row.querySelector("small").textContent = "Version " + (++version + 1) + " →";
+        $("saved").textContent = "Saved in this tab";
+      });
+    } catch {
+      row.querySelector("small").textContent = "Retry →";
+    } finally {
+      row.disabled = false;
+    }
+  };
+}

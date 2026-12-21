@@ -3,8 +3,8 @@
 set -euo pipefail
 repo=CrysisDeu/ooxml-editor
 site=https://crysisdeu.github.io/ooxml-editor/
-description='Office viewer and editor for web apps and AI agents. Preview and edit Word (DOCX), Excel (XLSX) and PowerPoint (PPTX) in the browser with TypeScript and WebAssembly. No document server required.'
-topics=(ooxml office-viewer office-editor document-viewer document-editor docx docx-viewer docx-editor xlsx xlsx-viewer xlsx-editor pptx pptx-viewer pptx-editor typescript webassembly ai-agents)
+description='Office viewer and editor for web and Electron apps. Open Word (DOCX), Excel (XLSX) and PowerPoint (PPTX) from your storage, edit locally and save back through your own API. No document server required.'
+topics=(ooxml office-viewer office-editor document-viewer document-editor docx docx-viewer docx-editor xlsx xlsx-viewer xlsx-editor pptx pptx-viewer pptx-editor typescript webassembly electron cloud-storage file-manager ai-agents)
 [[ "$(gh api "repos/$repo" --jq .permissions.admin)" == true ]] || { echo 'Repository admin access required.' >&2; exit 1; }
 gh api "repos/$repo/contents/.github/workflows/pages.yml?ref=main" --silent
 if [[ "$(gh api "repos/$repo" --jq .has_pages)" == false ]]; then

@@ -118,6 +118,13 @@ if (!viewOnly)
     notice: () => document.getElementById("notice"),
   });
 
+// A host-bound document must not be replaced via Open and then saved
+// to the original storage ID. The host remounts to switch documents.
+if (params.get("embedded") === "1") {
+  const picker = $<HTMLInputElement>("pick");
+  picker.disabled = true;
+  picker.closest("label")?.style.setProperty("display", "none");
+}
 $("mode").textContent = viewOnly ? "Viewing" : "Editing";
 if (viewOnly) {
   document.body.classList.add("view");

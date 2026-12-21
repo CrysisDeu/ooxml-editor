@@ -21,6 +21,11 @@ jobs:
       - run: npm ci
       - run: npm run check-private && npm run build:web
       - run: OOXML_CHROMIUM="$(command -v google-chrome)" npm run test:web
+      - name: Test the packaged desktop viewer in Electron
+        run: |
+          npm install --prefix "$RUNNER_TEMP/desktop" --no-audit --no-fund --save-exact electron@45.8.2
+          export ELECTRON_PATH="$(node -p 'require(process.env.RUNNER_TEMP + "/desktop/node_modules/electron")')"
+          xvfb-run -a node web/electron-smoke.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: browser-package
@@ -45,3 +50,22 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deploy
+  preview:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[release v0.1.0-preview.1]')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: browser-package
+      - name: Publish the tested tarball as a GitHub prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=v0.1.0-preview.1
+          test "$(tar -xOf ooxml-editor.tgz package/package.json | jq -r .version)" = "${tag#v}"
+          gh release create "$tag" ooxml-editor.tgz --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
+            --title 'OOXML Editor 0.1.0 preview · Web and Electron' \
+            --notes 'Open, edit and save DOCX, XLSX and PPTX inside web and Electron apps. The host owns storage and access control. Install the attached tarball with npm and copy its assets as shown in the README. This preview has limited format coverage. Test with copies of your documents.'

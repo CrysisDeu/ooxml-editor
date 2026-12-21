@@ -1,5 +1,6 @@
 // Exercise the exact Pages output at a project subpath, with no vendor aliases.
 import { chromium } from "playwright-core";
+import { checkDrive } from "./drive-smoke.mjs";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import http from "node:http";
@@ -63,6 +64,7 @@ try {
   await frame.locator("#save:enabled").waitFor();
   await page.click("#close");
   await page.locator("#preview iframe").waitFor({ state: "detached" });
+  await checkDrive(page);
   assert.deepEqual(failures, []);
 } finally {
   await browser?.close();

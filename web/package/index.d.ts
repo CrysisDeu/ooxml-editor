@@ -1,14 +1,17 @@
 export interface OfficeOptions {
   /** Same-origin directory with the contents of assets/. Defaults to /office/. */
   assets?: string | URL;
-  file?: string | URL | File | Blob;
+  file?: string | URL | File | Blob | ArrayBuffer | Uint8Array;
   /** Supply the extension for a Blob or a URL without a file name. */
   name?: string;
   mode?: "view" | "edit";
   /** Replaces the default download. The host handles persistence and errors. */
-  onSave?: (bytes: Uint8Array, name: string) => void;
+  onSave?: (bytes: Uint8Array, name: string) => void | Promise<void>;
+  /** Called for rejected saves and attempts to save during an in-flight write. */
+  onError?: (error: unknown) => void;
 }
 export declare function mountOffice(container: HTMLElement, options?: OfficeOptions): {
   frame: HTMLIFrameElement;
+  readonly saving: boolean;
   destroy(): void;
 };
