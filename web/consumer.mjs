@@ -7,7 +7,7 @@ import os from "node:os";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
-const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "office-consumer-"));
+const tmp = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), "office-consumer-")));
 const pack = path.resolve("dist/pages/ooxml-editor.tgz");
 const sample = file => path.resolve("dist/pages/viewer/samples", file);
 const run = (...args) => execFileSync("npm", args, {cwd:tmp, stdio:"inherit"});
@@ -35,6 +35,11 @@ async function verify(url, label) {
     await input.setInputFiles(sample("article.docx"));
     await page.waitForFunction(() => document.querySelector("iframe")?.contentWindow.__docx?.doc?.pageCount > 0);
     assert.ok(await editor.locator("body").evaluate(() => !window.__docx.editor));
+    const resources = await page.evaluate(() => performance.getEntriesByType("resource").map(r => r.name));
+    if (label === "Vite production") {
+      assert.ok(!resources.some(url => /\/(?:edit-|xlsx-|pptx-)/.test(url)), "read-only DOCX loaded unrelated chunks");
+      console.log("Production DOCX resources", resources.map(url => url.split("/").at(-1)));
+    }
     console.log(label, "read-only DOCX loaded");
     await page.reload();
     for (const file of ["chart.xlsx", "article.docx", "slides.pptx"]) {
@@ -78,6 +83,8 @@ try {
   const prod = await preview(options);
   try { await verify(prod.resolvedUrls.local[0], "Vite production"); }
   finally { await prod.close(); }
+  // Keep the compiled consumer outside the public Pages output for desktop CI.
+  fs.cpSync(tmp + "/dist", "dist/react-check/tools", {recursive:true});
 } finally {
   await browser?.close();
   fs.rmSync(tmp, { recursive:true, force:true });

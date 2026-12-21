@@ -1,8 +1,16 @@
-# OOXML Editor · DOCX, XLSX & PPTX viewer and editor
+# OOXML Editor · DOCX, XLSX & PPTX for React, JavaScript and Electron
 
-Add Word, Excel and PowerPoint editing to a web or Electron app. Open a document from a cloud drive, local file manager or AI workspace, let the user edit in place and save the updated bytes back through your own storage API.
+Embed a document viewer and editor in your app. Open a Word document, Excel workbook or PowerPoint deck from your storage, let people edit it in place, then save the changed bytes through your own API. Files are processed on the device.
 
-**[Try the playground](https://crysisdeu.github.io/ooxml-editor/)** · [Web](#embed-in-a-web-app) · [Cloud drive](#edit-a-cloud-drive-file-and-save-it-back) · [Electron](#embed-in-electron) · [Run from source](#quick-start) · [Format support](#features) · [Save verification](#the-lossless-promise)
+**[Try the live demo](https://crysisdeu.github.io/ooxml-editor/)** · [React example](examples/react) · [JavaScript](#embed-in-a-web-app) · [Cloud drive](#edit-a-cloud-drive-file-and-save-it-back) · [Electron](#embed-in-electron) · [Format support](#features)
+
+```jsx
+import { OfficeEditor } from "@crysisdeu/ooxml-editor/react";
+
+<OfficeEditor file={file} onSave={bytes => drive.write(id, bytes)} />
+```
+
+Rendering comes from **[Yuki Yokotani’s office-open-xml-viewer](https://github.com/yukiyokotani/office-open-xml-viewer)** ([@silurus/ooxml](https://ooxml.silurus.dev/), MIT). This project adds the editing UI, targeted XML patches, save verification and integration APIs.
 
 | Try a sample | Preview | Edit |
 |---|---|---|
@@ -12,29 +20,43 @@ Add Word, Excel and PowerPoint editing to a web or Electron app. Open a document
 
 ![Editing text on a PowerPoint slide in the browser](docs/images/pptx-text.png)
 
-- **Local rendering.** The TypeScript UI uses [@silurus/ooxml](https://ooxml.silurus.dev/) for rendering and IronCalc for spreadsheet recalculation. The browser loads WebAssembly, fonts and workers from static assets. No Python, Office installation or document backend is required.
+- **Local rendering.** TypeScript controls the UI. WebAssembly renders files and IronCalc recalculates spreadsheets. No Python, Office installation or document backend is required.
 - **On-demand editing.** Read-only previews skip the editor modules. Editable views support downloading the result or handing it back to your app.
 - **Targeted saves.** The editors patch XML ranges and preserve untouched package parts byte for byte. The [round-trip test harness](docs/lossless.md) checks the scope of edits offline. Font substitutions and unsupported features can still affect rendering.
 
 ## Embed in a web app
 
-Install the versioned [preview package](https://github.com/CrysisDeu/ooxml-editor/releases/tag/v0.1.0-preview.1) from GitHub Releases. For a local build, run `npm ci && npm run build:web` in this repository and install `dist/pages/ooxml-editor.tgz` in your app.
+Install the [GitHub preview release](https://github.com/CrysisDeu/ooxml-editor/releases/tag/v0.1.0-preview.2) directly with npm. The package includes the renderer, workers and WebAssembly. The default import requires no public folder, asset copy or CDN.
 
 ```sh
-npm install https://github.com/CrysisDeu/ooxml-editor/releases/download/v0.1.0-preview.1/ooxml-editor.tgz
-# Copy into a new static directory. Repeat this step after upgrades.
-mkdir -p public/office
-cp -R node_modules/@crysisdeu/ooxml-editor/assets/. public/office/
+npm install https://github.com/CrysisDeu/ooxml-editor/releases/download/v0.1.0-preview.2/ooxml-editor.tgz
 ```
 
-Add `<div id="preview" style="height:75vh"></div>` to your page.
+### React
+
+Pass a File from a file input, a URL, or bytes with a filename. React 18+ is an optional peer dependency. See the [runnable Vite app](examples/react).
+
+```jsx
+import { OfficeEditor, OfficeViewer } from "@crysisdeu/ooxml-editor/react";
+
+export function Document({ file, readOnly, save, showError }) {
+  return readOnly
+    ? <OfficeViewer file={file} onError={showError} />
+    : <OfficeEditor file={file} onSave={save} onError={showError} />;
+}
+```
+
+Keep the file reference stable while editing. Changing the file, name, mode or asset path opens a new session. Inline callback changes keep the current session. Use a React key tied to the document ID if the host reuses the same URL for different files. Omit `onSave` to download a copy.
+
+### JavaScript
+
+Add `<div id="preview" style="height:75vh"></div>` to your page. The JavaScript helper defaults to read-only.
 
 ```js
 import { mountOffice } from "@crysisdeu/ooxml-editor";
 
 const preview = mountOffice(document.querySelector("#preview"), {
   file: "/files/report.docx",
-  mode: "view",
 });
 // Call preview.destroy() when the view unmounts.
 ```
@@ -79,11 +101,11 @@ The example serves bundled assets through a [registered app protocol](https://ww
 
 Pass a browser File directly or a Blob with a name such as `proposal.pptx`. The helper mounts a same-origin iframe and releases its temporary URL on `destroy()`. Omit `onSave` to download a copy. With a callback, your app handles storage, errors and confirmation. Excel sends bytes when the user presses its Save button.
 
-Set `assets: "/my-app/office/"` for a custom path. Fetch private URLs in the host and pass bytes to keep access tokens out of the frame address. Serve untrusted files on an isolated origin using a plain iframe without same-origin callbacks.
+The direct import uses a same-origin iframe with local blob URLs for modules, workers and WASM. It uses the default font fallback. For sites with restrictive content security policies or custom fonts, use the static deployment below. Fetch private URLs in the host and pass bytes to keep access tokens out of the frame address. Serve untrusted files on an isolated origin using a plain iframe without same-origin callbacks.
 
 ### Plain HTML
 
-With the assets served at `/office/`, no JavaScript wrapper is needed. Encode the file URL with `encodeURIComponent` when constructing the query. URLs must be fetchable from the viewer origin.
+For a static deployment, copy the contents of `node_modules/@crysisdeu/ooxml-editor/assets/` to a directory served by your app. Set `assets: "/office/"` on the JavaScript or React API to use that directory explicitly. With the assets served at `/office/`, no JavaScript wrapper is needed. Encode the file URL with `encodeURIComponent` when constructing the query. URLs must be fetchable from the viewer origin.
 
 ```html
 <iframe title="Quarterly report" src="/office/index.html?mode=view&file=/files/report.docx"

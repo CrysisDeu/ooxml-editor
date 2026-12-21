@@ -17,7 +17,7 @@ for (const file of ["LICENSE", "THIRD-PARTY-NOTICES.md"]) fs.copyFileSync(file, 
 fs.mkdirSync(pkg + "/licenses");
 for (const mod of ["@silurus/ooxml", "@ironcalc/wasm-xlsx", "@zip.js/zip.js", "saxes", "xmlchars", "@fluentui/svg-icons"]) {
   const dir = "node_modules/" + mod;
-  for (const file of fs.readdirSync(dir).filter(f => /^(license|licence|notice|copying)/i.test(f))) {
+  for (const file of fs.readdirSync(dir).filter(f => /^(license|licence|notice|copying|third[-_]party[-_]notices)/i.test(f))) {
     if (fs.statSync(path.join(dir, file)).isFile()) {
       fs.copyFileSync(path.join(dir, file), pkg + "/licenses/" + mod.replace("/", "-") + "-" + file);
     }
