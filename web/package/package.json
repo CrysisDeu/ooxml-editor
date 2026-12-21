@@ -1,0 +1,12 @@
+{
+  "name": "@crysisdeu/ooxml-editor",
+  "version": "0.1.0-preview.1",
+  "description": "Embed a browser Office viewer and editor for Word DOCX, Excel XLSX and PowerPoint PPTX. Local rendering with WebAssembly.",
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts", "assets", "THIRD-PARTY-NOTICES.md", "licenses"],
+  "keywords": ["office-viewer", "docx-viewer", "xlsx-viewer", "pptx-viewer", "office-editor", "document-preview", "ooxml", "wasm"],
+  "repository": { "type": "git", "url": "git+https://github.com/CrysisDeu/ooxml-editor.git" }
+}

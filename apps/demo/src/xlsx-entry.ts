@@ -7,7 +7,7 @@ import { WorkerEngine, XlsxEditSession, REASON_TEXT, XlsxEditorUi, readWorkbook,
 import { openPackage } from "@ooxml-editor/opc-patch";
 import { mountFillHandle } from "./fill-handle.js";
 
-const wasmUrl = new URL("/ironcalc.wasm", location.href).href;
+const wasmUrl = new URL("./ironcalc.wasm", location.href).href;
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -20,7 +20,7 @@ export async function startXlsxEditor(o: { viewer: XlsxViewer; bytes: Uint8Array
   const params = new URLSearchParams(location.search);
   status("Loading the formula engine…");
   const engine = new WorkerEngine({
-    createWorker: () => new Worker(new URL("/xlsx-engine-worker.js", location.href), { type: "module" }),
+    createWorker: () => new Worker(new URL("./xlsx-engine-worker.js", location.href), { type: "module" }),
     wasmUrl,
     openTimeoutMs: Number(params.get("openTimeout") ?? 5000),
     callTimeoutMs: Number(params.get("callTimeout") ?? 3000),
@@ -77,7 +77,8 @@ export async function startXlsxEditor(o: { viewer: XlsxViewer; bytes: Uint8Array
     const xlsm = /\.xlsm$/i.test(o.fileName);
     a.href = URL.createObjectURL(new Blob([session.bytes.slice()], { type: xlsm ? "application/vnd.ms-excel.sheet.macroEnabled.12" : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
     a.download = o.fileName.replace(/\.xls[xm]$/i, "") + (xlsm ? ".edited.xlsm" : ".edited.xlsx");
-    a.click();
+    if (window.dispatchEvent(new CustomEvent("ooxml:save", { cancelable: true, detail: { name: a.download, bytes: session.bytes.slice() } }))) a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
   };
   const tool = <T extends HTMLElement>(id: string) => {
     const el = $<T>(id);

@@ -2,16 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>OOXML editor demo</title>
+<title>Office viewer and editor · DOCX, XLSX &amp; PPTX</title>
+<meta name="description" content="Open Word, Excel and PowerPoint documents in your browser. View or edit local files without a document server.">
+<meta name="referrer" content="no-referrer">
 <script type="importmap">
 { "imports": {
-  "@silurus/ooxml/pptx": "/vendor/ooxml/pptx.mjs",
-  "@silurus/ooxml/xlsx": "/vendor/ooxml/xlsx.mjs",
-  "@silurus/ooxml/docx": "/vendor/ooxml/docx.mjs",
-  "@silurus/ooxml/chart-ex": "/vendor/ooxml/chart-ex.mjs",
-  "@silurus/ooxml/three-d": "/vendor/ooxml/three-d.mjs",
-  "@silurus/ooxml/region-map": "/vendor/ooxml/region-map.mjs",
-  "@silurus/ooxml/tiff": "/vendor/ooxml/tiff.mjs"
+  "@silurus/ooxml/pptx": "./vendor/ooxml/pptx.mjs",
+  "@silurus/ooxml/xlsx": "./vendor/ooxml/xlsx.mjs",
+  "@silurus/ooxml/docx": "./vendor/ooxml/docx.mjs",
+  "@silurus/ooxml/chart-ex": "./vendor/ooxml/chart-ex.mjs",
+  "@silurus/ooxml/three-d": "./vendor/ooxml/three-d.mjs",
+  "@silurus/ooxml/region-map": "./vendor/ooxml/region-map.mjs",
+  "@silurus/ooxml/tiff": "./vendor/ooxml/tiff.mjs"
 } }
 </script>
 <style>
@@ -549,6 +551,6 @@
   body[data-format="xlsx"] [data-for]:not([data-for~="xlsx"]),
   body[data-format="docx"] [data-for]:not([data-for~="docx"]) { display: none !important; }
 </style>
-<script type="module" src="/main.js"></script>
+<script type="module" src="./main.js"></script>
 </body>
 </html>

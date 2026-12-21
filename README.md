@@ -1,18 +1,73 @@
-# ooxml-editor
+# OOXML Editor · DOCX, XLSX & PPTX viewer and editor
 
-View and edit Word, Excel and PowerPoint files (DOCX, XLSX, PPTX) in the browser, and save them without
-touching anything you did not edit.
+Preview and edit Word, Excel and PowerPoint files inside a web app. Documents open in the browser, so a user can review an AI-generated report, correct a spreadsheet or change a slide without uploading it to a conversion service.
 
-![The PPTX editor: a deck title with one word made italic and underlined, and a year typed after it](docs/images/pptx-text.png)
+**[Try the playground](https://crysisdeu.github.io/ooxml-editor/)** · [Embed in a web app](#embed-in-a-web-app) · [Run from source](#quick-start) · [Format support](#features) · [Save verification](#the-lossless-promise)
 
-Rendering comes from [`@silurus/ooxml`](https://ooxml.silurus.dev/) (MIT), pinned at `0.91.2` and used only
-through its public npm exports. Editing and saving are ours: we never re-serialize a part. A save replaces the
-bytes of the one element that changed and copies everything else as it was, and a round-trip harness checks
-every save against [the lossless rules](docs/lossless.md).
+| Try a sample | Preview | Edit |
+|---|---|---|
+| Word document | [DOCX viewer](https://crysisdeu.github.io/ooxml-editor/viewer/index.html?mode=view&file=samples/article.docx) | [Edit a document](https://crysisdeu.github.io/ooxml-editor/viewer/index.html?mode=edit&file=samples/article.docx) |
+| Excel workbook | [XLSX viewer](https://crysisdeu.github.io/ooxml-editor/viewer/index.html?mode=view&file=samples/chart.xlsx) | [Edit a spreadsheet](https://crysisdeu.github.io/ooxml-editor/viewer/index.html?mode=edit&file=samples/chart.xlsx) |
+| PowerPoint presentation | [PPTX viewer](https://crysisdeu.github.io/ooxml-editor/viewer/index.html?mode=view&file=samples/slides.pptx) | [Edit a slide](https://crysisdeu.github.io/ooxml-editor/viewer/index.html?mode=edit&file=samples/slides.pptx) |
 
-- [Features](#features): [PowerPoint](#powerpoint-pptx), [Word](#word-docx), [Excel](#excel-xlsx), [view-only mode](#view-only-mode)
-- [Quick start](#quick-start) · [Tests](#tests) · [The lossless promise](#the-lossless-promise) · [Packages](#packages)
-- [Contributing](CONTRIBUTING.md) · [Licence](#licence) · [Sample document credits](#sample-document-credits)
+![Editing text on a PowerPoint slide in the browser](docs/images/pptx-text.png)
+
+- **Local rendering.** The TypeScript UI uses [@silurus/ooxml](https://ooxml.silurus.dev/) for rendering and IronCalc for spreadsheet recalculation. The browser loads WebAssembly, fonts and workers from static assets. No Python, Office installation or document backend is required.
+- **On-demand editing.** Read-only previews skip the editor modules. Editable views support downloading the result or handing it back to your app.
+- **Targeted saves.** The editors patch XML ranges and preserve untouched package parts byte for byte. The [round-trip test harness](docs/lossless.md) checks the scope of edits offline. Font substitutions and unsupported features can still affect rendering.
+
+## Embed in a web app
+
+The [browser package](https://crysisdeu.github.io/ooxml-editor/ooxml-editor.tgz) is an npm-compatible tarball served by GitHub Pages. You can also build it with `npm run build:web` after `npm ci` and install `dist/pages/ooxml-editor.tgz`. Use a versioned copy for reproducible deployments.
+
+```sh
+npm install https://crysisdeu.github.io/ooxml-editor/ooxml-editor.tgz
+# Copy into a new static directory. Repeat this step after upgrades.
+mkdir -p public/office
+cp -R node_modules/@crysisdeu/ooxml-editor/assets/. public/office/
+```
+
+Add `<div id="preview" style="height:75vh"></div>` to your page.
+
+```js
+import { mountOffice } from "@crysisdeu/ooxml-editor";
+
+const preview = mountOffice(document.querySelector("#preview"), {
+  file: "/files/report.docx",
+  mode: "view",
+});
+// Call preview.destroy() when the view unmounts.
+```
+
+### Edit a file returned by an AI agent
+
+Pass a browser File or a Blob with its original filename. The integration uses a same-origin iframe and revokes its temporary object URL when destroyed.
+
+```js
+import { mountOffice } from "@crysisdeu/ooxml-editor";
+
+export function reviewDraft(container, blob, saveDraft) {
+  return mountOffice(container, {
+    file: blob,
+    name: "proposal.pptx",
+    mode: "edit",
+    onSave: (bytes, name) => saveDraft(new File([bytes], name)),
+  });
+}
+```
+
+Omit `onSave` to download the edited file. With a callback, your app handles storage, errors and confirmation. Excel sends the workbook on **Download**. For a custom static path, set `assets: "/my-app/office/"`. For URLs with access tokens, fetch them in the host and pass a Blob. Use a separate origin for untrusted files and a plain iframe without same-origin callbacks.
+
+### Plain HTML
+
+With the assets served at `/office/`, no JavaScript wrapper is needed. Encode the file URL with `encodeURIComponent` when constructing the query. URLs must be fetchable from the viewer origin.
+
+```html
+<iframe title="Quarterly report" src="/office/index.html?mode=view&file=/files/report.docx"
+        width="100%" height="800"></iframe>
+```
+
+Static hosting needs JavaScript MIME types for `.mjs` and `.js` and `application/wasm` for `.wasm`. Opening `index.html` directly via `file://` is unsupported.
 
 The screenshots below are full-page captures of the demo app (`npm run demo`) at 1400 px wide, made on free
 templates from SlidesCarnival (CC BY 4.0, see [Sample document credits](#sample-document-credits)); every one
@@ -71,27 +126,15 @@ Add `?mode=view` to the demo address: it loads no editor code and shows the file
 |---|---|---|
 | ![A consulting deck in view-only mode](docs/images/pptx-view.png) | ![A multi-page quarterly report in view-only mode](docs/images/docx-view.png) | ![A campaign report workbook in view-only mode](docs/images/xlsx-view.png) |
 
-To embed the viewer, serve `apps/demo/dist` (after `npm run build`) from the same origin as your files and point
-an iframe at it; `?file=` takes a URL the page can `fetch`:
-
-```html
-<iframe src="/ooxml/index.html?mode=view&file=/files/report.docx" width="100%" height="800"></iframe>
-```
-
-Or use the rendering library directly, as the demo does:
-
-```js
-import { PptxPresentation } from "@silurus/ooxml/pptx";
-
-const pres = await PptxPresentation.load(await (await fetch("/files/deck.pptx")).arrayBuffer());
-await pres.renderSlide(document.querySelector("canvas"), 0, { width: 960, dpr: devicePixelRatio });
-```
+See [Plain HTML](#plain-html) for a static iframe embed.
 
 ## Quick start
 
 Needs Node.js 24 (tested with 24.19) and npm.
 
 ```bash
+git clone https://github.com/CrysisDeu/ooxml-editor.git
+cd ooxml-editor
 npm ci                  # also applies the small fixes in scripts/patch-ooxml.mjs to @silurus/ooxml
 npm run build
 npm run demo            # http://127.0.0.1:8780/ (PORT=0 picks a free port)
@@ -99,6 +142,10 @@ npm run demo            # http://127.0.0.1:8780/ (PORT=0 picks a free port)
 
 Open a `.pptx`, `.xlsx` or `.docx` file with **Open**. The server binds 127.0.0.1 only and files stay in the
 browser. For an XLSX file, press **Edit workbook** to start editing.
+
+To build the full site and npm tarball, use `npm run build:web`. The standalone viewer is in
+`apps/demo/dist/` and the Pages site is in `dist/pages/`. Run `OOXML_CHROMIUM=/path/to/chrome npm run test:web`
+to check all three formats at a nested URL. See [deployment notes](web/DEPLOY.md).
 
 ## Tests
 

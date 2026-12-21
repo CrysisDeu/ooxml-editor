@@ -753,8 +753,18 @@ function thumb(i: number): HTMLElement {
 const ready = (async () => {
   const url = params.get("file");
   if (!url) return;
-  const name = decodeURIComponent(url.split("/").pop() ?? "file");
-  const bytes = new Uint8Array(await (await fetch(url)).arrayBuffer());
+  let name: string;
+  let bytes: Uint8Array;
+  try {
+    const source = new URL(url, location.href);
+    name = params.get("name") || decodeURIComponent(source.pathname.split("/").pop() || "file");
+    const response = await fetch(source);
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    bytes = new Uint8Array(await response.arrayBuffer());
+  } catch (error) {
+    status(`Cannot load file: ${error instanceof Error ? error.message : String(error)}`, "error");
+    return;
+  }
   await openBytes(bytes, name);
   if (XLSX.test(name) && xlsxViewer && params.get("mode") === "edit") await enterXlsxEdit();
 })();
@@ -842,9 +852,10 @@ $("save").addEventListener("click", async () => {
   const ext = /\.(pptx|pptm|ppsx|ppsm|potx|potm)$/i.exec(fileName)?.[1]?.toLowerCase() ?? "pptx";
   a.href = URL.createObjectURL(new Blob([bytes.slice().buffer], { type: PPTX_MIME[ext] }));
   a.download = fileName.replace(/\.(pptx|pptm|ppsx|ppsm|potx|potm)$/i, "") + ".edited." + ext;
-  a.click();
+  const downloaded = window.dispatchEvent(new CustomEvent("ooxml:save", { cancelable: true, detail: { name: a.download, bytes: bytes.slice() } }));
+  if (downloaded) a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
-  status(`saved ${a.download}`);
+  status(downloaded ? `saved ${a.download}` : "Sent to host app");
 });
 
 async function saveDocx(): Promise<void> {
@@ -854,9 +865,10 @@ async function saveDocx(): Promise<void> {
   const docm = /\.docm$/i.test(fileName);
   a.href = URL.createObjectURL(new Blob([bytes.slice().buffer], { type: docm ? "application/vnd.ms-word.document.macroEnabled.12" : "application/vnd.openxmlformats-officedocument.wordprocessingml.document" }));
   a.download = fileName.replace(/\.doc[xm]$/i, "") + (docm ? ".edited.docm" : ".edited.docx");
-  a.click();
+  const downloaded = window.dispatchEvent(new CustomEvent("ooxml:save", { cancelable: true, detail: { name: a.download, bytes: bytes.slice() } }));
+  if (downloaded) a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
-  status(`saved ${a.download}`);
+  status(downloaded ? `saved ${a.download}` : "Sent to host app");
 }
 
 /*

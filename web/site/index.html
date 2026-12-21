@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOCX, XLSX &amp; PPTX viewer and editor for the browser | OOXML Editor</title>
+<meta name="description" content="Embed Word, Excel and PowerPoint previews in your web app. Open and edit Office files locally in the browser with TypeScript and WebAssembly. Try all three formats.">
+<link rel="canonical" href="https://crysisdeu.github.io/ooxml-editor/">
+<meta property="og:title" content="OOXML Editor · Office previews for web apps">
+<meta property="og:description" content="View and edit DOCX, XLSX and PPTX in your browser. Keep documents on the device.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://crysisdeu.github.io/ooxml-editor/">
+<meta property="og:image" content="https://crysisdeu.github.io/ooxml-editor/pptx-text.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./mark.svg">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./site.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="./mark.svg" width="32" height="32" alt="">OOXML Editor</a>
+<nav><a href="#embed">Embed</a><a href="https://github.com/CrysisDeu/ooxml-editor">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div class="copy">
+<p class="eyebrow">Open source &nbsp; / &nbsp; MIT</p>
+<h1>Office files,<br>inside your app.</h1>
+<p>Preview and edit Word, Excel and PowerPoint files right in the browser. Let people refine an AI draft or review an attachment without leaving your app.</p>
+<div class="actions"><label class="primary">Open a file <span>↑</span><input type="file" id="local" accept=".docx,.xlsx,.pptx"></label><a class="outline" href="#embed">Get the code</a></div>
+<small>Or drop a DOCX, XLSX or PPTX here. Your file stays on this device.</small>
+<p role="status" id="message"></p>
+</div>
+<div class="examples">
+<div class="switch" aria-label="Choose example format">
+<button data-key="docx" aria-pressed="false">Word</button>
+<button data-key="xlsx" aria-pressed="false">Excel</button>
+<button data-key="pptx" aria-pressed="true">PowerPoint</button>
+</div>
+<div class="shot"><img id="shot" src="./pptx-text.png" alt="A PowerPoint title edited in the browser" width="1400" height="900"></div>
+<div class="links"><a id="view" href="./viewer/index.html?mode=view&amp;file=samples/slides.pptx">View sample ↗</a><a id="edit" href="./viewer/index.html?mode=edit&amp;file=samples/slides.pptx">Edit sample ↗</a></div>
+</div>
+</section>
+<section id="embed">
+<div><p class="eyebrow">Developer quick start</p>
+<h2>From file to preview</h2>
+<p>Install the browser package and copy its assets into your app’s public directory. Serve them from the same origin. No document server required.</p>
+<a href="./ooxml-editor.tgz" download>Download npm package ↓</a>
+</div>
+<div class="code">
+<pre><code>npm i https://crysisdeu.github.io/ooxml-editor/ooxml-editor.tgz
+mkdir -p public/office
+cp -R node_modules/@crysisdeu/ooxml-editor/assets/. public/office/</code></pre>
+<pre><code>import { mountOffice } from "@crysisdeu/ooxml-editor";
+
+const preview = mountOffice(document.querySelector("#preview"), {
+  file: "/reports/quarterly.xlsx",
+  mode: "view",
+});</code></pre>
+<p>Give the container a height. For a local document, pass a File. For an agent response, pass a Blob and a name with the extension. <a href="https://github.com/CrysisDeu/ooxml-editor#embed-in-a-web-app">See examples ↗</a></p>
+</div>
+</section>
+<section class="details"><h2>What happens when you save?</h2><p>The editor patches the parts you changed and preserves untouched parts byte for byte. Rendering can vary with fonts and document features. <a href="https://github.com/CrysisDeu/ooxml-editor/blob/main/docs/lossless.md">Read the verification rules and limits ↗</a></p></section>
+</main>
+<footer><a href="https://github.com/CrysisDeu/ooxml-editor#sample-document-credits">Screenshots · SlidesCarnival (CC BY 4.0)</a><a href="./viewer/samples/NOTICE.md">Sample credits</a><a href="./THIRD-PARTY-NOTICES.md">Licenses</a></footer>
+<dialog><div class="bar"><strong id="filename"></strong><button id="close">Close ×</button></div><div id="preview"></div></dialog>
+</body></html>
