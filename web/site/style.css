@@ -61,3 +61,8 @@ footer{gap:12px}
 .files small,#saved{margin-left:auto}
 #saved{font-size:14px;color:#00774c}
 @media(max-width:500px){.files button{gap:7px;padding:18px 11px}.files small{font-size:11px}.bar{gap:6px}}
+.code-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 9px;font-size:14px}
+.code-head .switch{margin:0}
+.code-head button{font-size:13px;padding:7px 12px}
+.code-head+.code-head,.code pre+.code-head{margin-top:20px}
+footer span a{font-weight:650;color:var(--blue)}

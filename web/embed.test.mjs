@@ -20,7 +20,7 @@ test("nested paths and a signed source URL stay intact", () => {
 });
 test("local bytes, save and cleanup", async () => {
   let saved;
-  const { frame, destroy } = mountOffice(host, { file: new Blob(["hello"]), name: "演示.pptx",
+  const { frame, destroy } = mountOffice(host, { assets: "/office/", file: new Blob(["hello"]), name: "演示.pptx",
     mode: "edit", onSave: (bytes, name) => { saved = [bytes[0], name]; } });
   const params = new URL(frame.src).searchParams;
   assert.equal(params.get("name"), "演示.pptx");
@@ -46,7 +46,7 @@ test("Electron renderer can pass an exact byte slice using its app origin", asyn
   try {
     globalThis.location = new URL("app://workspace/home.html");
     document.baseURI = location.href;
-    const doc = mountOffice(host, { name: "budget.xlsx", file: Uint8Array.of(9, 1, 2, 8).subarray(1, 3) });
+    const doc = mountOffice(host, { assets: "/office/", name: "budget.xlsx", file: Uint8Array.of(9, 1, 2, 8).subarray(1, 3) });
     const url = new URL(doc.frame.src);
     assert.equal(url.host, "workspace");
     assert.equal(url.searchParams.get("embedded"), "1");
@@ -61,7 +61,7 @@ test("Electron renderer can pass an exact byte slice using its app origin", asyn
 test("save conflicts and failed writes are reported to the host", async () => {
   let reject, writes = 0;
   const errors = [];
-  const doc = mountOffice(host, { file: "/private/1", name: "team.docx", mode: "edit",
+  const doc = mountOffice(host, { assets: "/office/", file: "/private/1", name: "team.docx", mode: "edit",
     onSave: () => { writes++; return new Promise((_, fail) => { reject = fail; }); },
     onError: err => errors.push(err.message) });
   doc.frame.dispatchEvent(new Event("load"));

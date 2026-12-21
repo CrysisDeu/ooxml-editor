@@ -8,7 +8,7 @@
  * pressed, or at once with `?mode=edit` (the XLSX editor also starts the
  * IronCalc worker, which is heavier).
  */
-import { PptxPresentation } from "@silurus/ooxml/pptx";
+import type { PptxPresentation } from "@silurus/ooxml/pptx";
 import type { XlsxViewer } from "@silurus/ooxml/xlsx";
 import type { DocxDocument } from "@silurus/ooxml/docx";
 import type { DocxEditor, DocxHost, EditorState as DocxState } from "@ooxml-editor/docx-editor";
@@ -19,7 +19,7 @@ import { mountFormulaBar, type FormulaSource } from "./fbar.js";
 import { attachDom, DOCX_READS, InputRecorder, PPTX_READS, type DocxLayoutPara } from "@ooxml-editor/input-recorder";
 
 const WIDTH = 960;
-const params = new URLSearchParams(location.search);
+const params = new URLSearchParams(location.href === "about:srcdoc" ? window.frameElement?.getAttribute("data-office") ?? "" : location.search);
 const viewOnly = params.get("mode") === "view";
 /** DOCX `?changes=show`: draw tracked changes (insertions and struck-through deletions) instead of the final text. */
 let showChanges = params.get("changes") === "show";
@@ -167,6 +167,7 @@ const host: ViewerHost = {
     return pres!;
   },
   async show(bytes, opts) {
+    const { PptxPresentation } = await import("@silurus/ooxml/pptx");
     const p = await PptxPresentation.load(bytes);
     if (shown && shown !== pres) shown.destroy();
     if (!opts?.temporary) {

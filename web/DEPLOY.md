@@ -24,8 +24,8 @@ It stops if an existing site uses a different publishing source. It never pushes
 
 ## Versioned installs
 
-The first preview is published only on a push to main whose commit message
-contains `[release v0.1.0-preview.1]`. The release job checks the package version
+The second preview is published only on a push to main whose commit message
+contains `[release v0.1.0-preview.2]`. The release job checks the package version
 and uses the same tarball that passed the build. It never overwrites an existing release.
 For future releases, update the version, workflow marker and install URLs together.
 The Pages download tracks main. Neither workflow publishes to the npm registry.

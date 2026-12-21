@@ -60,3 +60,28 @@ for (const row of document.querySelectorAll("[data-drive]")) {
     }
   };
 }
+
+let snippet = "react";
+const tabs = document.querySelectorAll("[data-code]");
+for (const tab of tabs) tab.onclick = () => {
+  snippet = tab.dataset.code;
+  for (const t of tabs) {
+    const selected = t === tab;
+    t.setAttribute("aria-pressed", String(selected));
+    $(t.dataset.code).hidden = !selected;
+  }
+};
+for (const button of document.querySelectorAll("[data-copy]")) button.onclick = async () => {
+  const code = $(button.dataset.copy === "snippet" ? snippet : "install");
+  try {
+    await navigator.clipboard.writeText(code.textContent);
+    button.textContent = "Copied";
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(code);
+    window.getSelection().removeAllRanges();
+    window.getSelection().addRange(range);
+    button.textContent = "Selected";
+  }
+  setTimeout(() => { button.textContent = "Copy"; }, 1800);
+};

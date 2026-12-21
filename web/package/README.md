@@ -1,13 +1,15 @@
-# Office viewer and editor for web and Electron apps
+# OOXML Editor for Web and Electron
 
-Install the .tgz with npm, then copy the entire assets directory into your static public folder.
-Serve the files over HTTP(S) or a registered, standard Electron app protocol with JavaScript MIME types for .js and .mjs, and application/wasm for .wasm.
-The app runs locally in an iframe on your origin. No Office installation, Python, or conversion service is required.
+Open a DOCX, XLSX or PPTX file with React or JavaScript. The default import includes the runtime. There is no manual asset copy.
 
-```sh
-mkdir -p public/office
-cp -R node_modules/@crysisdeu/ooxml-editor/assets/. public/office/
+```jsx
+import { OfficeEditor, OfficeViewer } from "@crysisdeu/ooxml-editor/react";
+
+<OfficeViewer file={file} />
+<OfficeEditor file={file} onSave={bytes => drive.write(id, bytes)} />
 ```
+
+React 18+ is optional. In plain JavaScript, give the container a height and use the browser entry.
 
 ```js
 import { mountOffice } from "@crysisdeu/ooxml-editor";
@@ -19,7 +21,7 @@ const viewer = mountOffice(document.querySelector("#preview"), {
 // Call viewer.destroy() when you remove the preview.
 ```
 
-Set a height on the container, for example 75vh. Set assets to your own base path if needed.
+For explicit static hosting only, serve the included assets/ directory from your app and set assets to its same-origin URL.
 Use mode "edit" for editing. Pass onSave(bytes, name) to handle the Save / Download action
 instead of the default browser download. For Excel it returns the current workbook on Download.
 Handle errors and confirmation of durable storage in your app.
@@ -37,3 +39,6 @@ Use only trusted documents on your application origin. For untrusted documents i
 viewer on a dedicated origin and use a plain iframe without the same-origin callback.
 
 [Source and format limits](https://github.com/CrysisDeu/ooxml-editor)
+
+
+Rendering is provided by [Yuki Yokotani’s office-open-xml-viewer](https://github.com/yukiyokotani/office-open-xml-viewer) via @silurus/ooxml (MIT). See THIRD-PARTY-NOTICES.md and licenses/ for details.
