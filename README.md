@@ -1,8 +1,8 @@
 # OOXML Editor · DOCX, XLSX & PPTX viewer and editor
 
-Preview and edit Word, Excel and PowerPoint files inside a web app. Documents open in the browser, so a user can review an AI-generated report, correct a spreadsheet or change a slide without uploading it to a conversion service.
+Add Word, Excel and PowerPoint editing to a web or Electron app. Open a document from a cloud drive, local file manager or AI workspace, let the user edit in place and save the updated bytes back through your own storage API.
 
-**[Try the playground](https://crysisdeu.github.io/ooxml-editor/)** · [Embed in a web app](#embed-in-a-web-app) · [Run from source](#quick-start) · [Format support](#features) · [Save verification](#the-lossless-promise)
+**[Try the playground](https://crysisdeu.github.io/ooxml-editor/)** · [Web](#embed-in-a-web-app) · [Cloud drive](#edit-a-cloud-drive-file-and-save-it-back) · [Electron](#embed-in-electron) · [Run from source](#quick-start) · [Format support](#features) · [Save verification](#the-lossless-promise)
 
 | Try a sample | Preview | Edit |
 |---|---|---|
@@ -18,10 +18,10 @@ Preview and edit Word, Excel and PowerPoint files inside a web app. Documents op
 
 ## Embed in a web app
 
-The [browser package](https://crysisdeu.github.io/ooxml-editor/ooxml-editor.tgz) is an npm-compatible tarball served by GitHub Pages. You can also build it with `npm run build:web` after `npm ci` and install `dist/pages/ooxml-editor.tgz`. Use a versioned copy for reproducible deployments.
+Install the versioned [preview package](https://github.com/CrysisDeu/ooxml-editor/releases/tag/v0.1.0-preview.1) from GitHub Releases. For a local build, run `npm ci && npm run build:web` in this repository and install `dist/pages/ooxml-editor.tgz` in your app.
 
 ```sh
-npm install https://crysisdeu.github.io/ooxml-editor/ooxml-editor.tgz
+npm install https://github.com/CrysisDeu/ooxml-editor/releases/download/v0.1.0-preview.1/ooxml-editor.tgz
 # Copy into a new static directory. Repeat this step after upgrades.
 mkdir -p public/office
 cp -R node_modules/@crysisdeu/ooxml-editor/assets/. public/office/
@@ -39,24 +39,47 @@ const preview = mountOffice(document.querySelector("#preview"), {
 // Call preview.destroy() when the view unmounts.
 ```
 
-### Edit a file returned by an AI agent
+### Edit a cloud drive file and save it back
 
-Pass a browser File or a Blob with its original filename. The integration uses a same-origin iframe and revokes its temporary object URL when destroyed.
+Keep credentials, permissions and version checks in your app. Fetch the file once and pass its bytes to the editor. Capture the original ID when mounting so that changing the selection in the drive cannot redirect a save to a different file.
 
 ```js
 import { mountOffice } from "@crysisdeu/ooxml-editor";
 
-export function reviewDraft(container, blob, saveDraft) {
+// Your storage adapter returns { bytes, version } and supports conditional writes.
+export async function openDriveFile(container, drive, { id, name, canEdit }, showError) {
+  const current = await drive.read(id);
+  let version = current.version;
   return mountOffice(container, {
-    file: blob,
-    name: "proposal.pptx",
-    mode: "edit",
-    onSave: (bytes, name) => saveDraft(new File([bytes], name)),
+    name,                            // e.g. "Budget.xlsx"
+    file: current.bytes,             // Blob, Uint8Array or ArrayBuffer
+    mode: canEdit ? "edit" : "view",
+    async onSave(bytes) {
+      const saved = await drive.write(id, bytes, { ifMatch: version });
+      version = saved.version;
+    },
+    onError: showError,
   });
 }
 ```
 
-Omit `onSave` to download the edited file. With a callback, your app handles storage, errors and confirmation. Excel sends the workbook on **Download**. For a custom static path, set `assets: "/my-app/office/"`. For URLs with access tokens, fetch them in the host and pass a Blob. Use a separate origin for untrusted files and a plain iframe without same-origin callbacks.
+The host must enforce permissions and reject stale writes. Show a conflict or retry action if a save fails. Check `editor.saving` before navigating away. While a write is pending, another save triggers `onError`. A successful write does not include edits made after Save was pressed. Remount the editor to open a different file.
+
+### Embed in Electron
+
+Run the [desktop example](web/electron.cjs) after building the site with `npm run build:web`:
+
+```sh
+npx --yes --package=electron@45.8.2 electron web/electron.cjs
+```
+
+The example serves bundled assets through a [registered app protocol](https://www.electronjs.org/docs/latest/api/protocol), with no localhost server. Keep the renderer sandboxed. For a desktop file manager, expose a narrow, permission-checked storage API through a [preload bridge](https://www.electronjs.org/docs/latest/tutorial/context-isolation). Use the same adapter as the drive example and pass bytes instead of filesystem paths.
+
+### Local files and AI drafts
+
+Pass a browser File directly or a Blob with a name such as `proposal.pptx`. The helper mounts a same-origin iframe and releases its temporary URL on `destroy()`. Omit `onSave` to download a copy. With a callback, your app handles storage, errors and confirmation. Excel sends bytes when the user presses its Save button.
+
+Set `assets: "/my-app/office/"` for a custom path. Fetch private URLs in the host and pass bytes to keep access tokens out of the frame address. Serve untrusted files on an isolated origin using a plain iframe without same-origin callbacks.
 
 ### Plain HTML
 

@@ -24,7 +24,9 @@ jobs:
       - name: Test the packaged desktop viewer in Electron
         run: |
           npm install --prefix "$RUNNER_TEMP/desktop" --no-audit --no-fund --save-exact electron@45.8.2
-          export ELECTRON_PATH="$(node -p 'require(process.env.RUNNER_TEMP + "/desktop/node_modules/electron")')"
+          node -e 'require(process.env.RUNNER_TEMP + "/desktop/node_modules/electron")'
+          export ELECTRON_PATH="$RUNNER_TEMP/desktop/node_modules/electron/dist/electron"
+          test -x "$ELECTRON_PATH"
           xvfb-run -a node web/electron-smoke.mjs
       - uses: actions/upload-artifact@v4
         with:
@@ -50,6 +52,14 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deploy
+      - name: Check public page and viewer
+        env:
+          SITE_URL: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          curl --retry 5 --retry-all-errors -fsSL "${SITE_URL%/}/" -o /tmp/playground.html
+          grep -q 'Try a sample drive' /tmp/playground.html
+          curl --retry 5 --retry-all-errors -fsSL "${SITE_URL%/}/viewer/index.html" -o /tmp/viewer.html
+          grep -q 'vendor/ooxml' /tmp/viewer.html
   preview:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[release v0.1.0-preview.1]')
     needs: build
@@ -69,3 +79,12 @@ jobs:
           gh release create "$tag" ooxml-editor.tgz --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease \
             --title 'OOXML Editor 0.1.0 preview · Web and Electron' \
             --notes 'Open, edit and save DOCX, XLSX and PPTX inside web and Electron apps. The host owns storage and access control. Install the attached tarball with npm and copy its assets as shown in the README. This preview has limited format coverage. Test with copies of your documents.'
+
+      - name: Check npm install from the public release URL
+        run: |
+          mkdir -p "$RUNNER_TEMP/consumer"
+          cd "$RUNNER_TEMP/consumer"
+          npm init -y >/dev/null
+          npm install --no-audit --no-fund --ignore-scripts "https://github.com/$GITHUB_REPOSITORY/releases/download/v0.1.0-preview.1/ooxml-editor.tgz"
+          node --input-type=module -e 'import { mountOffice } from "@crysisdeu/ooxml-editor"; if (typeof mountOffice !== "function") process.exit(1)'
+          test -s node_modules/@crysisdeu/ooxml-editor/assets/ironcalc.wasm
