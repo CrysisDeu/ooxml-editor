@@ -22,6 +22,13 @@ test("check each channel independently and compare version numbers numerically",
   assert.ok(shouldPublish(metadata, "1.0.0", "hash"));
 });
 
+test("the first stable release can replace the initial preview on latest", () => {
+  const metadata = { "dist-tags": { latest: "0.1.0-preview.2", preview: "0.1.0-preview.2" }, versions: {} };
+  assert.ok(shouldPublish(metadata, "0.1.0", "hash"));
+  assert.ok(shouldPublish(metadata, "0.1.0-preview.3", "hash"));
+  assert.throws(() => shouldPublish(metadata, "0.0.9", "hash"));
+});
+
 test("allow retries only for identical npm tarballs", () => {
   const metadata = { versions: { "1.0.0": { dist: { integrity: "hash" } } } };
   assert.equal(shouldPublish(metadata, "1.0.0", "hash"), false);

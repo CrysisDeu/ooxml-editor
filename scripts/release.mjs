@@ -21,8 +21,13 @@ export function shouldPublish(metadata, version, integrity) {
   const current = metadata["dist-tags"][channel];
   // npm can leave a placeholder on latest until the first stable release.
   if (current && current !== "0.0.0-stage") {
-    assert.equal(release("v" + current).channel, channel);
-    const parts = v => v.split(/\.|-preview\./).map(Number);
+    // npm can assign the first preview to both latest and preview.
+    const parts = v => {
+      const parsed = release("v" + v);
+      const values = v.split(/\.|-preview\./).map(Number);
+      if (parsed.channel === "latest") values.push(Infinity);
+      return values;
+    };
     const previous = parts(current);
     const diff = parts(version).map((n, i) => n - previous[i]).find(n => n !== 0);
     assert(diff > 0, "Refusing to move " + channel + " backwards from " + current);

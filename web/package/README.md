@@ -2,6 +2,10 @@
 
 Open a DOCX, XLSX or PPTX file with React or JavaScript. The default import includes the runtime. There is no manual asset copy.
 
+```sh
+npm install @crysisdeu/ooxml-editor@preview
+```
+
 ```jsx
 import { OfficeEditor, OfficeViewer } from "@crysisdeu/ooxml-editor/react";
 

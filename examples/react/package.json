@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": { "dev": "vite", "build": "vite build" },
   "dependencies": {
-    "@crysisdeu/ooxml-editor": "https://github.com/CrysisDeu/ooxml-editor/releases/download/v0.1.0-preview.2/ooxml-editor.tgz",
+    "@crysisdeu/ooxml-editor": "preview",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
