@@ -8,7 +8,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 14
     steps:
       - uses: actions/setup-node@v6
         with:
@@ -20,24 +20,35 @@ jobs:
           tar -xOf office.tgz package/package.json | jq -e '.name == "@crysisdeu/ooxml-editor" and .version == "0.1.0-preview.2"'
           tar -tzf office.tgz | grep -E 'licenses/@silurus|THIRD-PARTY-NOTICES|^package/(react|index)\.(js|d.ts)$'
           echo "Local integrity: sha512-$(openssl dgst -sha512 -binary office.tgz | openssl base64 -A)"
-      - name: Check npm registry and compare with GitHub
+      - name: Wait for npm scanning and verify the published bytes
+        env:
+          VERSION: 0.1.0-preview.2
+          INTEGRITY: sha512-XOHQYGmg84Eo9tNctSGE/vrPs5eVjz8Q8o8lbIS4TjJ4Ef5ZgDJHBndPUhzDjz6HEapPBDs+hTc/aT3QjoQwWg==
         run: |
-          for key in '@crysisdeu%2fooxml-editor' '@crysisdeu%2Fooxml-editor' '@crysisdeu/ooxml-editor/0.1.0-preview.2' '@crysisdeu/ooxml-editor/-/ooxml-editor-0.1.0-preview.2.tgz'; do
-            code=$(curl --retry 3 -sSL -w '%{http_code}' -o result "https://registry.npmjs.org/$key")
-            echo "$key $code"
-            if [[ "$key" == *.tgz && "$code" == 200 ]]; then sha256sum result; else jq '{name,version,error,"dist-tags"}' result || true; fi
+          for attempt in {1..22}; do
+            if curl --max-time 10 -fsS 'https://registry.npmjs.org/@crysisdeu%2fooxml-editor' -o registry.json &&
+               jq -e '.versions[env.VERSION]' registry.json >/dev/null; then
+              jq -e '.versions[env.VERSION].dist.integrity == env.INTEGRITY' registry.json
+              exit 0
+            fi
+            sleep 30
           done
-          npm view @crysisdeu/ooxml-editor@preview dist-tags --json
-          test "$(npm view @crysisdeu/ooxml-editor@preview dist.integrity)" = "sha512-$(openssl dgst -sha512 -binary office.tgz | openssl base64 -A)"
-      - name: Fresh JavaScript and React imports
+          echo "::error::Package still unavailable. Check npm status and rerun failed jobs."
+          exit 1
+      - name: Verify public JavaScript and React imports
+        env:
+          VERSION: 0.1.0-preview.2
+          INTEGRITY: sha512-XOHQYGmg84Eo9tNctSGE/vrPs5eVjz8Q8o8lbIS4TjJ4Ef5ZgDJHBndPUhzDjz6HEapPBDs+hTc/aT3QjoQwWg==
         run: |
+          npm view @crysisdeu/ooxml-editor@preview dist-tags --json
           npm init -y >/dev/null
-          npm i --ignore-scripts --no-audit --no-fund @crysisdeu/ooxml-editor@preview react@19
+          npm i --ignore-scripts --no-audit --no-fund "@crysisdeu/ooxml-editor@preview" react@19
+          jq -e '.packages["node_modules/@crysisdeu/ooxml-editor"].integrity == env.INTEGRITY' package-lock.json
+          test -s node_modules/@crysisdeu/ooxml-editor/assets/ironcalc.wasm
           node --input-type=module <<'NODE'
           import { mountOffice } from "@crysisdeu/ooxml-editor";
           import { OfficeEditor, OfficeViewer } from "@crysisdeu/ooxml-editor/react";
-          for(const item of [mountOffice, OfficeEditor, OfficeViewer]) {
-            if (typeof item !== "function") throw Error("Missing entry");
-            console.log("Verified", item.name);
+          for (const entry of [mountOffice, OfficeEditor, OfficeViewer]) {
+            if (typeof entry !== "function") throw Error("Missing entry point");
           }
           NODE
