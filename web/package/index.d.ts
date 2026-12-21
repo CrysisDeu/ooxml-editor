@@ -1,5 +1,5 @@
 export interface OfficeOptions {
-  /** Same-origin directory with the contents of assets/. Defaults to /office/. */
+  /** Optional same-origin static directory. Omit to load the bundled runtime automatically. */
   assets?: string | URL;
   file?: string | URL | File | Blob | ArrayBuffer | Uint8Array;
   /** Supply the extension for a Blob or a URL without a file name. */

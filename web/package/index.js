@@ -1,7 +1,7 @@
 /** Embed Office assets served from the same origin as the web or Electron app. */
-export function mountOffice(container, { assets = "/office/", file, name, mode = "view", onSave, onError } = {}) {
+export function mountOffice(container, { assets, file, name, mode = "view", onSave, onError } = {}) {
   if (!["view", "edit"].includes(mode)) throw new TypeError("Expected view or edit");
-  const base = new URL(assets, document.baseURI);
+  const base = new URL(assets ?? "./", document.baseURI);
   // Chromium knows the app's registered Electron scheme. Compare protocol and
   // host explicitly since URL.origin may be "null" for non-HTTP schemes.
   if (!base.host || base.protocol === "file:" || base.protocol !== location.protocol ||
@@ -27,6 +27,7 @@ export function mountOffice(container, { assets = "/office/", file, name, mode =
   frame.title = name || "Office document";
   frame.style.cssText = "display:block;width:100%;height:100%;border:0";
   frame.referrerPolicy = "no-referrer";
+  const runtimeUrls = [];
   let disposed = false;
   let writing = false;
   async function save(event) {
@@ -47,12 +48,23 @@ export function mountOffice(container, { assets = "/office/", file, name, mode =
     }
   }
   function attach() {
-    if (!disposed && frame.contentWindow.location.href === url.href) {
+    if (!disposed && frame.contentWindow.location.href === (assets ? url.href : "about:srcdoc")) {
       frame.contentWindow.addEventListener("ooxml:save", save);
     }
   }
   if (onSave) frame.addEventListener("load", attach);
-  frame.src = url.href;
+  if (assets) frame.src = url.href;
+  else {
+    frame.srcdoc = '<p style="font:14px system-ui;color:#53647b">Loading Office viewer…</p>';
+    import("./runtime.js").then(({ prepareFrame }) =>
+      prepareFrame(frame, url.searchParams, runtimeUrls, () => !disposed)
+    ).catch(error => {
+      if (disposed) return;
+      frame.srcdoc = "<p>Could not load the Office viewer.</p>";
+      if (onError) onError(error);
+      else console.error(error);
+    });
+  }
   container.appendChild(frame);
   return {
     frame,
@@ -63,6 +75,7 @@ export function mountOffice(container, { assets = "/office/", file, name, mode =
       frame.removeEventListener("load", attach);
       frame.remove();
       if (blob) URL.revokeObjectURL(blob);
+      for (const url of runtimeUrls) URL.revokeObjectURL(url);
     },
   };
 }

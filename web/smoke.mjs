@@ -68,5 +68,6 @@ try {
   assert.deepEqual(failures, []);
 } finally {
   await browser?.close();
+  server.closeAllConnections();
   server.close();
 }

@@ -1,12 +1,57 @@
 {
   "name": "@crysisdeu/ooxml-editor",
-  "version": "0.1.0-preview.1",
+  "version": "0.1.0-preview.2",
   "description": "View and edit Word DOCX, Excel XLSX and PowerPoint PPTX in web and Electron apps. Load files from your storage and save changes through your own API.",
   "license": "MIT",
   "type": "module",
-  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./react": {
+      "types": "./react.d.ts",
+      "default": "./react.js"
+    }
+  },
   "types": "./index.d.ts",
-  "files": ["index.js", "index.d.ts", "assets", "THIRD-PARTY-NOTICES.md", "licenses"],
-  "keywords": ["office-viewer", "docx-viewer", "xlsx-viewer", "pptx-viewer", "office-editor", "document-preview", "ooxml", "wasm", "electron", "cloud-storage", "file-manager"],
-  "repository": { "type": "git", "url": "git+https://github.com/CrysisDeu/ooxml-editor.git" }
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "assets",
+    "THIRD-PARTY-NOTICES.md",
+    "licenses",
+    "runtime.js",
+    "runtime",
+    "react.js",
+    "react.d.ts"
+  ],
+  "keywords": [
+    "office-viewer",
+    "docx-viewer",
+    "xlsx-viewer",
+    "pptx-viewer",
+    "office-editor",
+    "document-preview",
+    "ooxml",
+    "wasm",
+    "electron",
+    "cloud-storage",
+    "file-manager",
+    "react",
+    "react-docx",
+    "react-office-viewer"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CrysisDeu/ooxml-editor.git"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
 }
