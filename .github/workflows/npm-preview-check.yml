@@ -22,7 +22,12 @@ jobs:
           echo "Local integrity: sha512-$(openssl dgst -sha512 -binary office.tgz | openssl base64 -A)"
       - name: Check npm registry and compare with GitHub
         run: |
-          npm view @crysisdeu/ooxml-editor dist-tags --json
+          for key in '@crysisdeu%2fooxml-editor' '@crysisdeu%2Fooxml-editor' '@crysisdeu/ooxml-editor/0.1.0-preview.2' '@crysisdeu/ooxml-editor/-/ooxml-editor-0.1.0-preview.2.tgz'; do
+            code=$(curl --retry 3 -sSL -w '%{http_code}' -o result "https://registry.npmjs.org/$key")
+            echo "$key $code"
+            if [[ "$key" == *.tgz && "$code" == 200 ]]; then sha256sum result; else jq '{name,version,error,"dist-tags"}' result || true; fi
+          done
+          npm view @crysisdeu/ooxml-editor@preview dist-tags --json
           test "$(npm view @crysisdeu/ooxml-editor@preview dist.integrity)" = "sha512-$(openssl dgst -sha512 -binary office.tgz | openssl base64 -A)"
       - name: Fresh JavaScript and React imports
         run: |
