@@ -16,6 +16,8 @@
   "scripts": {
     "postinstall": "node scripts/patch-ooxml.mjs",
     "build": "tsc -b packages/opc-patch packages/input-recorder packages/ooxml-keys packages/pptx-editor packages/docx-editor packages/roundtrip-harness packages/xlsx-editor && tsc -p apps/demo && npm run build -w apps/demo",
+    "build:web": "npm run build && node scripts/build-web.mjs",
+    "test:web": "node --test web/embed.test.mjs && node web/smoke.mjs",
     "e2e": "npm run e2e -w apps/demo",
     "demo": "npm start -w apps/demo",
     "check-private": "node scripts/check-no-private.mjs",

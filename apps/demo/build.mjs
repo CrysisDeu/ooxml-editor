@@ -89,4 +89,14 @@ for (const pkg of FONT_PKGS) {
 if (/url\(\.\/files\//.test(fontCssText)) throw new Error("fonts: a Fontsource src line has an unexpected shape");
 fs.writeFileSync("dist/fonts/office-fonts.css", fontCssText);
 fs.copyFileSync("index.html", "dist/index.html");
+// Keep the files referenced by the import map next to the app, including
+// lazily loaded workers, chunks and WASM. A project subpath must work too.
+const vendor = path.dirname(fileURLToPath(import.meta.resolve("@silurus/ooxml/pptx")));
+fs.cpSync(vendor, "dist/vendor/ooxml", {
+  recursive: true,
+  filter: (p) => !p.endsWith(".map") && !p.endsWith(".d.ts"),
+});
+for (const [, asset] of fs.readFileSync("index.html", "utf8").matchAll(/"(\.\/vendor\/ooxml\/[^"]+|\.\/main.js)"/g)) {
+  fs.accessSync(path.join("dist", asset));
+}
 console.log("built apps/demo/dist");
