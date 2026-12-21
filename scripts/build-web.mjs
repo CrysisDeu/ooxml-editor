@@ -11,6 +11,12 @@ const site = "dist/pages";
 const fixtures = "packages/opc-patch/test/fixtures";
 for (const dir of [pkg, site]) fs.rmSync(dir, { recursive: true, force: true });
 fs.cpSync("web/package", pkg, { recursive: true });
+if (process.env.OOXML_PACKAGE_VERSION) {
+  const file = pkg + "/package.json";
+  const manifest = JSON.parse(fs.readFileSync(file, "utf8"));
+  manifest.version = process.env.OOXML_PACKAGE_VERSION;
+  fs.writeFileSync(file, JSON.stringify(manifest, null, 2) + "\n");
+}
 fs.cpSync("apps/demo/dist", pkg + "/assets", { recursive: true, filter: p => !p.endsWith(".map") });
 await browserRuntime(pkg + "/assets", pkg + "/runtime");
 for (const file of ["LICENSE", "THIRD-PARTY-NOTICES.md"]) fs.copyFileSync(file, pkg + "/" + file);
