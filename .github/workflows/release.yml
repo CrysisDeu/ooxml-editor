@@ -24,9 +24,24 @@ jobs:
     with:
       tag: ${{ github.event_name == 'push' && github.ref_name || inputs.tag || 'v0.0.0-preview.0' }}
 
+  full-suite:
+    if: github.event_name != 'pull_request'
+    runs-on: macos-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
   publish:
     if: github.event_name == 'push' && github.ref_type == 'tag' && github.repository == 'CrysisDeu/ooxml-editor'
-    needs: test
+    needs: [test, full-suite]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

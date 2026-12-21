@@ -7,7 +7,7 @@ the playground, samples and the installable `ooxml-editor.tgz` package.
 For the CI check, set `OOXML_CHROMIUM` to a Chrome or Chromium executable and run
 `npm run test:web`. The test mounts the output at a subpath with no custom routes.
 It opens each sample in view and edit modes, checks the responsive homepage
-and loads a local file. It also saves a presentation to the demo drive and verifies that the extra slide survives reopening. CI repeats that save test in Electron with bundled files. CI also runs the full `npm test` suite.
+and loads a local file. It also saves a presentation to the demo drive and verifies that the extra slide survives reopening. CI repeats that save test in Electron with bundled files. PRs and Pages builds run unit and story tests. Tag pushes and manual release rehearsals also run the full `npm test` suite, including randomized edit sequences, in parallel.
 
 ## GitHub Pages
 

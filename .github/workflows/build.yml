@@ -33,7 +33,17 @@ jobs:
           TAG: ${{ inputs.tag }}
         run: node scripts/release.mjs "$TAG"
       - run: npm ci
-      - run: npm test
+      - run: npm run check-private && npm run check-stories && npm run build
+      - name: Run unit and story tests
+        run: |
+          tests=()
+          for file in packages/*/dist/test/*.test.js packages/*/cases/*.test.mjs; do
+            case "$file" in
+              */properties.test.js|*/props.test.mjs) continue ;;
+            esac
+            tests+=("$file")
+          done
+          node --test "${tests[@]}"
       - name: Pack and rehearse publishing the browser package
         env:
           VERSION: ${{ steps.package.outputs.version }}
